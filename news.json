@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25T17:51:58+08:00",
+  "updated": "2026-11-30T18:02:36+08:00",
   "sources": [
     "EdgeProp Singapore",
     "Stacked Homes",
@@ -13,8 +13,7 @@
     "PropertyNet.SG",
     "Business Times",
     "Home & Decor Singapore",
-    "AsiaOne",
-    "The Independent Singapore"
+    "AsiaOne"
   ],
   "items": [
     {
@@ -388,30 +387,6 @@
       "category": "Real estate",
       "path": "/news/9808/",
       "description": "Cushman & Wakefield told Business Times that 19.5% of prime-region resales in its Q3 count made a loss."
-    },
-    {
-      "id": "n27310332",
-      "title": "Tengah Plantation Dew BTO Review: Rare 5-room and 3Gen units (November 2026)",
-      "date": "2026/11/03",
-      "image": "/news/images/placeholder.svg",
-      "sourceName": "Home & Decor Singapore",
-      "sourceNameZh": "Home & Decor Singapore",
-      "sourceFeed": "google-news",
-      "category": "Real estate",
-      "path": "/news/n27310332/",
-      "description": "Plantation Dew is a November 2026 Standard BTO of 710 flats in Tengah, with 5-room and 3Gen units."
-    },
-    {
-      "id": "nf63c9c83",
-      "title": "5-room HDB flat with 94 years left on lease sold for S$1.8 billion; highest resale price ever in Singapore",
-      "date": "2026/11/03",
-      "image": "/news/images/placeholder.svg",
-      "sourceName": "The Independent Singapore",
-      "sourceNameZh": "The Independent Singapore",
-      "sourceFeed": "google-news",
-      "category": "Real estate",
-      "path": "/news/nf63c9c83/",
-      "description": "The article’s own figure is S$1.818 million, not S$1.8 billion. That is the price of a five-room HDB resale in Queenstown, described as the highest on."
     }
   ]
 }
