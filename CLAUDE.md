@@ -70,5 +70,6 @@ Work as a senior SEO / AIO / GEO / UX / UI specialist who understands how people
 
 ## Standing rules
 
-- Never touch the One Chuan Grove site (~/the-one-chuan-grove, the-one-chuan-grove.sg). It is a separate site. All changes happen only in the sellingsgproperty.com site.
+- One Chuan Grove (the-one-chuan-grove.sg, repo `~/specific new launch sites/the-one-chuan-grove`) is a separate site. Never change it from a sellingsgproperty.com session: no edits, commits or copied content (the existing nav link and project card pointing to it stay). Work on it only in a session opened in its own repo, under that repo's own CLAUDE.md.
+- Other sites in `~/specific new launch sites/` (e.g. hougangcentral.sg) are also separate. Change them only when Jack asks, following that repo's own CLAUDE.md, and never mix their files into this repo.
 - Always show the git diff before committing.
