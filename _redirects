@@ -45,6 +45,17 @@ http://marvelous-begonia-99ba7b.netlify.app/*   https://www.sellingsgproperty.co
 /insights/dunearn-vs-fourth-avenue/       /insights/dunearn-vs-fourth-avenue-2026/  301
 /project/thomson-reserve                  /project/thomson-reserve-condo/           301
 /project/thomson-reserve/                 /project/thomson-reserve-condo/           301
+# Old project slugs (placeholder names before the projects were named), from Search Console 404s, 1 Dec 2026
+/project/chencharu-close                  /project/chencharu-central-residences/    301
+/project/chencharu-close/                 /project/chencharu-central-residences/    301
+/project/chuan-grove-residences           /project/one-chuan-grove/                 301
+/project/chuan-grove-residences/          /project/one-chuan-grove/                 301
+/project/holland-link-gls                 /project/amberwood-at-holland/            301
+/project/holland-link-gls/                /project/amberwood-at-holland/            301
+/project/senja-close-ec                   /project/solano-grand-ec/                 301
+/project/senja-close-ec/                  /project/solano-grand-ec/                 301
+/project/woodlands-drive-17-ec            /project/wynwood-grand-ec/                301
+/project/woodlands-drive-17-ec/           /project/wynwood-grand-ec/                301
 /new-launches                             /new-launch-condos/                       301
 /new-launches/                            /new-launch-condos/                       301
 /home                                     /                                         301
