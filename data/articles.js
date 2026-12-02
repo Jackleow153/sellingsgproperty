@@ -11,6 +11,7 @@ const ARTICLES = {
   ====================================================== */
   'post-hdb-phantom-fear': {
     title: 'HDB Upgraders: Are You Trapped by Your Own "Phantom Fear"? (2026 Edition)',
+    seoTitle: "HDB Upgraders and the \"Phantom Fear\" of Upgrading (2026)",
     date: '21 March 2026',
     updated: '2 Dec 2026',
     readTime: '8 min read',
@@ -110,6 +111,7 @@ const ARTICLES = {
   ====================================================== */
   'post-absd-foreigners': {
     title: '60% ABSD for Foreigners: Is Singapore Property Still Investable in 2026?',
+    seoTitle: "60% ABSD for Foreigners: Is Singapore Property Investable?",
     date: '7 March 2026',
     readTime: '7 min read',
     category: 'FOREIGN BUYERS',
@@ -313,6 +315,7 @@ const ARTICLES = {
   ====================================================== */
   'post-resolution-2026': {
     title: 'Why Buying a Private Property Should Be Your #1 Resolution for 2026 (Especially If You\'re Scared)',
+    seoTitle: "Should Buying Private Property Be Your 2026 Resolution?",
     date: '1 January 2026',
     readTime: '10 min read',
     category: 'WEALTH BUILDING',
@@ -500,6 +503,7 @@ const ARTICLES = {
   ====================================================== */
   'post-cpf-private': {
     title: 'How Much CPF Can You Use for a Private Property in Singapore? (2026 Guide)',
+    seoTitle: "How Much CPF Can You Use for a Private Property? (2026)",
     date: '20 January 2026',
     readTime: '6 min read',
     category: 'CPF & FINANCING',
@@ -648,6 +652,7 @@ const ARTICLES = {
   ====================================================== */
   'post-hdb-sell-signs': {
     title: '5 Signs Your HDB Flat Is Ready to Sell — And How to Time It Right in 2026',
+    seoTitle: "5 Signs Your HDB Flat Is Ready to Sell (2026)",
     date: '30 November 2025',
     readTime: '6 min read',
     category: 'SELL YOUR HDB',
@@ -716,6 +721,7 @@ const ARTICLES = {
   ====================================================== */
   'post-fomo-new-launch-2026': {
     title: 'FOMO vs Rational Analysis: The Psychology of Buying New Launch Condos in Singapore 2026',
+    seoTitle: "FOMO vs Analysis: Buying a Singapore New Launch Condo",
     date: '12 April 2026',
     readTime: '9 min read',
     category: 'NEW LAUNCH',
@@ -807,6 +813,7 @@ const ARTICLES = {
   ====================================================== */
   'post-first-condo-anxiety': {
     title: 'First Private Condo Anxiety: The Hidden Psychology Costing Singapore Upgraders Millions in 2026',
+    seoTitle: "First Private Condo Anxiety: What Holds Upgraders Back",
     date: '18 April 2026',
     readTime: '8 min read',
     category: 'WEALTH',
@@ -878,6 +885,7 @@ const ARTICLES = {
   ====================================================== */
   'post-progressive-payment-psychology': {
     title: 'Why Progressive Payments Make New Launch Condos Psychologically Easier to Buy in 2026',
+    seoTitle: "Why Progressive Payments Make New Launches Easier to Buy",
     date: '25 April 2026',
     readTime: '7 min read',
     category: 'NEW LAUNCH',
@@ -929,6 +937,7 @@ const ARTICLES = {
   ====================================================== */
   'post-absorption-herd-2026': {
     title: 'High Absorption Rates in Singapore New Launches: Smart Signal or Dangerous Herd Mentality in 2026?',
+    seoTitle: "New Launch Absorption Rates: Smart Signal or Herd Mentality?",
     date: '3 May 2026',
     readTime: '8 min read',
     category: 'NEW LAUNCH',
@@ -990,6 +999,7 @@ const ARTICLES = {
   ====================================================== */
   'post-developer-incentives-psych': {
     title: 'How Developer Incentives in New Launch Condos Exploit Buyer Psychology in 2026 (And How to See Through Them)',
+    seoTitle: "How Developer Incentives Work on New Launch Buyers",
     date: '10 May 2026',
     readTime: '7 min read',
     category: 'NEW LAUNCH',
@@ -1255,6 +1265,7 @@ const ARTICLES = {
   ====================================================== */
   'post-dunearn-vs-fourth-avenue-2026': {
     title: 'Dunearn House vs Fourth Avenue Residences: Which Is the Better Investment? (2026)',
+    seoTitle: "Dunearn House vs Fourth Avenue Residences: Which to Buy?",
     date: '29 May 2026',
     updated: '12 Nov 2026',
     readTime: '13 min read',
@@ -1491,6 +1502,7 @@ const ARTICLES = {
   ====================================================== */
   'post-how-to-buy-new-launch-2026': {
     title: 'How to Buy a New Launch Condo in Singapore: A Step-by-Step 2026 Guide',
+    seoTitle: "How to Buy a New Launch Condo in Singapore: 2026 Guide",
     date: '30 May 2026',
     readTime: '15 min read',
     category: 'NEW LAUNCH',
@@ -1764,6 +1776,7 @@ const ARTICLES = {
   ====================================================== */
   'post-new-launch-vs-resale-cheaper-2026': {
     title: 'Are New Launch Condos Cheaper Than Resale? A 2026 Singapore Buyer\'s Guide',
+    seoTitle: "Are New Launch Condos Cheaper Than Resale? (2026 Guide)",
     date: '31 May 2026',
     readTime: '12 min read',
     category: 'NEW LAUNCH',
@@ -1977,6 +1990,7 @@ const ARTICLES = {
   ====================================================== */
   'post-which-condo-to-buy-2026': {
     title: 'Which Condo to Buy in Singapore in 2026: A Practical Buyer\'s Guide',
+    seoTitle: "Which Condo to Buy in Singapore in 2026: Buyer's Guide",
     date: '1 Jun 2026',
     updated: '2 Dec 2026',
     readTime: '14 min read',
@@ -2259,6 +2273,7 @@ const ARTICLES = {
   ====================================================== */
   'post-dunearn-house-review-2026': {
     title: 'Dunearn House Review 2026: Is It Worth Buying? (Honest Pros & Cons)',
+    seoTitle: "Dunearn House Review 2026: Honest Pros and Cons",
     date: '2 Jun 2026',
     updated: '12 Nov 2026',
     readTime: '14 min read',
@@ -3137,6 +3152,7 @@ const ARTICLES = {
 
   'post-dunearn-house-family-living-guide-2026': {
     title: 'Why Families Love Dunearn House Bukit Timah: Prime Location Near Sixth Avenue MRT, Top Schools & Green Living in Turf City',
+    seoTitle: "Dunearn House for Families: Schools, MRT and Green Spaces",
     date: '5 Jun 2026',
     updated: '12 Nov 2026',
     readTime: '14 min read',
@@ -3570,6 +3586,7 @@ const ARTICLES = {
   ====================================================== */
   'post-dunearn-house-investment-analysis-2026': {
     title: 'Dunearn House Investment Analysis 2026: First-Mover ROI in Turf City',
+    seoTitle: "Dunearn House Investment Analysis 2026: Turf City ROI",
     date: '7 Jun 2026',
     updated: '2 Dec 2026',
     readTime: '15 min read',
@@ -4551,6 +4568,7 @@ const ARTICLES = {
   ====================================================== */
   'post-thomson-reserve-risks-2026': {
     title: 'Thomson Reserve Risks: The 8 Real Risks Every Buyer Should Know in 2026',
+    seoTitle: "Thomson Reserve Risks: 8 Things Every Buyer Should Know",
     date: '27 Jun 2026',
     updated: '12 Nov 2026',
     readTime: '30 min read',
@@ -5078,6 +5096,7 @@ const ARTICLES = {
   ====================================================== */
   'post-hdb-vs-condo-affordability-2026': {
     title: 'Can I Afford a $1.7M Condo If I Can Afford a $970k HDB? A Singapore Affordability Reality Check',
+    seoTitle: "Can You Afford a $1.7M Condo If You Can Afford a $970k HDB?",
     date: '17 Jul 2026',
     readTime: '8 min read',
     category: 'HDB UPGRADERS',
@@ -5328,7 +5347,7 @@ const ARTICLES = {
           <li>Monetary Authority of Singapore &mdash; Loan Tenure and LTV Limits. <a href="https://www.mas.gov.sg/regulation/explainers/new-housing-loans/loan-tenure-and-loan-to-value-limits" target="_blank" rel="noopener">mas.gov.sg/regulation/explainers/new-housing-loans</a></li>
           <li>Monetary Authority of Singapore &mdash; September 2022 measures raising the medium-term interest rate floor to 4.0%. <a href="https://www.mas.gov.sg/news/media-releases/2022/measures-to-promote-sustainable-conditions-in-the-property-market-by-ensuring-prudent-borrowing-and-moderating-demand" target="_blank" rel="noopener">mas.gov.sg/news/media-releases/2022</a></li>
           <li>Inland Revenue Authority of Singapore &mdash; Buyer's Stamp Duty and Additional Buyer's Stamp Duty rates. <a href="https://www.iras.gov.sg/quick-links/tax-rates/stamp-duty" target="_blank" rel="noopener">iras.gov.sg/quick-links/tax-rates/stamp-duty</a></li>
-          <li>Housing and Development Board &mdash; HDB Concessionary Loan Interest Rate (2.6% p.a., Q1 2026). <a href="https://www.hdb.gov.sg/residential/servicing-your-hdb-housing-loan/loan-matters/interest-rate" target="_blank" rel="noopener">hdb.gov.sg/residential/servicing-your-hdb-housing-loan</a></li>
+          <li>Housing and Development Board &mdash; HDB Concessionary Loan Interest Rate (2.6% p.a., Q1 2026). <a href="https://www.hdb.gov.sg/managing-my-home/finances/loan-matters/interest-rate" target="_blank" rel="noopener">hdb.gov.sg/residential/servicing-your-hdb-housing-loan</a></li>
           <li>Central Provident Fund Board &mdash; CPF Ordinary Account interest rate and housing usage rules. <a href="https://www.cpf.gov.sg/member/infohub/educational-resources/3-differences-between-hdb-loan-and-bank-loan" target="_blank" rel="noopener">cpf.gov.sg</a></li>
           <li>MoneySense (MAS) &mdash; Buying a Property: How Much Can You Afford? <a href="https://www.moneysense.gov.sg/buying-a-property-how-much-can-you-afford/" target="_blank" rel="noopener">moneysense.gov.sg</a></li>
           <li>Singapore Department of Statistics &mdash; Property Price Indices, 4Q 2025 data release. <a href="https://www.singstat.gov.sg/find-data/explore-data-themes/economy-prices/property-price-indices/latest-news-data" target="_blank" rel="noopener">singstat.gov.sg/find-data</a></li>
@@ -5348,6 +5367,7 @@ const ARTICLES = {
   ====================================================== */
   'post-thomson-reserve-prestige-trap-2026': {
     title: 'Thomson Reserve and the Prestige Trap: Why "Good District" May Be Costing You More Than You Think',
+    seoTitle: "Thomson Reserve and the Prestige Trap of a Good District",
     date: '7 Aug 2026',
     updated: '12 Nov 2026',
     readTime: '19 min read',
@@ -5598,6 +5618,7 @@ const ARTICLES = {
   ====================================================== */
   'post-thomson-reserve-enbloc-illusion-2026': {
     title: 'Thomson Reserve and the $810 Million Illusion: Why a Big En Bloc Price Is Not Proof You Should Buy',
+    seoTitle: "Thomson Reserve and the $810 Million En Bloc Illusion",
     date: '8 Aug 2026',
     updated: '12 Nov 2026',
     readTime: '12 min read',
@@ -6190,7 +6211,7 @@ const ARTICLES = {
           <tr><td>Full-year price growth, 2025</td><td>2.9% (down from 9.7% in 2024)</td><td>Growth slowed sharply before it flattened</td></tr>
         </tbody>
       </table>
-      <p><em>Sources: HDB 3rd Quarter 2026 public housing data; HDB Q4 2025 flash estimate; Huttons data reported by Stacked Homes.</em></p>
+      <p><em>Sources: HDB 3rd Quarter 2026 public housing data; HDB 4th Quarter 2025 public housing data; Huttons data reported by Stacked Homes.</em></p>
       <p>Notice something odd? Prices dipped, but <strong>record numbers of million-dollar flats</strong> were sold in the same quarter. That's because the index is an average. Big, newer flats in mature estates are still in demand. Older, smaller flats in non-mature estates are feeling more competition.</p>
 
       <h3>The "gap" is what really matters to you</h3>
@@ -6417,7 +6438,7 @@ const ARTICLES = {
         <ol>
           <li>URA, Release of 3rd Quarter 2026 real estate statistics (23 October 2026). <a href="https://www.ura.gov.sg/news/media/pr26-73/" target="_blank" rel="noopener">ura.gov.sg</a></li>
           <li>HDB, 3rd Quarter 2026 public housing data and Resale Price Index (via HDB and The Money Bees summary of HDB data, 23 October 2026).</li>
-          <li>HDB, Flash Estimate of 4th Quarter 2025 Resale Price Index. <a href="https://www.hdb.gov.sg/about-us/news-and-publications/press-releases/Upcoming-flat-supply-4Q2025-rpi" target="_blank" rel="noopener">hdb.gov.sg</a></li>
+          <li>HDB, 4th Quarter 2025 Public Housing Data and Upcoming Flat Supply. <a href="https://www.hdb.gov.sg/hdb-pulse/news/2026/4th-quarter-2025-public-housing-data-and-upcoming-flat-supply" target="_blank" rel="noopener">hdb.gov.sg</a></li>
           <li>HDB, Removal of the 15-month wait-out period (27 July 2026). <a href="https://www.hdb.gov.sg/hdb-pulse/news/2026/removal-of-the-15-month-wait-out-period-for-private-residential-property-owners" target="_blank" rel="noopener">hdb.gov.sg</a></li>
           <li>IRAS, Additional Buyer's Stamp Duty rates and Remission of ABSD for a Married Couple. <a href="https://www.iras.gov.sg/taxes/stamp-duty/for-property/appeals-refunds-reliefs-and-remissions/common-stamp-duty-remissions-and-reliefs-for-property/remission-of-absd-for-a-married-couple" target="_blank" rel="noopener">iras.gov.sg</a></li>
           <li>MAS / MOF / MND, Extension of the SSD holding period (3 July 2025). <a href="https://www.mas.gov.sg/news/media-releases/2025/extension-of-the-holding-period-of-sellers-stamp-duty-and-higher-ssd-rates" target="_blank" rel="noopener">mas.gov.sg</a></li>

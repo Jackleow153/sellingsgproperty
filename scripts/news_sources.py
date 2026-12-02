@@ -483,7 +483,9 @@ def chinese_headline(title: str) -> str:
     if forecast:
         return f"预测{forecast.group(2)}年新加坡组屋转售价最多上涨{forecast.group(1)}"
     translated = _glossary_headline(raw)
-    if has_cjk(translated):
+    # A word-by-word glossary swap leaves English phrases between Chinese words ("组屋 offer 4,300预购组屋").
+    # Publish it only when no English word is left (acronyms such as HDB, BTO or MRT are fine); otherwise keep the English headline.
+    if has_cjk(translated) and not re.search(r"\b(?![A-Z]{2,6}\b)[A-Za-z]{3,}", translated):
         return translated
     return raw
 

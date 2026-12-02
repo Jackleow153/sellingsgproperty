@@ -1196,7 +1196,7 @@ def render_detail_page(item: dict, copy: dict) -> str:
 {LANG_BOOT}
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{esc(title)} | Singapore Property News | SellingSgProperty</title>
+  <title>{esc(title)} | SellingSgProperty</title>
   <meta name="description" content="{esc(description)}">
   <link rel="canonical" href="{page_url}">
   <meta property="og:title" content="{esc(title)}">
@@ -1228,7 +1228,7 @@ def render_detail_page(item: dict, copy: dict) -> str:
     <p class="source-name">{bi("Source: " + source_name, "来源：" + source_name_zh)}</p>
     {media_markup(image, hero=True)}
 {keypoints_html}{upgrader_html}    <section class="questions" aria-labelledby="questions-heading">
-      <h2 id="questions-heading">{bi("Milo chat for thoughts", "Milo chat for thoughts")}</h2>
+      <h2 id="questions-heading">{bi("A question to think about", "值得思考的问题")}</h2>
       <ul>
 {bullets}
       </ul>
@@ -1393,7 +1393,9 @@ def write_news_index(items: list[dict]) -> None:
         print("news/index.html missing; list page not updated")
         return
     text = INDEX_PATH.read_text(encoding="utf-8")
-    text = replace_marked(text, LIST_START, LIST_END, render_list_html(items, load_copy()))
+    copy_book = load_copy()
+    items = with_shown_titles(items, copy_book)
+    text = replace_marked(text, LIST_START, LIST_END, render_list_html(items, copy_book))
     text = replace_marked(text, SCHEMA_START, SCHEMA_END, render_list_schema(items))
     lowered = text.lower()
     if "t.me/" in lowered or "telegram.org" in lowered:
@@ -1404,8 +1406,20 @@ def write_news_index(items: list[dict]) -> None:
     INDEX_PATH.write_text(text, encoding="utf-8")
 
 
+def shown_title(item: dict, copy_book: dict) -> str:
+    """Our own headline (copy.json "title") when one is stored, else the publisher's headline."""
+    entry = copy_book.get(item["id"]) or {}
+    own = re.sub(r"\s+", " ", str(entry.get("title") or "")).strip()
+    return own if 20 <= len(own) <= 75 else item["title"]
+
+
+def with_shown_titles(items: list[dict], copy_book: dict) -> list[dict]:
+    return [{**item, "title": shown_title(item, copy_book), "sourceTitle": item["title"]} for item in items]
+
+
 def write_detail_pages(items: list[dict]) -> None:
     copy_book = load_copy()
+    items = with_shown_titles(items, copy_book)
     keep_ids = set()
     missing = []
     missing_zh = []

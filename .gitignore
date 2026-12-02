@@ -26,3 +26,7 @@ build/
 /my-new-site-astro-backup/
 /my-new-site.zip
 /sg-property-news/
+
+# Claude Code local files
+.claude/*.bundle
+.claude/settings.local.json
