@@ -642,7 +642,7 @@ CSS = """
 .vc-ctx { display: grid; gap: 6px; font-size: 0.9rem; color: var(--muted); border-left: 2px solid var(--line); padding-left: 12px; }
 .vc-ctx b { color: var(--ink); font-weight: 600; }
 .vc-why { margin: 0; padding-left: 1.1rem; font-size: 0.88rem; color: var(--muted); display: grid; gap: 4px; }
-.vc-more summary, .dist-all summary { cursor: pointer; font-size: 0.92rem; min-height: 44px; display: flex; align-items: center; text-decoration: underline; text-underline-offset: 3px; }
+.vc-more summary, .dist-all summary { cursor: pointer; font-size: 0.92rem; min-height: 48px; display: flex; align-items: center; text-decoration: underline; text-underline-offset: 3px; }
 .vc-more[open] summary, .dist-all[open] summary { margin-bottom: 6px; }
 .vc-link a { color: var(--ink); font-weight: 600; text-underline-offset: 3px; }
 .dist-all { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 4px 16px 8px; }
@@ -666,14 +666,14 @@ CSS = """
 .filters .flabel { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
 .filters .row[role="group"], .seg { display: inline-flex; flex-wrap: nowrap; gap: 2px; padding: 3px; border-radius: 999px; background: var(--chip); max-width: 100%; overflow-x: auto; scrollbar-width: none; }
 .filters .row[role="group"]::-webkit-scrollbar, .seg::-webkit-scrollbar { display: none; }
-.filters .row[role="group"] .chip, .seg .chip { min-height: 40px; padding: 0 14px; font-size: 0.92rem; white-space: nowrap; flex: 0 0 auto; }
+.filters .row[role="group"] .chip, .seg .chip { min-height: 48px; padding: 0 14px; font-size: 0.92rem; white-space: nowrap; flex: 0 0 auto; }
 .filters > .row[aria-label="Property type"] { background: transparent; border: 1px solid var(--line); }
 .seg .chip .c { margin-left: 5px; }
-#vdist { margin-left: auto; flex: 0 1 230px; min-width: 0; min-height: 44px; }
+#vdist { margin-left: auto; flex: 0 1 230px; min-width: 0; min-height: 48px; }
 .filters .count { font-size: 0.9rem; white-space: nowrap; }
 .vrow { flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 8px; }
-.vrow input[type="search"] { flex: 1 1 220px; min-height: 44px; }
-.vrow select { flex: 0 0 auto; min-height: 44px; }
+.vrow input[type="search"] { flex: 1 1 220px; min-height: 48px; }
+.vrow select { flex: 0 0 auto; min-height: 48px; }
 .vbar-n[hidden] { display: none; }
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .byline { font-size: 0.9rem; color: var(--muted); }
@@ -681,12 +681,12 @@ CSS = """
 .vcta { margin-top: 2.2rem; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between; }
 .vcta p { flex: 1 1 320px; color: var(--muted); }
 .vcta b { color: var(--ink); }
-.vcta-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--ink); color: var(--bg); text-decoration: none; font-weight: 600; font-size: 0.94rem; }
+.vcta-btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 18px; border-radius: 999px; background: var(--ink); color: var(--bg); text-decoration: none; font-weight: 600; font-size: 0.94rem; }
 .vfaq { padding-top: 3.5rem; display: grid; gap: 0; }
 .vfaq > h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); line-height: 1.1; margin-bottom: 1rem; }
 .vfaq details { border-top: 1px solid var(--line); }
 .vfaq details:last-of-type { border-bottom: 1px solid var(--line); }
-.vfaq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 0; min-height: 44px; }
+.vfaq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 0; min-height: 48px; }
 .vfaq summary::-webkit-details-marker { display: none; }
 .vfaq summary::after { content: "+"; font-size: 1.4rem; line-height: 1; color: var(--muted); flex: 0 0 auto; }
 .vfaq details[open] summary::after { content: "–"; }
@@ -705,9 +705,9 @@ CSS = """
 .vbar.on { transform: none; visibility: visible; transition: transform .22s ease; }
 .vbar.on.tuck { transform: translateY(-110%); }
 .vbar-in { max-width: 1080px; margin: 0 auto; padding: 6px max(22px, env(safe-area-inset-right)) 6px max(22px, env(safe-area-inset-left)); display: flex; gap: 12px; align-items: center; min-height: 54px; }
-.vbar select { flex: 0 1 300px; min-height: 40px; }
+.vbar select { flex: 0 1 300px; min-height: 48px; }
 .vbar-sum { flex: 1 1 auto; min-width: 0; color: var(--muted); font-size: 0.88rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.vbar-f { font: inherit; font-size: 0.92rem; min-height: 40px; padding: 0 16px; border-radius: 999px; border: 0; background: var(--ink); color: var(--bg); cursor: pointer; display: inline-flex; align-items: center; gap: 8px; flex: 0 0 auto; }
+.vbar-f { font: inherit; font-size: 0.92rem; min-height: 48px; padding: 0 16px; border-radius: 999px; border: 0; background: var(--ink); color: var(--bg); cursor: pointer; display: inline-flex; align-items: center; gap: 8px; flex: 0 0 auto; }
 .vbar-n { min-width: 20px; height: 20px; border-radius: 999px; background: var(--bg); color: var(--ink); font-size: 0.75rem; display: inline-flex; align-items: center; justify-content: center; padding: 0 5px; }
 .vbar-f:focus-visible, .vbar select:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 .dist { scroll-margin-top: 144px; }
