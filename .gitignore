@@ -30,3 +30,7 @@ build/
 # Claude Code local files
 .claude/*.bundle
 .claude/settings.local.json
+
+# News clippings (newspaper page scans) are read for the masthead only, never published
+news/images/*
+!news/images/placeholder.svg

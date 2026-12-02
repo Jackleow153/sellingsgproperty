@@ -120,6 +120,7 @@ NEWS_DIR = ROOT / "news"
 IMAGE_DIR = NEWS_DIR / "images"
 SITEMAP_PATH = ROOT / "sitemap.xml"
 PLACEHOLDER = "/news/images/placeholder.svg"
+SHARE_IMAGE = "/assets/og-default.png"  # share/schema image for every story; clippings are never published
 SITEMAP_START = "<!-- news-details:start -->"
 SITEMAP_END = "<!-- news-details:end -->"
 SGT = timezone(timedelta(hours=8))
@@ -728,7 +729,14 @@ def _broken_image_script(tag: str, class_name: str) -> str:
 
 
 def media_markup(image: str | None, *, hero: bool) -> str:
-    """Use a saved source image. Otherwise show a text box, never a broken image."""
+    """Always the text box. Clippings are publishers' newspaper pages: they are read for the
+    masthead only and never published (copyright, and the site's no-copied-text rule)."""
+    if hero:
+        return _fallback_box("div", "hero hero-fallback")
+    return _fallback_box("span", "news-thumb news-fallback")
+
+
+def _unused_photo_markup(image: str | None, *, hero: bool) -> str:
     if hero:
         if not has_photo(image):
             return _fallback_box("div", "hero hero-fallback")
@@ -1095,6 +1103,7 @@ def json_ld(data: dict) -> str:
 
 def detail_schema(item: dict, copy: dict) -> str:
     title = item["title"]
+    item = {**item, "image": SHARE_IMAGE}
     date = item["date"].replace("/", "-")
     path = f"/news/{item['id']}/"
     page_url = f"https://www.sellingsgproperty.com{path}"
@@ -1136,6 +1145,7 @@ def detail_schema(item: dict, copy: dict) -> str:
 
 def render_detail_page(item: dict, copy: dict) -> str:
     title = item["title"]
+    item = {**item, "image": SHARE_IMAGE}
     date = item["date"]
     source_name = (item.get("sourceName") or "").strip()
     source_name_zh = (item.get("sourceNameZh") or source_name).strip()
