@@ -19,6 +19,7 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
+const zlib = require('zlib');
 
 const ROOT = path.resolve(__dirname, '..');
 let STD_VER = '';   // version of the per-condo analysis files in assets/std/
@@ -539,8 +540,37 @@ function prepareBody(html) {
   });
   return { html: out, toc };
 }
-// Cover image path for an article (img may be '/insights/x.jpg', 'insights/x.jpg' or a full URL)
+// Cover image path for an article (img may be '/insights/x.jpg', 'insights/x.jpg' or a full URL).
+// JPEG stays the og:image. On-page <img> uses WebP, with AVIF in <picture> when that file exists.
 const coverSrc = post => !post.img ? '' : (/^https?:/.test(post.img) ? post.img : '/' + post.img.replace(/^\//, ''));
+function jpegSize(abs) {
+  const buf = fs.readFileSync(abs);
+  let i = 2;
+  while (i < buf.length - 9) {
+    if (buf[i] !== 0xFF) { i++; continue; }
+    const m = buf[i + 1];
+    if (m === 0xC0 || m === 0xC1 || m === 0xC2) return [buf.readUInt16BE(i + 7), buf.readUInt16BE(i + 5)];
+    if (m === 0xD8 || m === 0xD9 || m === 0x01 || (m >= 0xD0 && m <= 0xD7)) { i += 2; continue; }
+    i += 2 + buf.readUInt16BE(i + 2);
+  }
+  return [1200, 675];
+}
+function coverPicture(post, { alt = '', eager = false, cls = '' } = {}) {
+  const jpg = coverSrc(post);
+  if (!jpg) return '';
+  const lazy = eager ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"';
+  const classAttr = cls ? ` class="${cls}"` : '';
+  if (/^https?:/.test(jpg)) return `<img${classAttr} src="${esc(jpg)}" alt="${esc(alt)}" width="1200" height="675"${lazy}>`;
+  const webp = jpg.replace(/\.jpe?g$/i, '.webp');
+  const avif = jpg.replace(/\.jpe?g$/i, '.avif');
+  const abs = rel => path.join(ROOT, rel.replace(/^\//, ''));
+  const [w, h] = fs.existsSync(abs(jpg)) ? jpegSize(abs(jpg)) : [1200, 675];
+  const src = fs.existsSync(abs(webp)) ? webp : jpg;
+  const img = `<img${classAttr} src="${esc(src)}" alt="${esc(alt)}" width="${w}" height="${h}"${lazy}>`;
+  if (src === jpg) return img;
+  const avifSource = fs.existsSync(abs(avif)) ? `<source type="image/avif" srcset="${esc(avif)}" width="${w}" height="${h}">` : '';
+  return `<picture>${avifSource}<source type="image/webp" srcset="${esc(webp)}" width="${w}" height="${h}">${img}</picture>`;
+}
 function articlePage(id, post) {
   const url = SITE + articlePath(id);
   const desc = articleDescription(post);
@@ -555,7 +585,7 @@ ${crumbs(bc)}
 <div class="kicker">${esc(post.category || 'Insights')}</div>
 <h1>${esc(post.title)}</h1>
 <div class="meta"><span>By <a href="/about/">Jack Leow</a>, CEA Reg. No. R074023I</span><time datetime="${published}">${esc(post.date)}</time>${post.updated ? `<span>Updated <time datetime="${modified}">${esc(post.updated)}</time></span>` : ''}<span>${esc(post.readTime || '')}</span></div>
-${coverSrc(post) ? `<img class="hero-img" src="${esc(coverSrc(post))}" alt="${esc(post.title)}" width="1200" height="675" fetchpriority="high">` : ''}
+${coverPicture(post, { alt: post.title, eager: true, cls: 'hero-img' })}
 ${toc.length > 2 ? `<nav class="toc" aria-label="Contents" style="margin-top:20px"><strong>In this article</strong><ol>${toc.map(([i, t]) => `<li><a href="#${i}">${esc(t)}</a></li>`).join('')}</ol></nav>` : ''}
 <div class="article-body">
 ${html}
@@ -581,7 +611,7 @@ function insightsIndex() {
 ${crumbs([['/', 'Home'], ['/insights/', 'Insights']])}
 <h1>Singapore Property Insights</h1>
 <div class="answer"><p>${sortedArticles.length} data-first guides on buying new launch condos, upgrading from HDB, CPF and ABSD rules, and the psychology of property decisions. Each article cites its data sources.</p></div>
-<ul class="icards">${sortedArticles.map(([k, a], i) => `<li><a href="${articlePath(k)}">${coverSrc(a) ? `<img src="${esc(coverSrc(a))}" alt="" width="1200" height="675"${i < 4 ? '' : ' loading="lazy" decoding="async"'}>` : `<div class="ph" aria-hidden="true"><span>${esc(a.category || 'Insights')}</span></div>`}<div class="tx"><span class="k">${esc(a.category || 'Insights')}</span><strong>${esc(a.title)}</strong><span class="d">${esc(a.date)} · ${esc(a.readTime || '')}</span></div></a></li>`).join('')}</ul>
+<ul class="icards">${sortedArticles.map(([k, a], i) => `<li><a href="${articlePath(k)}">${coverPicture(a, { alt: '', eager: i < 4 }) || `<div class="ph" aria-hidden="true"><span>${esc(a.category || 'Insights')}</span></div>`}<div class="tx"><span class="k">${esc(a.category || 'Insights')}</span><strong>${esc(a.title)}</strong><span class="d">${esc(a.date)} · ${esc(a.readTime || '')}</span></div></a></li>`).join('')}</ul>
 </div>`;
   const schema = [
     { '@type': 'CollectionPage', url, name: title, description: desc, dateModified: AS_OF, ...credit(SITE_ORG_ID) },
@@ -1057,8 +1087,18 @@ write('index.html', refreshHomepage(indexHtml));
 write('assets/app.js', appJs);
 
 // ---------- homepage CSS (compiled Tailwind, replaces the Play CDN) ----------
-// Rebuilt from index.html classes every run, then cache-busted with ?v=<hash>.
+// Rebuilt from index.html classes every run, then inlined so it is not a render-blocking request.
 {
+  const cssStart = '/*BUILD:HOME-CSS-START*/';
+  const cssEnd = '/*BUILD:HOME-CSS-END*/';
+  const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const cssBlock = new RegExp(escRe(cssStart) + '[\\s\\S]*?' + escRe(cssEnd));
+  // Drop any CSS already inlined into index.html before Tailwind scans it, or the next run
+  // treats the stylesheet text as content and the file grows.
+  {
+    let src = read('index.html');
+    if (src.includes(cssStart)) write('index.html', src.replace(cssBlock, cssStart + cssEnd));
+  }
   const cli = path.join(ROOT, 'node_modules/tailwindcss/lib/cli.js');
   if (fs.existsSync(cli)) {
     require('child_process').execFileSync(process.execPath, [cli, '-c', 'tailwind.config.cjs', '-i', 'input.css', '-o', 'assets/home.css', '--minify'], { cwd: ROOT, stdio: ['ignore', 'ignore', 'pipe'] });
@@ -1066,13 +1106,15 @@ write('assets/app.js', appJs);
     console.warn('WARNING: tailwindcss not installed (run `npm install`). Kept the committed assets/home.css; new Tailwind classes in index.html will not be styled.');
   }
   const homeCss = read('assets/home.css');
-  const v = crypto.createHash('sha1').update(homeCss).digest('hex').slice(0, 8);
   const appV = crypto.createHash('sha1').update(appJs).digest('hex').slice(0, 8);
-  let html = read('index.html').replace(/\/assets\/home\.css\?v=[A-Za-z0-9]+/, `/assets/home.css?v=${v}`)
-    .replace(/\/assets\/app\.js\?v=[A-Za-z0-9]+/, `/assets/app.js?v=${appV}`);
+  let html = read('index.html').replace(/\/assets\/app\.js\?v=[A-Za-z0-9]+/, `/assets/app.js?v=${appV}`);
+  html = html.replace(/<link rel="stylesheet" href="\/assets\/home\.css\?v=[A-Za-z0-9]+">\s*/, '');
+  if (!html.includes(cssStart) || !html.includes(cssEnd)) throw new Error('index.html is missing BUILD:HOME-CSS markers');
+  const safeCss = homeCss.replace(/<\/style/gi, '<\\/style');
+  html = html.replace(cssBlock, cssStart + safeCss + cssEnd);
   html = setHead(html, ROUTE_META.home);
   write('index.html', html);
-  console.log(`assets/home.css ${(homeCss.length / 1024).toFixed(1)} KB, v=${v}; assets/app.js ${(appJs.length / 1024).toFixed(1)} KB, v=${appV}`);
+  console.log(`inlined assets/home.css ${(homeCss.length / 1024).toFixed(1)} KB (gzip ${(zlib.gzipSync(homeCss).length / 1024).toFixed(1)} KB); assets/app.js ${(appJs.length / 1024).toFixed(1)} KB, v=${appV}`);
 
   // ---------- SPA routes pre-rendered with their own head + visible section ----------
   // Without these, /about, /contact etc. served index.html with the homepage title and
