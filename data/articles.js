@@ -12,6 +12,7 @@ const ARTICLES = {
   'post-hdb-phantom-fear': {
     title: 'HDB Upgraders: Are You Trapped by Your Own "Phantom Fear"? (2026 Edition)',
     date: '21 March 2026',
+    updated: '2 Dec 2026',
     readTime: '8 min read',
     category: 'HDB UPGRADERS',
     chipClass: 'chip-hdb',
@@ -28,7 +29,7 @@ const ARTICLES = {
         <li><strong>Mortgage Fear:</strong> "I can't afford $3,000–$4,000/month." (Reality: TDSR allows $6,600+ on $12k–$15k income.)</li>
         <li><strong>Market Crash Fear:</strong> "Prices will drop after I buy." (Singapore residential has shown positive returns over every 10-year period historically.)</li>
         <li><strong>HDB Sale Fear:</strong> "I won't get a good price for my flat." (2025–2026 resale COVs remain strong in mature estates.)</li>
-        <li><strong>SSD Lock-in Fear:</strong> "I'll be stuck for 3 years." (SSD only applies if you sell the new property early — not relevant for long-term holders.)</li>
+        <li><strong>SSD Lock-in Fear:</strong> "I'll be stuck for 4 years." (SSD only applies if you sell the new property early — not relevant for long-term holders.)</li>
         <li><strong>Family Influence Fear:</strong> "My parents say it's too risky." (Many parents bought HDBs decades ago for far less and don't grasp today's leverage opportunities.)</li>
       </ol>
 
@@ -1977,6 +1978,7 @@ const ARTICLES = {
   'post-which-condo-to-buy-2026': {
     title: 'Which Condo to Buy in Singapore in 2026: A Practical Buyer\'s Guide',
     date: '1 Jun 2026',
+    updated: '2 Dec 2026',
     readTime: '14 min read',
     category: 'WEALTH BUILDING',
     chipClass: 'chip-wealth',
@@ -2184,7 +2186,7 @@ const ARTICLES = {
           Is 2026 a good year to buy a condo in Singapore?
           <i class="fa-solid fa-plus faq-icon text-violet-600 text-sm"></i>
         </summary>
-        <p class="px-4 pb-4 text-sm text-slate-600">For own-stay buyers with a 7–10 year horizon and stable income, yes — the supply pipeline is healthier and interest rates have moderated from their 2023–2024 highs. For pure short-term investors hoping to flip within 3 years, the combination of SSD and current cooling measures still makes that strategy difficult.</p>
+        <p class="px-4 pb-4 text-sm text-slate-600">For own-stay buyers with a 7–10 year horizon and stable income, yes — the supply pipeline is healthier and interest rates have moderated from their 2023–2024 highs. For pure short-term investors hoping to flip within 4 years, the combination of SSD (4 years for homes bought from 4 July 2025) and current cooling measures still makes that strategy difficult.</p>
       </details>
 
       <details class="faq-item border border-slate-200 rounded-2xl mb-3 overflow-hidden">
@@ -2691,7 +2693,7 @@ const ARTICLES = {
   'post-dunearn-house-buyers-guide-2026': {
     title: 'Dunearn House Buyer\'s Guide 2026: Price, Eligibility & Compare',
     date: '4 Jun 2026',
-    updated: '12 Nov 2026',
+    updated: '2 Dec 2026',
     readTime: '15 min read',
     category: 'NEW LAUNCH',
     chipClass: 'chip-newlaunch',
@@ -2842,7 +2844,7 @@ const ARTICLES = {
       <ul>
         <li><strong>You only finance progressively</strong> — your bank loan disburses in stages too, meaning lower monthly interest in the early years.</li>
         <li><strong>You have time to plan cashflow</strong> — typically 4–5 years between OTP and TOP.</li>
-        <li><strong>You can sell before TOP</strong> (subsale) if you need to, though SSD applies if within 3 years.</li>
+        <li><strong>You can sell before TOP</strong> (subsale) if you need to, though Seller's Stamp Duty applies if you sell within 4 years (for homes bought on or after 4 July 2025).</li>
       </ul>
 
       <div class="key-takeaway">
@@ -2916,7 +2918,7 @@ const ARTICLES = {
         <li><strong>Low density</strong> — ~380 units on 145,000+ sqft</li>
         <li><strong>Surrounded by greenery</strong> — Bukit Timah Nature Reserve, Botanic Gardens, future Green Corridor</li>
         <li><strong>Progressive Payment Scheme</strong> — cashflow-friendly compared to resale</li>
-        <li><strong>No SSD if held 3+ years</strong> — flexible exit options</li>
+        <li><strong>No SSD if held 4+ years</strong> — flexible exit options</li>
         <li><strong>CCR address at relatively accessible quantum</strong> (compared to D9/D10 prime)</li>
       </ol>
 
@@ -3020,7 +3022,7 @@ const ARTICLES = {
         <li><strong>Forgetting ABSD remission rules</strong> — married couples buying jointly may qualify for ABSD remission on the second property if the first is sold within 6 months.</li>
         <li><strong>Underestimating stamp duty</strong> — BSD alone on $2.8M is ~$104,600. Plan cash for this.</li>
         <li><strong>Choosing stack by price alone</strong> — orientation and floor matter for liveability <em>and</em> resale.</li>
-        <li><strong>Ignoring the SSD timing</strong> — Seller's Stamp Duty applies if you sell within 3 years.</li>
+        <li><strong>Ignoring the SSD timing</strong> — Seller's Stamp Duty applies if you sell within 4 years (for homes bought on or after 4 July 2025).</li>
         <li><strong>Stretching TDSR to the max</strong> — leave buffer for interest rate increases. Stress-test at 4%+.</li>
         <li><strong>Confusing TOP with legal completion</strong> — you move in at TOP, but legal completion (CSC) is 12 months later.</li>
         <li><strong>Not coordinating HDB sale timing</strong> — if you're an upgrader, mistiming the sale of your HDB can trigger ABSD you weren't expecting.</li>
@@ -3569,7 +3571,7 @@ const ARTICLES = {
   'post-dunearn-house-investment-analysis-2026': {
     title: 'Dunearn House Investment Analysis 2026: First-Mover ROI in Turf City',
     date: '7 Jun 2026',
-    updated: '12 Nov 2026',
+    updated: '2 Dec 2026',
     readTime: '15 min read',
     category: 'NEW LAUNCH',
     chipClass: 'chip-newlaunch',
@@ -3859,7 +3861,7 @@ const ARTICLES = {
         <li><strong>Underestimating ABSD.</strong> A 20% ABSD on a $3M unit = $600,000. Re-run your IRR math with this included.</li>
         <li><strong>Ignoring stack and orientation.</strong> Within the same project, $-orientation stacks can outperform by 5–10% on resale. Don't just buy "any unit at launch price."</li>
         <li><strong>Treating launch PSF as guaranteed appreciation.</strong> Dunearn House is well-positioned, but no Singapore project is risk-free. Stress-test your numbers against a flat-market scenario.</li>
-        <li><strong>Forgetting transaction costs.</strong> BSD, legal, agent fees, and SSD if you sell within 3 years can eat 5–8% of gross gains. Net IRR is what matters.</li>
+        <li><strong>Forgetting transaction costs.</strong> BSD, legal, agent fees, and SSD if you sell within 4 years can eat 5–8% of gross gains. Net IRR is what matters.</li>
       </ol>
 
       <h2>Conclusion: Is Dunearn House a Good Investment Singapore 2026?</h2>
@@ -3965,13 +3967,15 @@ const ARTICLES = {
   'post-hdb-vs-ec-vs-private-property-2026': {
     title: 'HDB vs EC vs Private Property: Which Should You Buy? (2026)',
     date: '10 Jun 2026',
+    updated: '2 Dec 2026',
     readTime: '11 min read',
     category: 'HDB UPGRADERS',
     chipClass: 'chip-hdb',
     img: null,
     linkedinUrl: 'https://www.linkedin.com/pulse/hdb-vs-ec-vs-private-property-2026-which-buy-jack-leow',
     body: `
-      <p><strong>Short answer: it depends on your household income, how long you plan to stay, and what your next move looks like.</strong> If your household earns under $14,000 a month and you want the most affordable entry point with the biggest grants, an HDB flat usually makes the most sense. If you earn between $14,000 and $16,000 — too much for a BTO, but a private condo feels like a stretch — an Executive Condominium (EC) is built for exactly your situation. And if you earn above $16,000, want full flexibility, or plan to invest, private property is likely your lane.</p>
+      <div class="tldr launch-update"><p><strong>Rule update, 2 Dec 2026:</strong> From 24 August 2026 the BTO income ceiling for families rose from $14,000 to $16,000 (singles $8,000), and ECs on land tendered from that date accept households earning up to $18,000. ECs already on sale keep the $16,000 ceiling. The figures below have been updated; the rest of the analysis is unchanged.</p></div>
+      <p><strong>Short answer: it depends on your household income, how long you plan to stay, and what your next move looks like.</strong> If your household earns up to $16,000 a month and you want the most affordable entry point with the biggest grants, an HDB flat usually makes the most sense. Up to the same $16,000 you can also buy an Executive Condominium (EC) now on sale, which gives you condo living at a discount; ECs on land tendered from 24 August 2026 will accept households earning up to $18,000. And if you earn above the EC ceiling, want full flexibility, or plan to invest, private property is likely your lane.</p>
 
       <p>That's the one-paragraph version. But the right choice isn't just about price. It's about waiting time, eligibility rules, resale potential, and whether you plan to upgrade later. Let's walk through it properly — the way I'd explain it to a friend over kopi.</p>
 
@@ -3982,7 +3986,7 @@ const ARTICLES = {
       <table>
         <thead><tr><th>Factor</th><th>HDB (BTO/Resale)</th><th>Executive Condo (EC)</th><th>Private Condo</th></tr></thead>
         <tbody>
-          <tr><td><strong>Income ceiling</strong></td><td>$14,000 (BTO families)*</td><td>$16,000 (new EC)</td><td>None</td></tr>
+          <tr><td><strong>Income ceiling</strong></td><td>$16,000 (BTO families, from 24 Aug 2026)*</td><td>$16,000 (ECs on sale now); $18,000 for EC sites tendered from 24 Aug 2026</td><td>None</td></tr>
           <tr><td><strong>Who can buy</strong></td><td>Singaporeans/PRs, family nucleus rules</td><td>At least 1 SC + family nucleus</td><td>Anyone (foreigners pay 60% ABSD)</td></tr>
           <tr><td><strong>CPF housing grants</strong></td><td>Up to $120,000 EHG (BTO); up to $230,000 total (resale)</td><td>CPF Housing Grant up to $30,000 for eligible first-timers</td><td>None</td></tr>
           <tr><td><strong>MOP</strong></td><td>5 years (Standard); 10 years (Plus/Prime)</td><td>5 years (existing projects); 10 years (new sites from 8 May 2026)</td><td>None — but SSD applies within 4 years</td></tr>
@@ -3993,7 +3997,7 @@ const ARTICLES = {
         </tbody>
       </table>
 
-      <p>*$21,000 for extended/multi-generation families. Resale HDB flats have no income ceiling, though grants do.</p>
+      <p>*Raised from $14,000 on 24 August 2026; singles aged 35 and above: $8,000. Extended and multi-generation families have a higher ceiling (it was $21,000 before the change; check HDB for the current figure). Resale HDB flats have no income ceiling, though grants and HDB loans do.</p>
 
       <p>Now let's go deeper into each option — because the table only tells half the story.</p>
 
@@ -4030,11 +4034,11 @@ const ARTICLES = {
         <li><strong>Capital growth is real but capped.</strong> HDB resale prices have risen steadily, but the buyer pool is restricted to Singaporeans and PRs, which naturally limits the ceiling compared to private property.</li>
       </ul>
 
-      <p><strong>Best for:</strong> First-time buyers, young couples with combined income under $14,000, and anyone who wants maximum grants with minimum financial stress.</p>
+      <p><strong>Best for:</strong> First-time buyers, young couples with combined income up to $16,000, and anyone who wants maximum grants with minimum financial stress.</p>
 
       <h2>When an EC Makes the Most Sense</h2>
 
-      <p><strong>An EC is the right choice if your household earns between roughly $14,000 and $16,000 a month — the classic "sandwiched" income bracket — and you're committed to staying put for the long haul.</strong></p>
+      <p><strong>An EC is the right choice if a private condo feels like a stretch, your household earns no more than the EC ceiling ($16,000 a month for ECs on sale now; $18,000 for ECs on land tendered from 24 August 2026), and you're committed to staying put for the long haul.</strong></p>
 
       <p>ECs are private condos built by private developers, but sold with HDB-style rules at a discount of roughly 20–25% compared to similar private condos. The land is sold to developers at lower prices, and that saving is passed on to you.</p>
 
@@ -4062,12 +4066,12 @@ const ARTICLES = {
       <h3>The trade-offs</h3>
 
       <ul>
-        <li><strong>Eligibility is strict.</strong> Combined household income must not exceed $16,000 — exceed it by even a dollar at application and you're out. You also can't have owned private property in the last 30 months, and you must form a valid family nucleus.</li>
+        <li><strong>Eligibility is strict.</strong> Combined household income must not exceed $16,000 for ECs on sale now ($18,000 for ECs on land tendered from 24 August 2026) — exceed it by even a dollar at application and you're out. You also can't have owned private property in the last 30 months, and you must form a valid family nucleus.</li>
         <li><strong>Bank loan only, with MSR.</strong> No HDB loans for ECs. Your monthly repayment is capped at 30% of gross income (Mortgage Servicing Ratio), which limits how much you can borrow compared to a private condo purchase, where only the 55% TDSR applies.</li>
         <li><strong>The new 10-year MOP is a serious commitment.</strong> Add roughly 3 years of construction, and a buyer of a new-rules EC could wait about 13 years before selling on the open market. If your life plans might change in 6–7 years, think carefully.</li>
       </ul>
 
-      <p><strong>Best for:</strong> HDB upgraders and sandwiched-class families earning $14,000–$16,000 who want condo living at a discount and are genuinely planning to stay long-term.</p>
+      <p><strong>Best for:</strong> HDB upgraders and sandwiched-class families near the top of the income ceiling who want condo living at a discount and are genuinely planning to stay long-term.</p>
 
       <h2>When Private Property Makes the Most Sense</h2>
 
@@ -4091,7 +4095,7 @@ const ARTICLES = {
         <li><strong>Maintenance fees</strong> typically run $300–$500+ a month for a mid-sized condo.</li>
       </ul>
 
-      <p><strong>Best for:</strong> Households earning above $16,000, investors, buyers who already own property, and anyone who values flexibility over subsidies.</p>
+      <p><strong>Best for:</strong> Households earning above the EC ceiling, investors, buyers who already own property, and anyone who values flexibility over subsidies.</p>
 
       <h2>A Practical Decision Framework</h2>
 
@@ -4101,9 +4105,9 @@ const ARTICLES = {
         <li><strong>What's our gross monthly household income?</strong>
           <ul>
             <li>Under $9,000 → HDB with maximum EHG support</li>
-            <li>$9,000–$14,000 → HDB (BTO or resale), with partial grants</li>
-            <li>$14,000–$16,000 → EC territory, or resale HDB</li>
-            <li>Above $16,000 → Private property (or resale EC, which has no income ceiling)</li>
+            <li>$9,000–$16,000 → HDB (BTO or resale) with partial grants, or an EC now on sale</li>
+            <li>$16,000–$18,000 → ECs on land tendered from 24 August 2026 (the first, such as Canberra Drive and Admiralty Walk, are still to launch), resale HDB, or private property</li>
+            <li>Above $18,000 → Private property (or resale EC, which has no income ceiling)</li>
           </ul>
         </li>
         <li><strong>How soon do we need to move in?</strong>
@@ -4131,7 +4135,7 @@ const ARTICLES = {
       <ul>
         <li><strong>Stretching to a private condo when an EC would do.</strong> If you qualify for an EC, the 20–25% discount on comparable condo living is hard to beat — provided the longer commitment suits your life stage.</li>
         <li><strong>Ignoring the MSR when budgeting for an EC.</strong> Buyers calculate affordability using TDSR logic, then discover the 30% MSR cuts their loan quantum sharply.</li>
-        <li><strong>Letting a pay rise kill EC eligibility.</strong> Income is assessed at application. If a promotion is coming and your household is near $16,000, timing matters.</li>
+        <li><strong>Letting a pay rise kill EC eligibility.</strong> Income is assessed at application. If a promotion is coming and your household is near the ceiling ($16,000 for ECs on sale now), timing matters.</li>
         <li><strong>Buying a Plus or Prime BTO without reading the resale conditions.</strong> The 10-year MOP and subsidy clawback are fine if you're staying — painful if you're not.</li>
         <li><strong>Treating "no ABSD on first property" as the whole story.</strong> Buyer's Stamp Duty (BSD) still applies to everyone, on every purchase, at progressive rates.</li>
       </ul>
@@ -4157,7 +4161,7 @@ const ARTICLES = {
           What is the income ceiling for buying an EC in Singapore?
           <i class="fa-solid fa-plus faq-icon text-violet-600 text-sm"></i>
         </summary>
-        <p class="px-4 pb-4 text-sm text-slate-600">The household income ceiling for a new Executive Condominium is $16,000 per month in gross combined income. This was unchanged in Budget 2026. The ceiling applies only to new ECs bought from developers — resale ECs that have passed privatisation have no income ceiling at all.</p>
+        <p class="px-4 pb-4 text-sm text-slate-600">For ECs on sale now, the household income ceiling is $16,000 a month in gross combined income. From 24 August 2026 the ceiling is $18,000, but only for ECs on land whose tender closed on or after that date (the first are Canberra Drive and Admiralty Walk); existing ECs and their unsold units stay at $16,000. The ceiling applies only to new ECs bought from developers — resale ECs that have passed privatisation have no income ceiling at all.</p>
       </details>
 
       <details class="faq-item border border-slate-200 rounded-2xl mb-3 overflow-hidden">
