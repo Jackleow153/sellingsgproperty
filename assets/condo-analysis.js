@@ -7,10 +7,12 @@ const BSD_TIERS = [[180000,.01],[180000,.02],[640000,.03],[500000,.04],[1500000,
 const $ = s => document.querySelector(s);
 const el = (t, a = {}, h = '') => { const e = document.createElement(t); for (const k in a) e.setAttribute(k, a[k]); if (h) e.innerHTML = h; return e; };
 const num = v => (v === null || v === undefined || v === '') ? null : +v;
-const money = (n, d = 0) => n == null || isNaN(n) ? '–' : (n < 0 ? '−$' : '$') + Math.abs(n).toLocaleString('en-SG', {maximumFractionDigits: d, minimumFractionDigits: d});
-const moneyK = n => { if (n == null) return '–'; const a = Math.abs(n), s = n < 0 ? '−$' : '$'; return a >= 1e6 ? s + (a / 1e6).toFixed(2) + 'M' : s + Math.round(a / 1000).toLocaleString('en-SG') + 'k'; };
+/* One cached formatter per decimal count: toLocaleString builds a new one on every call, which cost ~0.1 s per page on a phone. Same output. */
+const NF_ = {}; const nf = d => NF_[d] || (NF_[d] = new Intl.NumberFormat('en-SG', {maximumFractionDigits: d, minimumFractionDigits: d}));
+const money = (n, d = 0) => n == null || isNaN(n) ? '–' : (n < 0 ? '−$' : '$') + nf(d).format(Math.abs(n));
+const moneyK = n => { if (n == null) return '–'; const a = Math.abs(n), s = n < 0 ? '−$' : '$'; return a >= 1e6 ? s + (a / 1e6).toFixed(2) + 'M' : s + nf(0).format(Math.round(a / 1000)) + 'k'; };
 const pct = (n, d = 1, sign = false) => n == null || isNaN(n) ? '–' : Math.abs(n) < 0.5 * Math.pow(10, -d) ? (0).toFixed(d) + '%' : (n < 0 ? '−' : (sign && n > 0 ? '+' : '')) + Math.abs(n).toFixed(d) + '%';
-const comma = n => n == null ? '–' : Math.round(n).toLocaleString('en-SG');
+const comma = n => n == null ? '–' : nf(0).format(Math.round(n));
 const cagr = (a, b, yrs) => (Math.pow(b / a, 1 / yrs) - 1) * 100;
 const css = v => getComputedStyle(document.getElementById('ca')).getPropertyValue(v).trim();
 const pmt = (rate, years, pv) => { const r = rate / 12, n = years * 12; return r ? pv * r / (1 - Math.pow(1 + r, -n)) : pv / n; };
@@ -682,7 +684,7 @@ function addNear(id) {
     [...box.children].forEach(s => { if (parent !== $('#main')) { const w2 = s.querySelector(':scope > .wrap'); if (w2) { s.append(...w2.childNodes); w2.remove(); } } parent.insertBefore(s, before || null); });
     const menu = $('#menu'); menu.parentElement.hidden = false;
     [['glance', 'At a glance'], ['near', 'Nearby competitors'], ['buyers', 'Who is buying']].reverse().forEach(([k, t]) => { if (!document.getElementById(k) || menu.querySelector(`[data-to="${k}"]`)) return; const b = el('button', {type: 'button', 'data-to': k}, t); b.onclick = () => document.getElementById(k).scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); const first = menu.querySelector('[data-to="scores"], [data-to="xscores"]'); if (first) first.after(b); else menu.prepend(b); obs.observe(document.getElementById(k)); });
-    document.querySelectorAll('#near .tbl, #glance .tbl').forEach(t => { if (t.scrollWidth > t.clientWidth + 4) t.before(el('p', {class: 'swipe'}, 'Swipe the table sideways to see more →')); });
+    swipeHints('#near .tbl, #glance .tbl');
   });
 }
 
@@ -1602,8 +1604,16 @@ function addGrowth(id) {
   const sb = $('#menu [data-to="glance"]') || $('#menu [data-to="xscores"]'); if (sb) sb.after(b); else $('#menu').prepend(b);
   obs.observe($('#growth'));
 }
+/* 'Swipe sideways' hint for wide tables, checked as each table comes near the screen.
+   Measuring every table up front forced a layout of the whole page (~0.5 s on a phone). */
+const swipeIO_ = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const t = e.target; swipeIO_.unobserve(t); if (t.scrollWidth > t.clientWidth + 4 && !(t.previousElementSibling && t.previousElementSibling.classList.contains('swipe'))) t.before(el('p', {class: 'swipe'}, 'Swipe the table sideways to see more →')); }), {rootMargin: '600px 0px'}) : null;
+/* Jumping to a section (menu, buttons) needs real section heights, not the skipped-layout estimates:
+   the first jump on a page lays the whole page out once, then scrolls. */
+{ const sIV = Element.prototype.scrollIntoView; Element.prototype.scrollIntoView = function (o) { const ca = document.getElementById('ca'); if (ca && ca.contains(this) && !ca.classList.contains('cv-off')) { ca.classList.add('cv-off'); void ca.offsetHeight; } return sIV.call(this, o); }; }
+function swipeHints(sel) { document.querySelectorAll(sel).forEach(t => swipeIO_ ? swipeIO_.observe(t) : (t.scrollWidth > t.clientWidth + 4 && t.before(el('p', {class: 'swipe'}, 'Swipe the table sideways to see more →')))); }
 function route() {
   const id = idFromLoc();
+  document.getElementById('ca').classList.remove('cv-off');
   const c = CONDOS.find(x => x.id === id) || CONDOS[0];
   const sk = stdKey(c.id);
   if (sk && !STD[sk]) { loadStd(sk).then(() => { if (idFromLoc() === id) route(); }); return; }
@@ -1621,7 +1631,7 @@ function route() {
     b.onclick = () => { open = !open; document.querySelectorAll('#main details.more').forEach(d => d.open = open); b.textContent = open ? 'Close all details' : 'Open all details'; };
     $('#menu').append(b);
   }
-  document.querySelectorAll('#main .tbl').forEach(t => { if (t.scrollWidth > t.clientWidth + 4 && !(t.previousElementSibling && t.previousElementSibling.classList.contains('swipe'))) t.before(el('p', {class: 'swipe'}, 'Swipe the table sideways to see more →')); });
+  swipeHints('#main .tbl');
   window.scrollTo(0, 0);
 }
 
