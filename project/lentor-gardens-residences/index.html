@@ -50,85 +50,73 @@
         "longitude": "103.8367"
       },
       "additionalProperty": [
-        {
-          "@type": "PropertyValue",
-          "name": "District",
-          "value": "26 (OCR)"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "Developer",
-          "value": "Kingsford Group"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "Tenure",
-          "value": "99-year leasehold (fresh)"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "Site Area",
-          "value": "20,640 sqm"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "Plot Ratio",
-          "value": "2.1 (max GFA 43,343 sqm)"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "Expected TOP",
-          "value": "Q3 2029"
-        }
+        {"@type": "PropertyValue", "name": "Project", "value": "Lentor Gardens Residences"},
+        {"@type": "PropertyValue", "name": "Developer", "value": "Kingsford Group"},
+        {"@type": "PropertyValue", "name": "Location", "value": "Lentor Gardens, D26"},
+        {"@type": "PropertyValue", "name": "Tenure", "value": "99-year leasehold (fresh)"},
+        {"@type": "PropertyValue", "name": "Total units", "value": "499 residential (+3 strata terraces)"},
+        {"@type": "PropertyValue", "name": "Pricing", "value": "$2,350 psf average"}
       ],
       "url": "https://www.sellingsgproperty.com/project/lentor-gardens-residences"
     },
     {
       "@type": "RealEstateListing",
+      "@id": "https://www.sellingsgproperty.com/project/lentor-gardens-residences#listing",
       "name": "Lentor Gardens Residences 2026",
       "description": "Kingsford development in Lentor (D26 OCR). Lowest land bid in the precinct at $920 psf ppr. 499 units plus 3 strata terraces. Launched 18 July 2026: 270 of 499 apartments (54%) sold on launch day at an average of $2,350 psf. Honest data-driven review for HDB upgraders and family buyers.",
-      "url": "https://www.sellingsgproperty.com/project/lentor-gardens-residences",
-      "image": "https://www.sellingsgproperty.com/project/lentor-gardens-residences/lentor-gardens-hero-og.jpg",
-      "brand": {
-        "@type": "Brand",
-        "name": "Kingsford Group"
-      },
+      "url": "https://www.sellingsgproperty.com/project/lentor-gardens-residences/",
+      "image": "https://www.sellingsgproperty.com/project/lentor-gardens-residences/lentor-gardens-hero.webp",
       "about": {
         "@id": "https://www.sellingsgproperty.com/project/lentor-gardens-residences#complex"
       },
-      "author": {
-        "@id": "https://www.sellingsgproperty.com/#jackleow"
-      },
+      "author": { "@id": "https://www.sellingsgproperty.com/#jackleow" },
+      "reviewedBy": { "@id": "https://www.sellingsgproperty.com/#jackleow" },
+      "publisher": { "@id": "https://sg.propnex.com/#organization" },
       "dateModified": "2026-12-02",
       "offers": {
         "@type": "Offer",
         "priceCurrency": "SGD",
-        "price": "2200",
         "priceSpecification": {
           "@type": "UnitPriceSpecification",
           "price": "2350",
-          "minPrice": "2050",
-          "unitText": "per square foot (launch average; entry from about $2,050)"
-        },
-        "availability": "https://schema.org/LimitedAvailability",
-        "validFrom": "2026-07-18"
+          "priceCurrency": "SGD",
+          "unitText": "psf",
+          "description": "$2,350 psf average"
+        }
       }
     },
     {
-      "@type": "Person",
+      "@type": "WebPage",
+      "@id": "https://www.sellingsgproperty.com/project/lentor-gardens-residences/#webpage",
+      "url": "https://www.sellingsgproperty.com/project/lentor-gardens-residences/",
+      "dateModified": "2026-12-02",
+      "author": { "@id": "https://www.sellingsgproperty.com/#jackleow" },
+      "reviewedBy": { "@id": "https://www.sellingsgproperty.com/#jackleow" },
+      "publisher": { "@id": "https://sg.propnex.com/#organization" },
+      "mainEntity": { "@id": "https://www.sellingsgproperty.com/project/lentor-gardens-residences#listing" }
+    },
+    {
+      "@type": "RealEstateAgent",
+      "@id": "https://sg.propnex.com/#organization",
+      "name": "PropNex Realty Pte. Ltd.",
+      "legalName": "PropNex Realty Pte. Ltd.",
+      "url": "https://sg.propnex.com/",
+      "telephone": "+65 6820 8000",
+      "identifier": [
+        {"@type": "PropertyValue", "propertyID": "CEA Estate Agent Licence", "value": "L3008022J"},
+        {"@type": "PropertyValue", "propertyID": "UEN", "value": "199903004H"}
+      ]
+    },
+    {
+      "@type": ["RealEstateAgent", "Person"],
       "@id": "https://www.sellingsgproperty.com/#jackleow",
       "name": "Jack Leow",
-      "url": "https://www.sellingsgproperty.com/about",
-      "jobTitle": "CEA Registered Property Agent (R074023I)",
-      "worksFor": {
-        "@type": "RealEstateAgent",
-        "name": "PropNex Realty Pte Ltd",
-        "url": "https://www.propnex.com/"
-      },
-      "description": "CEA Registered Property Agent (R074023I) at PropNex Realty. Specialising in data-driven analysis of Singapore new launch condominiums.",
-      "sameAs": [
-        "https://www.propnex.com/agent/jack-leow"
-      ]
+      "alternateName": "Leow Thai Chee",
+      "email": "sellingsgproperty@gmail.com",
+      "identifier": {"@type": "PropertyValue", "propertyID": "CEA Registration Number", "value": "R074023I"},
+      "parentOrganization": {"@id": "https://sg.propnex.com/#organization"},
+      "url": "https://www.sellingsgproperty.com/about/",
+      "sameAs": ["https://www.propertyguru.com.sg/agent/jack-leow-14745618", "https://sg.linkedin.com/in/jack-leow"]
     }
   ]
 }
@@ -140,6 +128,12 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
+      {"@type": "Question", "name": "What is the name of Lentor Gardens Residences?", "acceptedAnswer": {"@type": "Answer", "text": "Lentor Gardens Residences"}},
+      {"@type": "Question", "name": "Who is the developer of Lentor Gardens Residences?", "acceptedAnswer": {"@type": "Answer", "text": "Kingsford Group"}},
+      {"@type": "Question", "name": "Where is Lentor Gardens Residences?", "acceptedAnswer": {"@type": "Answer", "text": "Lentor Gardens, D26"}},
+      {"@type": "Question", "name": "What is the tenure of Lentor Gardens Residences?", "acceptedAnswer": {"@type": "Answer", "text": "99-year leasehold (fresh)"}},
+      {"@type": "Question", "name": "How many units does Lentor Gardens Residences have?", "acceptedAnswer": {"@type": "Answer", "text": "499 residential (+3 strata terraces)"}},
+      {"@type": "Question", "name": "What is the pricing for Lentor Gardens Residences?", "acceptedAnswer": {"@type": "Answer", "text": "$2,350 psf average"}},
       {
         "@type": "Question",
         "name": "When did Lentor Gardens Residences launch?",
@@ -679,6 +673,17 @@
 .fa-solid,.fa-regular,.fa-brands{display:inline-block;height:1em;width:1em;vertical-align:-.125em;background-color:currentColor;-webkit-mask:var(--fa) center/contain no-repeat;mask:var(--fa) center/contain no-repeat;font-style:normal}
 .fa-whatsapp{--fa:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath d='M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z'/%3E%3C/svg%3E");width:0.875em}
 </style>
+<style>
+table.facts{width:100%;border-collapse:collapse;background:#fff;border:1px solid #E5DDD0;font-size:1rem;margin:16px 0;color:#1d2733}
+table.facts caption{caption-side:top;text-align:left;font-family:Marcellus,Georgia,serif;font-size:1.45rem;color:#0C1B2A;padding:0 0 10px}
+table.facts th,table.facts td{text-align:left;padding:10px 14px;border-bottom:1px solid #E5DDD0;vertical-align:top;overflow-wrap:anywhere}
+table.facts th{width:38%;font-weight:600;background:#faf8f3;color:#0C1B2A}
+table.facts tr:last-child th,table.facts tr:last-child td{border-bottom:0}
+.byline,.asof{color:#5A6B7B;font-size:.9rem}
+.kf-faq details{background:#fff;border:1px solid #E5DDD0;margin:8px 0;color:#1d2733}
+.kf-faq summary{cursor:pointer;padding:12px 16px;font-weight:600}
+.kf-faq p{margin:0;padding:0 16px 12px}
+</style>
 </head>
 <body>
  
@@ -698,6 +703,27 @@
           <div class="hero-meta-item"><div class="label">Tenure</div><div class="value">99-year (fresh)</div></div>
           <div class="hero-meta-item"><div class="label">Developer</div><div class="value">Kingsford Group</div></div>
           <div class="hero-meta-item"><div class="label">Launched / TOP</div><div class="value">18 Jul 2026 &middot; Q3 2029 (exp.)</div></div>
+        </div>
+        <table class="facts">
+          <caption>Key Facts at a Glance</caption>
+          <tbody>
+            <tr><th scope="row">Project</th><td>Lentor Gardens Residences</td></tr>
+            <tr><th scope="row">Developer</th><td>Kingsford Group</td></tr>
+            <tr><th scope="row">Location</th><td>Lentor Gardens, D26</td></tr>
+            <tr><th scope="row">Tenure</th><td>99-year leasehold (fresh)</td></tr>
+            <tr><th scope="row">Total units</th><td>499 residential (+3 strata terraces)</td></tr>
+            <tr><th scope="row">Pricing</th><td>$2,350 psf average</td></tr>
+          </tbody>
+        </table>
+        <p class="byline">Written and reviewed by Jack Leow (CEA R074023I), PropNex Realty Pte Ltd (CEA Licence L3008022J).</p>
+        <p class="asof">Last updated <time datetime="2026-12-02">2 Dec 2026</time>.</p>
+        <div class="kf-faq">
+          <details><summary>What is the name of Lentor Gardens Residences?</summary><p>Lentor Gardens Residences</p></details>
+          <details><summary>Who is the developer of Lentor Gardens Residences?</summary><p>Kingsford Group</p></details>
+          <details><summary>Where is Lentor Gardens Residences?</summary><p>Lentor Gardens, D26</p></details>
+          <details><summary>What is the tenure of Lentor Gardens Residences?</summary><p>99-year leasehold (fresh)</p></details>
+          <details><summary>How many units does Lentor Gardens Residences have?</summary><p>499 residential (+3 strata terraces)</p></details>
+          <details><summary>What is the pricing for Lentor Gardens Residences?</summary><p>$2,350 psf average</p></details>
         </div>
       </div>
       <div class="hero-visual">
