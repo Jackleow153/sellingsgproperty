@@ -604,7 +604,8 @@ LD_APP = {
                     "Rent check against the same competitors", "Condos selling now judged by their buy-at prices", "Grouped by postal district",
                     "Separate HDB resale transaction gaps"],
     "audience": {"@type": "Audience", "audienceType": "Singapore condo buyers and HDB upgraders"},
-    "provider": {"@id": "https://www.sellingsgproperty.com/#organization"}, "creator": {"@id": "https://www.sellingsgproperty.com/#jackleow"}}
+    "provider": {"@id": "https://www.sellingsgproperty.com/#organization"}, "creator": {"@id": "https://www.sellingsgproperty.com/#jackleow"},
+    "author": {"@id": "https://www.sellingsgproperty.com/#jackleow"}, "reviewedBy": {"@id": "https://www.sellingsgproperty.com/#jackleow"}}
 LD_FAQ = {"@context": "https://schema.org", "@type": "FAQPage",
           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
 

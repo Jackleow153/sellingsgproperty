@@ -61,7 +61,9 @@ h3{font-size:1.2rem;margin:1.6rem 0 .5rem}
 .cta-card h2,.cta-card h3{color:#fff;margin-top:0}
 .cta-card p{font-size:.95rem}
 /* Fact table */
-table.facts{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);font-size:.95rem}
+table.facts{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);font-size:.95rem;margin-top:8px}
+table.facts caption{caption-side:top;text-align:left;font-family:Marcellus,Georgia,serif;font-size:clamp(1.35rem,3vw,1.7rem);color:var(--navy);font-weight:400;padding:0 0 10px}
+.byline{font-size:.95rem;color:var(--navy);margin:14px 0 0}
 table.facts th,table.facts td{overflow-wrap:anywhere;text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
 table.facts th{width:36%;overflow-wrap:anywhere;font-weight:600;color:var(--navy);background:#faf8f3}
 table.facts tr:last-child th,table.facts tr:last-child td{border-bottom:0}

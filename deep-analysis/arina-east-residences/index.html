@@ -56,7 +56,10 @@
         "url": "https://www.sellingsgproperty.com",
         "name": "SellingSgProperty",
         "description": "Singapore's trusted platform for new launch condos and resale condos 2026. You pay nothing — we're paid by the developer. Expert comparison guides for new launch vs resale.",
-        "publisher": { "@id": "https://www.sellingsgproperty.com/#organization" }
+        "publisher": { "@id": "https://www.sellingsgproperty.com/#organization" },
+        "author": { "@id": "https://www.sellingsgproperty.com/#jackleow" },
+        "reviewedBy": { "@id": "https://www.sellingsgproperty.com/#jackleow" },
+        "dateModified": "2026-12-02"
       },
       {
         "@type": "Organization",
@@ -65,18 +68,42 @@
         "url": "https://www.sellingsgproperty.com",
         "logo": "https://www.sellingsgproperty.com/assets/icon-512.png",
         "description": "Platform where you pay nothing — we're paid by the developer. Connecting Singapore buyers directly to 2025-2026 new launch condo developers. In-depth new launch vs resale condo comparisons and guides.",
-        "contactPoint": { "@type": "ContactPoint", "telephone": "+65-8062-1538", "contactType": "customer service", "availableLanguage": ["English", "Chinese"] },
+        "contactPoint": { "@type": "ContactPoint", "email": "sellingsgproperty@gmail.com", "contactType": "customer service", "availableLanguage": ["English", "Chinese"] },
         "areaServed": "Singapore",
         "knowsAbout": ["Singapore real estate 2026", "HDB upgrading", "ABSD rules", "New launch condos", "Resale condos", "New launch vs resale", "Property decoupling", "CPF for private property"]
       },
       {
-        "@type": "Person",
+        "@type": "RealEstateAgent",
+        "@id": "https://sg.propnex.com/#organization",
+        "name": "PropNex Realty Pte. Ltd.",
+        "legalName": "PropNex Realty Pte. Ltd.",
+        "url": "https://sg.propnex.com/",
+        "telephone": "+65 6820 8000",
+        "identifier": [
+          {"@type": "PropertyValue", "propertyID": "CEA Estate Agent Licence", "value": "L3008022J"},
+          {"@type": "PropertyValue", "propertyID": "UEN", "value": "199903004H"}
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "480 Lorong 6 Toa Payoh, #10-01 HDB Hub East Wing",
+          "addressLocality": "Singapore",
+          "postalCode": "310480",
+          "addressCountry": "SG"
+        }
+      },
+      {
+        "@type": ["RealEstateAgent", "Person"],
         "@id": "https://www.sellingsgproperty.com/#jackleow",
         "name": "Jack Leow",
-        "jobTitle": "Real Estate Strategist",
-        "description": "Singapore property analyst helping HDB upgraders and investors navigate 2026 new launches, resale condos, ABSD, new launch vs resale comparisons, decoupling and buyer psychology with data-driven insights.",
-        "sameAs": ["https://sg.linkedin.com/in/jack-leow"],
-        "worksFor": { "@id": "https://www.sellingsgproperty.com/#organization" },
+        "alternateName": "Leow Thai Chee",
+        "jobTitle": "Property Agent",
+        "email": "sellingsgproperty@gmail.com",
+        "identifier": {"@type": "PropertyValue", "propertyID": "CEA Registration Number", "value": "R074023I"},
+        "parentOrganization": { "@id": "https://sg.propnex.com/#organization" },
+        "worksFor": { "@id": "https://sg.propnex.com/#organization" },
+        "url": "https://www.sellingsgproperty.com/about/",
+        "sameAs": ["https://www.propertyguru.com.sg/agent/jack-leow-14745618", "https://sg.linkedin.com/in/jack-leow"],
+        "areaServed": {"@type": "Country", "name": "Singapore"},
         "knowsAbout": ["Singapore property market 2026", "HDB to condo upgrade", "ABSD optimization", "New launch condos vs resale", "New launch investment", "Resale condo strategy"]
       },
       {
@@ -3436,7 +3463,7 @@ function toggleAmortization(){
         </div>
     </div>
 
-        <script src="/assets/app.js?v=66589008"></script>
+        <script src="/assets/app.js?v=5d7a9ae7"></script>
 <footer class="bg-white border-t py-10 text-xs text-slate-600">
         <div class="max-w-screen-2xl mx-auto px-8">
             <div class="max-w-6xl space-y-3 leading-relaxed">

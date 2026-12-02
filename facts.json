@@ -1,0 +1,3093 @@
+{
+  "note": "Copied from each page Key Facts at a Glance table. No figure is added here that is not in that table.",
+  "agent": {
+    "name": "Jack Leow",
+    "ceaRegistration": "R074023I",
+    "agency": "PropNex Realty Pte. Ltd.",
+    "agencyLicence": "L3008022J"
+  },
+  "pages": [
+    {
+      "name": "Union Square Residences",
+      "url": "https://www.sellingsgproperty.com/project/union-square-residences/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Union Square Residences"
+        },
+        {
+          "name": "Developer",
+          "value": "City Developments Limited (CDL) (entity: CDL Libra/Conservo/Centro)"
+        },
+        {
+          "name": "Location",
+          "value": "Havelock Road, District 01 (RCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 Years Leasehold"
+        },
+        {
+          "name": "Total units",
+          "value": "366"
+        },
+        {
+          "name": "Pricing",
+          "value": "$3,200 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Aurea",
+      "url": "https://www.sellingsgproperty.com/project/aurea/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Aurea"
+        },
+        {
+          "name": "Developer",
+          "value": "GMC Property Pte. Ltd. (JV: Far East Organization & Perennial Holdings)"
+        },
+        {
+          "name": "Location",
+          "value": "Beach Road, District 07 (CCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 Years Leasehold"
+        },
+        {
+          "name": "Total units",
+          "value": "188"
+        },
+        {
+          "name": "Pricing",
+          "value": "$3,005 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "The Collective at One Sophia",
+      "url": "https://www.sellingsgproperty.com/project/the-collective-at-one-sophia/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "The Collective at One Sophia"
+        },
+        {
+          "name": "Developer",
+          "value": "Sophia Residential Pte Ltd / Sophia Commercial Pte Ltd (JV: CEL Development, SingHaiyi Crystal & Ultra Infinity)"
+        },
+        {
+          "name": "Location",
+          "value": "Sophia Road, District 09 (CCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 Years Leasehold"
+        },
+        {
+          "name": "Total units",
+          "value": "367"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,750 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "The Orie",
+      "url": "https://www.sellingsgproperty.com/project/the-orie/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "The Orie"
+        },
+        {
+          "name": "Developer",
+          "value": "City Developments Ltd, Frasers Property & Sekisui House (entity: Transcend Residential (Toa Payoh) Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Lorong 1 Toa Payoh, District 12 (RCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 Years Leasehold"
+        },
+        {
+          "name": "Total units",
+          "value": "777"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,704 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Arina East Residences",
+      "url": "https://www.sellingsgproperty.com/project/arina-east-residences/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Arina East Residences"
+        },
+        {
+          "name": "Developer",
+          "value": "ZACD LV Development Pte Ltd (ZACD Group, Welltech Construction (Qingjian) & FRX Capital)"
+        },
+        {
+          "name": "Location",
+          "value": "Tanjong Rhu Road, District 15 (RCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "Freehold"
+        },
+        {
+          "name": "Total units",
+          "value": "107"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,811 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Meyer Blue",
+      "url": "https://www.sellingsgproperty.com/project/meyer-blue/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Meyer Blue"
+        },
+        {
+          "name": "Developer",
+          "value": "UOL Group & Singapore Land (entity: United Venture Development (Meyer) Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "83 Meyer Road, District 15 (RCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "Freehold"
+        },
+        {
+          "name": "Total units",
+          "value": "226"
+        },
+        {
+          "name": "Pricing",
+          "value": "$3,260 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Emerald of Katong",
+      "url": "https://www.sellingsgproperty.com/project/emerald-of-katong/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Emerald of Katong"
+        },
+        {
+          "name": "Developer",
+          "value": "Sim Lian Group (entity: Sim Lian JV (Katong) Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Jalan Tembusu, District 15 (RCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 Years Leasehold (fr. 2023)"
+        },
+        {
+          "name": "Total units",
+          "value": "846"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,621 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Bagnall Haus",
+      "url": "https://www.sellingsgproperty.com/project/bagnall-haus/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Bagnall Haus"
+        },
+        {
+          "name": "Developer",
+          "value": "Roxy-Pacific Holdings (entity: RL Bagnall Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Upper East Coast Road, District 16 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "Freehold"
+        },
+        {
+          "name": "Total units",
+          "value": "113"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,490 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Kassia",
+      "url": "https://www.sellingsgproperty.com/project/kassia/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Kassia"
+        },
+        {
+          "name": "Developer",
+          "value": "Tripartite Developers (Hong Leong Holdings, CDL & TID) (Tripartite Developers Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Flora Drive, District 17 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "Freehold"
+        },
+        {
+          "name": "Total units",
+          "value": "276"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,032 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Parktown Residence",
+      "url": "https://www.sellingsgproperty.com/project/parktown-residence/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Parktown Residence"
+        },
+        {
+          "name": "Developer",
+          "value": "UOL, CapitaLand Development & Singapore Land (entity: Topaz Residential/Commercial Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Tampines Street 62, District 18 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 Years Leasehold"
+        },
+        {
+          "name": "Total units",
+          "value": "1,193"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,360 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Chuan Park",
+      "url": "https://www.sellingsgproperty.com/project/chuan-park/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Chuan Park"
+        },
+        {
+          "name": "Developer",
+          "value": "Kingsford Development & MCC Land (entity: Chuan Park Development Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Lorong Chuan, District 19 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH (fr. 2024)"
+        },
+        {
+          "name": "Total units",
+          "value": "916"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,579 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "8@BT",
+      "url": "https://www.sellingsgproperty.com/project/8-bt/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "8@BT"
+        },
+        {
+          "name": "Developer",
+          "value": "Bukit Sembawang Estates (entity: Bukit One Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "6 / 8 Bukit Timah Link, District 21 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH (fr. 2023)"
+        },
+        {
+          "name": "Total units",
+          "value": "158"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,674 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Nava Grove",
+      "url": "https://www.sellingsgproperty.com/project/nava-grove/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Nava Grove"
+        },
+        {
+          "name": "Developer",
+          "value": "MCL Land & Sinarmas Land (entity: Golden Ray Edge 3 Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "38–42 Pine Grove, District 21 (RCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH (fr. 2024)"
+        },
+        {
+          "name": "Total units",
+          "value": "552"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,448 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Sora",
+      "url": "https://www.sellingsgproperty.com/project/sora/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Sora"
+        },
+        {
+          "name": "Developer",
+          "value": "SingHaiyi, Chip Eng Seng (CEL) & KSH Holdings (entity: Lakeside Residential Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "72 Yuan Ching Road, District 22 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "440"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,160 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Norwood Grand",
+      "url": "https://www.sellingsgproperty.com/project/norwood-grand/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Norwood Grand"
+        },
+        {
+          "name": "Developer",
+          "value": "CDL (entity: CDL Stellar Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Champions Way, District 25 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH (fr. 2023)"
+        },
+        {
+          "name": "Total units",
+          "value": "348"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,067 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Springleaf Residence",
+      "url": "https://www.sellingsgproperty.com/project/springleaf-residence/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Springleaf Residence"
+        },
+        {
+          "name": "Developer",
+          "value": "GuocoLand & Hong Leong Holdings (entity: Springleaf Residence Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Upper Thomson Road, District 26 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH (fr. 2024)"
+        },
+        {
+          "name": "Total units",
+          "value": "941"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,175 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Coastal Cabana (EC)",
+      "url": "https://www.sellingsgproperty.com/project/coastal-cabana-ec/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Coastal Cabana (EC)"
+        },
+        {
+          "name": "Developer",
+          "value": "Qingjian Realty, Forsea Holdings, ZACD Group & Jianan Capital (entity: Pasir Ris Development Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Jalan Loyang Besar, District 17 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH (EC)"
+        },
+        {
+          "name": "Total units",
+          "value": "748"
+        },
+        {
+          "name": "Pricing",
+          "value": "$1,734 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Narra Residences",
+      "url": "https://www.sellingsgproperty.com/project/narra-residences/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Narra Residences"
+        },
+        {
+          "name": "Developer",
+          "value": "Santarli Realty & Apex Asia (+ partners) (entity: Dairy Farm Walk JV Development Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Dairy Farm Walk, District 23 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "540"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,180 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Newport Residences",
+      "url": "https://www.sellingsgproperty.com/project/newport-residences/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Newport Residences"
+        },
+        {
+          "name": "Developer",
+          "value": "CDL (entity: CDL Pisces Commercial / Serviced Residences / Hong Leong Properties Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "80 Anson Road, District 02 (CCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "Freehold"
+        },
+        {
+          "name": "Total units",
+          "value": "246"
+        },
+        {
+          "name": "Pricing",
+          "value": "$3,370 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "River Modern",
+      "url": "https://www.sellingsgproperty.com/project/river-modern/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "River Modern"
+        },
+        {
+          "name": "Developer",
+          "value": "GuocoLand (entity: River Modern Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "River Valley Green, District 09 (CCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "455"
+        },
+        {
+          "name": "Pricing",
+          "value": "$3,266 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Rivelle Tampines (EC)",
+      "url": "https://www.sellingsgproperty.com/project/rivelle-tampines-ec/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Rivelle Tampines (EC)"
+        },
+        {
+          "name": "Developer",
+          "value": "Sim Lian Group (entity: Sim Lian JV (Tampines 7) Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Tampines Street 95 (Tampines West), District 18 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH (EC)"
+        },
+        {
+          "name": "Total units",
+          "value": "572"
+        },
+        {
+          "name": "Pricing",
+          "value": "$1,893 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Pinery Residences",
+      "url": "https://www.sellingsgproperty.com/project/pinery-residences/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Pinery Residences"
+        },
+        {
+          "name": "Developer",
+          "value": "Hoi Hup Realty & Sunway MCL (entity: Hoi Hup Sunway Tampines Residential / Commercial Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Tampines Street 94 (Tampines West), District 18 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "588"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,546 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Tengah Garden Residences",
+      "url": "https://www.sellingsgproperty.com/project/tengah-garden-residences/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Tengah Garden Residences"
+        },
+        {
+          "name": "Developer",
+          "value": "Hong Leong Holdings, GuocoLand & CSC Land Group (entity: Tengah Garden Development Pte Ltd / TGA Development Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Tengah Garden Walk / Avenue (Tengah), District 24 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH (fr. 2025)"
+        },
+        {
+          "name": "Total units",
+          "value": "863"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,120 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Vela Bay",
+      "url": "https://www.sellingsgproperty.com/project/vela-bay/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Vela Bay"
+        },
+        {
+          "name": "Developer",
+          "value": "SingHaiyi Group + Haiyi Holdings & Chuan Capital (entity: Bayshore Walk Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Bayshore Road / Bayshore Walk (Bayshore precinct, Bedok), District 16 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH (fr. 2025)"
+        },
+        {
+          "name": "Total units",
+          "value": "515"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,886 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Hudson Place Residences",
+      "url": "https://www.sellingsgproperty.com/project/hudson-place-residences/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Hudson Place Residences"
+        },
+        {
+          "name": "Developer",
+          "value": "Qingjian Realty, Forsea Holdings, CYZ Land & Jianan Capital (entity: Media Circle Alpha Development Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Media Circle (one-north / Queenstown planning area), District 05 (RCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH (fr. 2025)"
+        },
+        {
+          "name": "Total units",
+          "value": "327"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,458 psf (reported average)"
+        }
+      ]
+    },
+    {
+      "name": "Lentor Gardens Residences",
+      "url": "https://www.sellingsgproperty.com/project/lentor-gardens-residences/",
+      "date": "2026-12-02",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Lentor Gardens Residences"
+        },
+        {
+          "name": "Developer",
+          "value": "Kingsford Group"
+        },
+        {
+          "name": "Location",
+          "value": "Lentor Gardens, D26"
+        },
+        {
+          "name": "Tenure",
+          "value": "99-year leasehold (fresh)"
+        },
+        {
+          "name": "Total units",
+          "value": "499 residential (+3 strata terraces)"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,350 psf average"
+        }
+      ]
+    },
+    {
+      "name": "Sophia Meadow",
+      "url": "https://www.sellingsgproperty.com/project/sophia-meadow/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Sophia Meadow"
+        },
+        {
+          "name": "Developer",
+          "value": "Sin Thai Hin Development (Pte) Ltd"
+        },
+        {
+          "name": "Location",
+          "value": "132 Sophia Road (Mount Sophia), District 09 (CCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "103-year leasehold (from 15 Mar 2024)"
+        },
+        {
+          "name": "Total units",
+          "value": "41"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,802 psf average at launch; from $1.27M"
+        }
+      ]
+    },
+    {
+      "name": "Thomson Reserve",
+      "url": "https://www.sellingsgproperty.com/project/thomson-reserve-condo/",
+      "date": "2026-12-02",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Thomson Reserve"
+        },
+        {
+          "name": "Developer",
+          "value": "UOL · SingLand · CapitaLand JV"
+        },
+        {
+          "name": "Location",
+          "value": "11A Bright Hill Drive, D20"
+        },
+        {
+          "name": "Tenure",
+          "value": "Fresh 99-year leasehold"
+        },
+        {
+          "name": "Total units",
+          "value": "1,268"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,900 psf average"
+        }
+      ]
+    },
+    {
+      "name": "Dunearn House",
+      "url": "https://www.sellingsgproperty.com/project/dunearn-house/",
+      "date": "2026-12-02",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Dunearn House"
+        },
+        {
+          "name": "Developer",
+          "value": "Frasers · Sekisui House · CSC Land"
+        },
+        {
+          "name": "Location",
+          "value": "Dunearn Road, District 11"
+        },
+        {
+          "name": "Tenure",
+          "value": "99-year leasehold (from 2025)"
+        },
+        {
+          "name": "Total units",
+          "value": "380"
+        },
+        {
+          "name": "Pricing",
+          "value": "S$3,140 (Jul 2026)"
+        }
+      ]
+    },
+    {
+      "name": "Duet@Emily",
+      "url": "https://www.sellingsgproperty.com/project/duet-emily/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Duet@Emily"
+        },
+        {
+          "name": "Developer",
+          "value": "ZACD Property Pte Ltd (ZACD Group)"
+        },
+        {
+          "name": "Location",
+          "value": "Mount Emily Road (Nos. 2, 4 & 6), District 09 (CCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "Freehold"
+        },
+        {
+          "name": "Total units",
+          "value": "20"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,500 psf average at launch; from $1.01M"
+        }
+      ]
+    },
+    {
+      "name": "Lucerne Grand",
+      "url": "https://www.sellingsgproperty.com/project/lucerne-grand/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Lucerne Grand"
+        },
+        {
+          "name": "Developer",
+          "value": "City Developments Limited (entity: CDL Polaris Properties Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Lakeside Drive (Jurong Lake District), District 22 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "570"
+        },
+        {
+          "name": "Pricing",
+          "value": "$2,480 psf average at launch; from $1.5M"
+        }
+      ]
+    },
+    {
+      "name": "Amberwood at Holland",
+      "url": "https://www.sellingsgproperty.com/project/amberwood-at-holland/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Amberwood at Holland"
+        },
+        {
+          "name": "Developer",
+          "value": "Sim Lian Group (entity: Sim Lian JV (Holland) Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "30–52 Holland Link (Holland Plain), District 10 (CCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "212"
+        },
+        {
+          "name": "Pricing",
+          "value": "$3,019 psf average at launch; from $2.52M"
+        }
+      ]
+    },
+    {
+      "name": "One Chuan Grove",
+      "url": "https://www.sellingsgproperty.com/project/one-chuan-grove/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "One Chuan Grove"
+        },
+        {
+          "name": "Developer",
+          "value": "Chuan Grove Pte Ltd (Sing Holdings Residential 65%, Sunway Developments 35%)"
+        },
+        {
+          "name": "Location",
+          "value": "Chuan Grove, off Lorong Chuan, District 19 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99-year leasehold"
+        },
+        {
+          "name": "Total units",
+          "value": "1,056 (planned)"
+        },
+        {
+          "name": "Est. TOP",
+          "value": "Expected completion 2030 (developer; no official TOP date published)"
+        }
+      ]
+    },
+    {
+      "name": "Wynwood Grand (EC)",
+      "url": "https://www.sellingsgproperty.com/project/wynwood-grand-ec/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Wynwood Grand (EC)"
+        },
+        {
+          "name": "Developer",
+          "value": "City Developments Limited (entity: CDL Divine Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Woodlands Drive 17 (Woodlands South), District 25 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH (EC)"
+        },
+        {
+          "name": "Total units",
+          "value": "430 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "~300m to Woodlands South (TE3) MRT"
+        }
+      ]
+    },
+    {
+      "name": "Solano Grand (EC)",
+      "url": "https://www.sellingsgproperty.com/project/solano-grand-ec/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Solano Grand (EC)"
+        },
+        {
+          "name": "Developer",
+          "value": "City Developments Limited (entity: CDL Constellation Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Senja Close (Bukit Panjang), District 23 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH (EC)"
+        },
+        {
+          "name": "Total units",
+          "value": "302 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "~6 min walk to Jelapang LRT; 2 stops to Bukit Panjang (DT1) MRT"
+        }
+      ]
+    },
+    {
+      "name": "Sembawang Road EC",
+      "url": "https://www.sellingsgproperty.com/project/sembawang-road-ec/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Sembawang Road EC"
+        },
+        {
+          "name": "Developer",
+          "value": "Oriental Pacific Development Pte Ltd"
+        },
+        {
+          "name": "Location",
+          "value": "Sembawang Road (Sembawang), District 27 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH (EC)"
+        },
+        {
+          "name": "Total units",
+          "value": "265 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "~500m to Canberra (NS12) MRT"
+        }
+      ]
+    },
+    {
+      "name": "Chencharu Central Residences",
+      "url": "https://www.sellingsgproperty.com/project/chencharu-central-residences/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Chencharu Central Residences"
+        },
+        {
+          "name": "Developer",
+          "value": "Evia Real Estate, Gamuda Land & Ho Lee Group (entities: Evia MCS, Gamuda (Singapore), H108)"
+        },
+        {
+          "name": "Location",
+          "value": "Chencharu Close (Khatib, Yishun), District 27 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "875 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "~8–10 min walk to Khatib (NS14) MRT"
+        }
+      ]
+    },
+    {
+      "name": "Dorset Gardens",
+      "url": "https://www.sellingsgproperty.com/project/dorset-gardens/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Dorset Gardens"
+        },
+        {
+          "name": "Developer",
+          "value": "UOL Group, Singapore Land Group & Kheng Leong (entity: United Venture Development (2022) Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Dorset Road (Farrer Park), District 08 (RCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "428 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Next to Farrer Park (NE8) MRT"
+        }
+      ]
+    },
+    {
+      "name": "Hougang Central (mixed-use)",
+      "url": "https://www.sellingsgproperty.com/project/hougang-central-mixed-use/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Hougang Central (mixed-use)"
+        },
+        {
+          "name": "Developer",
+          "value": "UOL Group, CapitaLand Development, Singapore Land Group & Kheng Leong (commercial: CapitaLand Integrated Commercial Trust)"
+        },
+        {
+          "name": "Location",
+          "value": "Hougang Central / Hougang Avenue 10, District 19 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "830 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Above Hougang (NE14) MRT; Cross Island Line interchange planned"
+        }
+      ]
+    },
+    {
+      "name": "Telok Blangah Road (GLS)",
+      "url": "https://www.sellingsgproperty.com/project/telok-blangah-road-gls/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Telok Blangah Road (GLS)"
+        },
+        {
+          "name": "Developer",
+          "value": "Kingsford Group (entity: Kingsford Huray Development Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Telok Blangah Road (Berlayar, former Keppel Club), District 04 (RCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "745 (planned)"
+        }
+      ]
+    },
+    {
+      "name": "Bedok Rise (GLS)",
+      "url": "https://www.sellingsgproperty.com/project/bedok-rise-gls/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Bedok Rise (GLS)"
+        },
+        {
+          "name": "Developer",
+          "value": "Allgreen Properties (entity: Bellis Residential Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "Bedok Rise (Tanah Merah), District 16 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "380 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Next to Tanah Merah (EW4) MRT"
+        }
+      ]
+    },
+    {
+      "name": "Bukit Timah Road (Newton GLS)",
+      "url": "https://www.sellingsgproperty.com/project/bukit-timah-road-newton-gls/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Bukit Timah Road (Newton GLS)"
+        },
+        {
+          "name": "Developer",
+          "value": "HH Investment Pte Ltd (Huang Hsiang Construction)"
+        },
+        {
+          "name": "Location",
+          "value": "Bukit Timah Road (Newton), District 11 (CCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "340 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Next to Newton (NS21/DT11) MRT interchange"
+        }
+      ]
+    },
+    {
+      "name": "Tanjong Rhu Road (GLS)",
+      "url": "https://www.sellingsgproperty.com/project/tanjong-rhu-road-gls/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Tanjong Rhu Road (GLS)"
+        },
+        {
+          "name": "Developer",
+          "value": "City Developments Limited & Woh Hup (90:10; entities CDL Constellation, Bedrock Ventures)"
+        },
+        {
+          "name": "Location",
+          "value": "Tanjong Rhu Road, District 15 (RCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "520 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "~10 min walk to Tanjong Rhu (TE23) MRT"
+        }
+      ]
+    },
+    {
+      "name": "Dover Drive (GLS)",
+      "url": "https://www.sellingsgproperty.com/project/dover-drive-gls/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Dover Drive (GLS)"
+        },
+        {
+          "name": "Developer",
+          "value": "Qingjian Realty, Forsea Holdings & Jianan Capital (JV)"
+        },
+        {
+          "name": "Location",
+          "value": "Dover Drive (Dover-Medway, one-north), District 05 (RCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "625 (planned)"
+        }
+      ]
+    },
+    {
+      "name": "Kallang Close (GLS)",
+      "url": "https://www.sellingsgproperty.com/project/kallang-close-gls/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Kallang Close (GLS)"
+        },
+        {
+          "name": "Developer",
+          "value": "Frasers Property & Mitsubishi Estate (entities: Frasers Property Phoenix, MJR Investment)"
+        },
+        {
+          "name": "Location",
+          "value": "Kallang Close (Kallang River), District 14 (RCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "470 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Close to Kallang (EW10) MRT"
+        }
+      ]
+    },
+    {
+      "name": "Holland Plain (Sim Lian, 2nd site)",
+      "url": "https://www.sellingsgproperty.com/project/holland-plain-sim-lian-2nd-site/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Holland Plain (Sim Lian, 2nd site)"
+        },
+        {
+          "name": "Developer",
+          "value": "Sim Lian Group (Sim Lian Land & Sim Lian Development)"
+        },
+        {
+          "name": "Location",
+          "value": "Holland Plain (off Old Holland Road), District 10 (CCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "280 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "~15 min walk to King Albert Park (DT6) MRT"
+        }
+      ]
+    },
+    {
+      "name": "Dunearn Road (Turf City 2nd site)",
+      "url": "https://www.sellingsgproperty.com/project/dunearn-road-turf-city-2nd-site/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Dunearn Road (Turf City 2nd site)"
+        },
+        {
+          "name": "Developer",
+          "value": "Wing Tai Holdings & Metro Holdings (entities: Winrich Investment, Metrobilt Construction)"
+        },
+        {
+          "name": "Location",
+          "value": "Dunearn Road (Bukit Timah Turf City), District 11 (CCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "330 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Near Sixth Avenue (DT7) MRT; future Turf City (CRL) station in precinct"
+        }
+      ]
+    },
+    {
+      "name": "Lentor Central (GLS, 4th site)",
+      "url": "https://www.sellingsgproperty.com/project/lentor-central-gls-4th-site/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Lentor Central (GLS, 4th site)"
+        },
+        {
+          "name": "Developer",
+          "value": "GuocoLand, Intrepid Investments & TID Residential (Hong Leong Group JV)"
+        },
+        {
+          "name": "Location",
+          "value": "Lentor Central (Lentor Hills), District 26 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "553 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Next to Lentor (TE5) MRT"
+        }
+      ]
+    },
+    {
+      "name": "River Opus",
+      "url": "https://www.sellingsgproperty.com/project/river-opus/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "River Opus"
+        },
+        {
+          "name": "Developer",
+          "value": "Frasers Property (51%) & Mitsubishi Estate (49%)"
+        },
+        {
+          "name": "Location",
+          "value": "491 River Valley Road (Singapore River), District 10 (CCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "999-year leasehold"
+        },
+        {
+          "name": "Total units",
+          "value": "407 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Near Great World (TE15) MRT"
+        }
+      ]
+    },
+    {
+      "name": "Woodlands Drive 17 EC (Sim Lian)",
+      "url": "https://www.sellingsgproperty.com/project/woodlands-drive-17-ec-sim-lian/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Woodlands Drive 17 EC (Sim Lian)"
+        },
+        {
+          "name": "Developer",
+          "value": "Sim Lian Group (Sim Lian Land & Sim Lian Development)"
+        },
+        {
+          "name": "Location",
+          "value": "Woodlands Drive 17 (Woodlands South), District 25 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH (EC)"
+        },
+        {
+          "name": "Total units",
+          "value": "560 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Close to Woodlands South (TE3) MRT"
+        }
+      ]
+    },
+    {
+      "name": "Miltonia Close EC",
+      "url": "https://www.sellingsgproperty.com/project/miltonia-close-ec/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Miltonia Close EC"
+        },
+        {
+          "name": "Developer",
+          "value": "Hoi Hup Realty Pte Ltd"
+        },
+        {
+          "name": "Location",
+          "value": "Miltonia Close (Yishun), District 27 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH (EC)"
+        },
+        {
+          "name": "Total units",
+          "value": "450 (planned)"
+        }
+      ]
+    },
+    {
+      "name": "Upper Thomson Road (Parcel A)",
+      "url": "https://www.sellingsgproperty.com/project/upper-thomson-road-parcel-a/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Upper Thomson Road (Parcel A)"
+        },
+        {
+          "name": "Developer",
+          "value": "Wee Hur Property & GSC Holdings"
+        },
+        {
+          "name": "Location",
+          "value": "Upper Thomson Road (Springleaf), District 26 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "595 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Springleaf (TE4), next to the site (reported)"
+        }
+      ]
+    },
+    {
+      "name": "Lorong Puntong (Sin Ming Avenue GLS)",
+      "url": "https://www.sellingsgproperty.com/project/lorong-puntong-sin-ming-avenue-gls/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Lorong Puntong (Sin Ming Avenue GLS)"
+        },
+        {
+          "name": "Developer",
+          "value": "Eco World Development (S) Pte Ltd"
+        },
+        {
+          "name": "Location",
+          "value": "Lorong Puntong / Sin Ming Avenue (near Bright Hill MRT), District 20 (RCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "140 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Bright Hill (TE7), nearby"
+        }
+      ]
+    },
+    {
+      "name": "Dairy Farm Walk (2026 GLS site)",
+      "url": "https://www.sellingsgproperty.com/project/dairy-farm-walk-2026-gls-site/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Dairy Farm Walk (2026 GLS site)"
+        },
+        {
+          "name": "Developer",
+          "value": "ABR Holdings, LWH Holdings, Macly Capital & RP Ventures (Roxy-Pacific)"
+        },
+        {
+          "name": "Location",
+          "value": "Dairy Farm Walk (Dairy Farm), District 23 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "480 (planned)"
+        }
+      ]
+    },
+    {
+      "name": "Berlayar Drive (GLS)",
+      "url": "https://www.sellingsgproperty.com/project/berlayar-drive-gls/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Berlayar Drive (GLS)"
+        },
+        {
+          "name": "Developer",
+          "value": "Intrepid Investments & GuocoLand (Singapore) (Hong Leong Group)"
+        },
+        {
+          "name": "Location",
+          "value": "Berlayar Drive (former Keppel Club, Greater Southern Waterfront), District 04 (RCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "415 (planned)"
+        }
+      ]
+    },
+    {
+      "name": "Peck Hay Road (GLS)",
+      "url": "https://www.sellingsgproperty.com/project/peck-hay-road-gls/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Peck Hay Road (GLS)"
+        },
+        {
+          "name": "Developer",
+          "value": "City Developments Limited & Hong Leong Group (entities: CDL Constellation, Garden Estates)"
+        },
+        {
+          "name": "Location",
+          "value": "Peck Hay Road (Newton), District 09 (CCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "315 (planned)"
+        }
+      ]
+    },
+    {
+      "name": "River Valley Green (Parcel C)",
+      "url": "https://www.sellingsgproperty.com/project/river-valley-green-parcel-c/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "River Valley Green (Parcel C)"
+        },
+        {
+          "name": "Developer",
+          "value": "Sunway MCL & CSC Land Group (entities: SMCL Haven 3, CSC Land Group (Singapore))"
+        },
+        {
+          "name": "Location",
+          "value": "River Valley Green (Great World), District 09 (CCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "470 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Great World (TE15), nearby"
+        }
+      ]
+    },
+    {
+      "name": "Bayshore Drive (mixed-use GLS)",
+      "url": "https://www.sellingsgproperty.com/project/bayshore-drive-mixed-use-gls/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Bayshore Drive (mixed-use GLS)"
+        },
+        {
+          "name": "Developer",
+          "value": "Frasers Property-led consortium with Sunway MCL, Sekisui House & Lum Chang (entities: Gemini Residential, Gemini Trustee)"
+        },
+        {
+          "name": "Location",
+          "value": "Bayshore Drive (Bedok South), District 16 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "1,280 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Bedok South (TE30), under construction"
+        }
+      ]
+    },
+    {
+      "name": "New Upper Changi Road (GLS)",
+      "url": "https://www.sellingsgproperty.com/project/new-upper-changi-road-gls/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "New Upper Changi Road (GLS)"
+        },
+        {
+          "name": "Developer",
+          "value": "UOL Group, Singapore Land Group & CapitaLand Development (entities: United Venture Development (Daisy), CL Sapphire)"
+        },
+        {
+          "name": "Location",
+          "value": "New Upper Changi Road (Bedok), District 16 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "1,010 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Bedok (EW5), walking distance (reported)"
+        }
+      ]
+    },
+    {
+      "name": "Marina Gardens Lane (2026 GLS site)",
+      "url": "https://www.sellingsgproperty.com/project/marina-gardens-lane-2026-gls-site/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Marina Gardens Lane (2026 GLS site)"
+        },
+        {
+          "name": "Developer",
+          "value": "EL Development Pte Ltd"
+        },
+        {
+          "name": "Location",
+          "value": "Marina Gardens Lane (Marina South), District 01 (RCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "390 (planned)"
+        }
+      ]
+    },
+    {
+      "name": "Orchard Boulevard (2026 GLS site)",
+      "url": "https://www.sellingsgproperty.com/project/orchard-boulevard-2026-gls-site/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Orchard Boulevard (2026 GLS site)"
+        },
+        {
+          "name": "Developer",
+          "value": "Intrepid Investments & TID Residential (Hong Leong Group)"
+        },
+        {
+          "name": "Location",
+          "value": "Orchard Boulevard / Tomlinson Road, District 10 (CCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "110 (planned)"
+        }
+      ]
+    },
+    {
+      "name": "Canberra Drive EC",
+      "url": "https://www.sellingsgproperty.com/project/canberra-drive-ec/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Canberra Drive EC"
+        },
+        {
+          "name": "Developer",
+          "value": "Santarli, Heeton, Kay Lim & Sunray consortium (entities: SNC3 Realty, HS Invesco, Kay Lim Realty)"
+        },
+        {
+          "name": "Location",
+          "value": "Canberra Drive (Sembawang), District 27 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH (EC)"
+        },
+        {
+          "name": "Total units",
+          "value": "185 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Canberra (NS12), nearby"
+        }
+      ]
+    },
+    {
+      "name": "Yishun 10 Redevelopment",
+      "url": "https://www.sellingsgproperty.com/project/yishun-10-redevelopment/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Yishun 10 Redevelopment"
+        },
+        {
+          "name": "Developer",
+          "value": "Frasers Property"
+        },
+        {
+          "name": "Location",
+          "value": "51 Yishun Central 1 (Yishun 10), District 27 (OCR)"
+        },
+        {
+          "name": "Total units",
+          "value": "110 (planned)"
+        },
+        {
+          "name": "Est. TOP",
+          "value": "2031 (developer target)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Yishun (NS13), next to the site"
+        }
+      ]
+    },
+    {
+      "name": "Loyang Valley Redevelopment",
+      "url": "https://www.sellingsgproperty.com/project/loyang-valley-redevelopment/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Loyang Valley Redevelopment"
+        },
+        {
+          "name": "Developer",
+          "value": "SingHaiyi Group and partners (consortium)"
+        },
+        {
+          "name": "Location",
+          "value": "Loyang Valley (Loyang), District 17 (OCR)"
+        },
+        {
+          "name": "Total units",
+          "value": "about 1,249 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Future Loyang station (Cross Island Line)"
+        }
+      ]
+    },
+    {
+      "name": "Tan Boon Liat Building Redevelopment",
+      "url": "https://www.sellingsgproperty.com/project/tan-boon-liat-building-redevelopment/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Tan Boon Liat Building Redevelopment"
+        },
+        {
+          "name": "Developer",
+          "value": "Kingsford Group (entity: Kingsford Havelock Pte Ltd)"
+        },
+        {
+          "name": "Location",
+          "value": "315 Outram Road (Havelock), District 03 (RCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "Freehold"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Havelock (TE16), next to the site"
+        }
+      ]
+    },
+    {
+      "name": "8 Thomson Lane",
+      "url": "https://www.sellingsgproperty.com/project/8-thomson-lane/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "8 Thomson Lane"
+        },
+        {
+          "name": "Developer",
+          "value": "Sustained Land and partners (consortium)"
+        },
+        {
+          "name": "Location",
+          "value": "8 Thomson Lane (off Thomson Road, Novena), District 11 (CCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "105-year leasehold (reported)"
+        },
+        {
+          "name": "Total units",
+          "value": "776 (planned)"
+        }
+      ]
+    },
+    {
+      "name": "Marina Square Residences (Raffles Boulevard)",
+      "url": "https://www.sellingsgproperty.com/project/marina-square-residences-raffles-boulevard/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Marina Square Residences (Raffles Boulevard)"
+        },
+        {
+          "name": "Developer",
+          "value": "Singapore Land Group (UOL Group)"
+        },
+        {
+          "name": "Location",
+          "value": "6 Raffles Boulevard (Marina Square), District 01 (CCR)"
+        },
+        {
+          "name": "Total units",
+          "value": "204 (planned)"
+        },
+        {
+          "name": "Est. TOP",
+          "value": "2031 (whole redevelopment, developer target)"
+        }
+      ]
+    },
+    {
+      "name": "51 Anson",
+      "url": "https://www.sellingsgproperty.com/project/51-anson/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "51 Anson"
+        },
+        {
+          "name": "Developer",
+          "value": "Hong Leong Holdings"
+        },
+        {
+          "name": "Location",
+          "value": "51 Anson Road (Tanjong Pagar), District 02 (CCR)"
+        },
+        {
+          "name": "Total units",
+          "value": "82 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Tanjong Pagar (EW15) / Shenton Way (TE19)"
+        }
+      ]
+    },
+    {
+      "name": "Former Siglap Court",
+      "url": "https://www.sellingsgproperty.com/project/former-siglap-court/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Former Siglap Court"
+        },
+        {
+          "name": "Developer",
+          "value": "Crescendas Group"
+        },
+        {
+          "name": "Location",
+          "value": "8 Siglap Road (Siglap), District 15 (OCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "Freehold"
+        },
+        {
+          "name": "Total units",
+          "value": "42 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Siglap (TE28)"
+        }
+      ]
+    },
+    {
+      "name": "The Island Residence (Keppel Bay)",
+      "url": "https://www.sellingsgproperty.com/project/the-island-residence-keppel-bay/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "The Island Residence (Keppel Bay)"
+        },
+        {
+          "name": "Developer",
+          "value": "Keppel Bay Pte Ltd (Keppel)"
+        },
+        {
+          "name": "Location",
+          "value": "Keppel Bay Vista (Keppel Island), District 04 (RCR)"
+        },
+        {
+          "name": "Total units",
+          "value": "84 (planned)"
+        },
+        {
+          "name": "Est. TOP",
+          "value": "Q1 2030 (est.)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "HarbourFront (NE1/CC29) area"
+        }
+      ]
+    },
+    {
+      "name": "Town Hall Link (White site)",
+      "url": "https://www.sellingsgproperty.com/land-sites/town-hall-link/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "Town Hall Link (White site)"
+        },
+        {
+          "name": "Location",
+          "value": "Town Hall Link (Jurong Lake District), District 22 (OCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "2H2026 Confirmed List"
+        },
+        {
+          "name": "Status",
+          "value": "Tender closes 17 Nov 2026"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "up to 1,200"
+        },
+        {
+          "name": "Allowed use",
+          "value": "White site (office, residential, retail and other uses)"
+        }
+      ]
+    },
+    {
+      "name": "De Souza Avenue (GLS site)",
+      "url": "https://www.sellingsgproperty.com/land-sites/de-souza-avenue/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "De Souza Avenue"
+        },
+        {
+          "name": "Location",
+          "value": "De Souza Avenue (Upper Bukit Timah), District 21 (OCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "2H2026 Confirmed List"
+        },
+        {
+          "name": "Status",
+          "value": "Tender launch planned Nov 2026"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "about 415"
+        },
+        {
+          "name": "Allowed use",
+          "value": "Residential"
+        }
+      ]
+    },
+    {
+      "name": "Tanjong Rhu Close (GLS site)",
+      "url": "https://www.sellingsgproperty.com/land-sites/tanjong-rhu-close/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "Tanjong Rhu Close"
+        },
+        {
+          "name": "Location",
+          "value": "Tanjong Rhu Close, District 15 (RCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "2H2026 Confirmed List"
+        },
+        {
+          "name": "Status",
+          "value": "Tender launch planned Nov 2026"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "about 505"
+        },
+        {
+          "name": "Allowed use",
+          "value": "Residential"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Road (GLS site)",
+      "url": "https://www.sellingsgproperty.com/land-sites/east-coast-road/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "East Coast Road"
+        },
+        {
+          "name": "Location",
+          "value": "East Coast Road (Siglap), District 15 (RCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "2H2026 Confirmed List"
+        },
+        {
+          "name": "Status",
+          "value": "Tender closes 3 Dec 2026"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "about 85"
+        },
+        {
+          "name": "Allowed use",
+          "value": "Residential"
+        }
+      ]
+    },
+    {
+      "name": "Berlayar Close (GLS site)",
+      "url": "https://www.sellingsgproperty.com/land-sites/berlayar-close/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "Berlayar Close"
+        },
+        {
+          "name": "Location",
+          "value": "Berlayar Close (former Keppel Club, Greater Southern Waterfront), District 04 (RCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "2H2026 Confirmed List"
+        },
+        {
+          "name": "Status",
+          "value": "Tender launch planned Dec 2026"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "about 695"
+        },
+        {
+          "name": "Allowed use",
+          "value": "Residential"
+        }
+      ]
+    },
+    {
+      "name": "Holland Plain (2H2026 GLS site)",
+      "url": "https://www.sellingsgproperty.com/land-sites/holland-plain-2h2026/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "Holland Plain (2H2026 GLS site)"
+        },
+        {
+          "name": "Location",
+          "value": "Holland Plain (off Holland Road), District 10 (CCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "2H2026 Confirmed List"
+        },
+        {
+          "name": "Status",
+          "value": "Tender launch planned Dec 2026"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "capped at 610"
+        },
+        {
+          "name": "Allowed use",
+          "value": "Residential"
+        }
+      ]
+    },
+    {
+      "name": "Jurong East Avenue 1 (EC site)",
+      "url": "https://www.sellingsgproperty.com/land-sites/jurong-east-avenue-1-ec/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "Jurong East Avenue 1"
+        },
+        {
+          "name": "Location",
+          "value": "Jurong East Avenue 1, District 22 (OCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "2H2026 Confirmed List"
+        },
+        {
+          "name": "Status",
+          "value": "Tender launch planned Dec 2026 (HDB)"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "about 735"
+        },
+        {
+          "name": "Allowed use",
+          "value": "Executive condominium"
+        }
+      ]
+    },
+    {
+      "name": "Admiralty Walk (EC site)",
+      "url": "https://www.sellingsgproperty.com/land-sites/admiralty-walk-ec/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "Admiralty Walk"
+        },
+        {
+          "name": "Location",
+          "value": "Admiralty Walk (Sembawang), District 27 (OCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "1H2026 Confirmed List"
+        },
+        {
+          "name": "Status",
+          "value": "Tender closes 17 Dec 2026 (HDB)"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "about 450"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years"
+        }
+      ]
+    },
+    {
+      "name": "Chuan Grove (third site, Reserve List)",
+      "url": "https://www.sellingsgproperty.com/land-sites/chuan-grove-reserve/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "Chuan Grove (third site, Reserve List)"
+        },
+        {
+          "name": "Location",
+          "value": "Chuan Grove (off Lorong Chuan), District 19 (OCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "2H2026 Reserve List"
+        },
+        {
+          "name": "Status",
+          "value": "Open for application since 27 Oct 2026"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "about 935"
+        },
+        {
+          "name": "Allowed use",
+          "value": "Residential"
+        }
+      ]
+    },
+    {
+      "name": "Plymouth Avenue / Dunearn Road (Reserve List)",
+      "url": "https://www.sellingsgproperty.com/land-sites/plymouth-avenue-dunearn-road/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "Plymouth Avenue / Dunearn Road"
+        },
+        {
+          "name": "Location",
+          "value": "Plymouth Avenue / Dunearn Road, District 11 (CCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "2H2026 Reserve List"
+        },
+        {
+          "name": "Status",
+          "value": "Open for application since 27 Oct 2026"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "about 250"
+        },
+        {
+          "name": "Allowed use",
+          "value": "Residential with commercial at 1st storey"
+        }
+      ]
+    },
+    {
+      "name": "Serangoon North View (Reserve List)",
+      "url": "https://www.sellingsgproperty.com/land-sites/serangoon-north-view/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "Serangoon North View"
+        },
+        {
+          "name": "Location",
+          "value": "Serangoon North View, District 19 (OCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "2H2026 Reserve List"
+        },
+        {
+          "name": "Status",
+          "value": "Open for application since 29 Sep 2026"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "about 235"
+        },
+        {
+          "name": "Allowed use",
+          "value": "Residential"
+        }
+      ]
+    },
+    {
+      "name": "Kitchener Link (Reserve List)",
+      "url": "https://www.sellingsgproperty.com/land-sites/kitchener-link/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "Kitchener Link"
+        },
+        {
+          "name": "Location",
+          "value": "Kitchener Link (near Farrer Park MRT), District 08 (RCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "Reserve List (1H2026, carried into 2H2026)"
+        },
+        {
+          "name": "Status",
+          "value": "Open for application since 25 Jun 2026"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "about 145"
+        },
+        {
+          "name": "Allowed use",
+          "value": "Residential"
+        }
+      ]
+    },
+    {
+      "name": "Morrison Lane (Reserve List)",
+      "url": "https://www.sellingsgproperty.com/land-sites/morrison-lane/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "Morrison Lane"
+        },
+        {
+          "name": "Location",
+          "value": "Morrison Lane (off Mohamed Sultan Road), District 09 (CCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "Reserve List (1H2026, carried into 2H2026)"
+        },
+        {
+          "name": "Status",
+          "value": "Open for application since 25 Feb 2026"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "about 205"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years"
+        }
+      ]
+    },
+    {
+      "name": "Media Circle (Parcel B) (Reserve List)",
+      "url": "https://www.sellingsgproperty.com/land-sites/media-circle-parcel-b/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "Media Circle (Parcel B)"
+        },
+        {
+          "name": "Location",
+          "value": "Media Circle (one-north), District 05 (RCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "2H2026 Reserve List"
+        },
+        {
+          "name": "Status",
+          "value": "Open for application"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "about 500"
+        },
+        {
+          "name": "Allowed use",
+          "value": "Residential with commercial at 1st storey"
+        }
+      ]
+    },
+    {
+      "name": "Marina Gardens Crescent (White site, Reserve List)",
+      "url": "https://www.sellingsgproperty.com/land-sites/marina-gardens-crescent/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "Marina Gardens Crescent"
+        },
+        {
+          "name": "Location",
+          "value": "Marina Gardens Crescent (Marina South), District 01 (RCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "2H2026 Reserve List"
+        },
+        {
+          "name": "Status",
+          "value": "Open for application"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "about 775"
+        },
+        {
+          "name": "Allowed use",
+          "value": "White site"
+        }
+      ]
+    },
+    {
+      "name": "Woodlands Avenue 2 (White site, Reserve List)",
+      "url": "https://www.sellingsgproperty.com/land-sites/woodlands-avenue-2/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "Woodlands Avenue 2"
+        },
+        {
+          "name": "Location",
+          "value": "Woodlands Avenue 2 (Woodlands Regional Centre), District 25 (OCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "2H2026 Reserve List"
+        },
+        {
+          "name": "Status",
+          "value": "Open for application"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "about 440"
+        },
+        {
+          "name": "Allowed use",
+          "value": "White site"
+        }
+      ]
+    },
+    {
+      "name": "Promenade Peak",
+      "url": "https://www.sellingsgproperty.com/condo-analysis/promenade-peak/",
+      "date": "2026-11-25",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Promenade Peak"
+        },
+        {
+          "name": "Location",
+          "value": "Zion Road / River Valley, D03"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years from 4 Nov 2024"
+        },
+        {
+          "name": "Total units",
+          "value": "596"
+        },
+        {
+          "name": "Completed",
+          "value": "About Feb 2031"
+        }
+      ]
+    },
+    {
+      "name": "Zyon Grand",
+      "url": "https://www.sellingsgproperty.com/condo-analysis/zyon-grand/",
+      "date": "2026-11-25",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Zyon Grand"
+        },
+        {
+          "name": "Location",
+          "value": "Zion Road / River Valley, D03"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years from 15 Jul 2024"
+        },
+        {
+          "name": "Total units",
+          "value": "706"
+        },
+        {
+          "name": "Completed",
+          "value": "Not stated; keys by 30 Sep 2032 at the latest"
+        }
+      ]
+    },
+    {
+      "name": "The Robertson Opus",
+      "url": "https://www.sellingsgproperty.com/condo-analysis/the-robertson-opus/",
+      "date": "2026-11-25",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "The Robertson Opus"
+        },
+        {
+          "name": "Location",
+          "value": "Robertson Quay, D09"
+        },
+        {
+          "name": "Tenure",
+          "value": "999 years"
+        },
+        {
+          "name": "Total units",
+          "value": "348"
+        },
+        {
+          "name": "Completed",
+          "value": "Sources conflict: about 2029, or Q2 2030"
+        }
+      ]
+    },
+    {
+      "name": "One Marina Gardens",
+      "url": "https://www.sellingsgproperty.com/condo-analysis/one-marina-gardens/",
+      "date": "2026-11-25",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "One Marina Gardens"
+        },
+        {
+          "name": "Location",
+          "value": "Marina South, D01"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years from 9 Oct 2023"
+        },
+        {
+          "name": "Total units",
+          "value": "937"
+        },
+        {
+          "name": "Completed",
+          "value": "About Apr 2029"
+        }
+      ]
+    },
+    {
+      "name": "ELTA",
+      "url": "https://www.sellingsgproperty.com/condo-analysis/elta/",
+      "date": "2026-11-25",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "ELTA"
+        },
+        {
+          "name": "Location",
+          "value": "Clementi Avenue 1, D05"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years"
+        },
+        {
+          "name": "Total units",
+          "value": "501"
+        },
+        {
+          "name": "Completed",
+          "value": "Sources conflict: Q1 2028, or 31 Mar 2029"
+        }
+      ]
+    },
+    {
+      "name": "The Sen",
+      "url": "https://www.sellingsgproperty.com/condo-analysis/the-sen/",
+      "date": "2026-11-25",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "The Sen"
+        },
+        {
+          "name": "Location",
+          "value": "Upper Bukit Timah / Jalan Jurong Kechil, D21"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years"
+        },
+        {
+          "name": "Total units",
+          "value": "347"
+        },
+        {
+          "name": "Completed",
+          "value": "Sources conflict: about 2029, or Aug 2030"
+        }
+      ]
+    },
+    {
+      "name": "W Residences Marina View",
+      "url": "https://www.sellingsgproperty.com/condo-analysis/w-residences-marina-view/",
+      "date": "2026-11-25",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "W Residences Marina View"
+        },
+        {
+          "name": "Location",
+          "value": "Marina View / Downtown, D01"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years from 27 Dec 2021"
+        },
+        {
+          "name": "Total units",
+          "value": "683"
+        },
+        {
+          "name": "Completed",
+          "value": "Keys by 31 Mar 2029; one place says H2 2028"
+        }
+      ]
+    },
+    {
+      "name": "The Panorama",
+      "url": "https://www.sellingsgproperty.com/condo-analysis/panorama/",
+      "date": "2026-11-25",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "The Panorama"
+        },
+        {
+          "name": "Developer",
+          "value": "Pinehill Investments Pte Ltd (Wheelock Properties)"
+        },
+        {
+          "name": "Location",
+          "value": "Ang Mo Kio Avenue 2"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years from 2013"
+        },
+        {
+          "name": "Total units",
+          "value": "698"
+        },
+        {
+          "name": "Completed",
+          "value": "2017"
+        }
+      ]
+    },
+    {
+      "name": "AMO Residence",
+      "url": "https://www.sellingsgproperty.com/condo-analysis/amo-residence/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "AMO Residence"
+        },
+        {
+          "name": "Developer",
+          "value": "United Venture Development (2021) Pte Ltd"
+        },
+        {
+          "name": "Location",
+          "value": "Ang Mo Kio Rise"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years from 2021"
+        },
+        {
+          "name": "Total units",
+          "value": "372"
+        },
+        {
+          "name": "Completed",
+          "value": "2025"
+        }
+      ]
+    },
+    {
+      "name": "Thomson Impressions",
+      "url": "https://www.sellingsgproperty.com/condo-analysis/thomson-impressions/",
+      "date": "2026-11-25",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Thomson Impressions"
+        },
+        {
+          "name": "Developer",
+          "value": "NS Property (Thomson) Pte Ltd"
+        },
+        {
+          "name": "Location",
+          "value": "Lorong Puntong"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years"
+        },
+        {
+          "name": "Total units",
+          "value": "288"
+        },
+        {
+          "name": "Completed",
+          "value": "2018"
+        }
+      ]
+    },
+    {
+      "name": "Centro Residences",
+      "url": "https://www.sellingsgproperty.com/condo-analysis/centro-residences/",
+      "date": "2026-11-25",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Centro Residences"
+        },
+        {
+          "name": "Developer",
+          "value": "Eunos Link Technology Park Ltd (Far East Organisation, per Stacked Homes)"
+        },
+        {
+          "name": "Location",
+          "value": "Ang Mo Kio Avenue 8"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years"
+        },
+        {
+          "name": "Total units",
+          "value": "329"
+        },
+        {
+          "name": "Completed",
+          "value": "2014"
+        }
+      ]
+    },
+    {
+      "name": "Thomson Three",
+      "url": "https://www.sellingsgproperty.com/condo-analysis/thomson-three/",
+      "date": "2026-11-25",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Thomson Three"
+        },
+        {
+          "name": "Developer",
+          "value": "United Venture Development (Thomson) Pte Ltd"
+        },
+        {
+          "name": "Location",
+          "value": "Bright Hill Drive"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years from 2012"
+        },
+        {
+          "name": "Total units",
+          "value": "445"
+        },
+        {
+          "name": "Completed",
+          "value": "2016"
+        }
+      ]
+    },
+    {
+      "name": "Lentor Modern",
+      "url": "https://www.sellingsgproperty.com/condo-analysis/lentor-modern/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Lentor Modern"
+        },
+        {
+          "name": "Developer",
+          "value": "Lentor Central Pte Ltd and partner company"
+        },
+        {
+          "name": "Location",
+          "value": "Lentor Central"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years from 2021"
+        },
+        {
+          "name": "Total units",
+          "value": "605"
+        },
+        {
+          "name": "Completed",
+          "value": "2025"
+        }
+      ]
+    },
+    {
+      "name": "Jadescape",
+      "url": "https://www.sellingsgproperty.com/condo-analysis/jadescape/",
+      "date": "2026-11-25",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Jadescape"
+        },
+        {
+          "name": "Developer",
+          "value": "Qingjian Realty (Marymount) Pte Ltd"
+        },
+        {
+          "name": "Location",
+          "value": "Shunfu Road"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years"
+        },
+        {
+          "name": "Total units",
+          "value": "1206"
+        },
+        {
+          "name": "Completed",
+          "value": "2022"
+        }
+      ]
+    },
+    {
+      "name": "Sky Vue",
+      "url": "https://www.sellingsgproperty.com/condo-analysis/sky-vue/",
+      "date": "2026-11-25",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Sky Vue"
+        },
+        {
+          "name": "Developer",
+          "value": "Allamanda Residential Development Pte Ltd"
+        },
+        {
+          "name": "Location",
+          "value": "Bishan Street 15"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years from 2013"
+        },
+        {
+          "name": "Total units",
+          "value": "694"
+        },
+        {
+          "name": "Completed",
+          "value": "2016"
+        }
+      ]
+    },
+    {
+      "name": "Sky Habitat",
+      "url": "https://www.sellingsgproperty.com/condo-analysis/sky-habitat/",
+      "date": "2026-11-25",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "Sky Habitat"
+        },
+        {
+          "name": "Developer",
+          "value": "Bishan Residential Development Pte Ltd (CapitaLand and Mitsubishi Estate Asia)"
+        },
+        {
+          "name": "Location",
+          "value": "Bishan Street 15"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years"
+        },
+        {
+          "name": "Total units",
+          "value": "509"
+        },
+        {
+          "name": "Completed",
+          "value": "2015"
+        }
+      ]
+    }
+  ]
+}
