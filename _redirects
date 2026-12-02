@@ -264,5 +264,9 @@ http://marvelous-begonia-99ba7b.netlify.app/*   https://www.sellingsgproperty.co
 /news/n27310332/                          /news/  301
 /news/nf63c9c83                           /news/  301
 /news/nf63c9c83/                          /news/  301
+/news/9808                                /news/  301
+/news/9808/                               /news/  301
+/news/nb873e1da                           /news/  301
+/news/nb873e1da/                          /news/  301
 /news/:id                                 /news/:id/index.html   200
 /news/:id/                                /news/:id/index.html   200
