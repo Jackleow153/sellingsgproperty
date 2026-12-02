@@ -198,6 +198,8 @@ const crumbSchema = items => ({ '@context': 'https://schema.org', '@type': 'Brea
 // ---------- project pages ----------
 const unitsText = p => p.totalUnits ? `${p.unitsEst ? 'about ' : ''}${p.totalUnits.toLocaleString('en-US')}` : null;
 const tenureKnown = p => !/^(Not stated|To be confirmed|TBC)/i.test(p.tenure || '');
+const topText = p => /^Expected completion /.test(p.top) ? p.top.replace(/^Expected completion /, 'Expected completion: ') : `Expected completion (TOP): ${p.top}`;
+const srcNote = x => x ? ` <small class="src">(${x.n ? esc(x.n) + ' ' : ''}Source: <a href="${esc(x.u)}" rel="noopener">${esc(x.t)}</a> · Last Verified: ${esc(x.v)})</small>` : '';
 const launchKnown = p => p.launchShort && !/^Not announced/i.test(p.launchShort);
 function launchedLine(p) {
   if (isUpcoming(p)) return `Expected launch: ${p.launchDate}.`;
@@ -213,7 +215,7 @@ function summary(p) {
     parts.push(`It launched on ${p.launchDate.replace(/\s*\(.*$/, '')}`
       + (p.avgPSF && VERIFIED_DETAIL.has(p.id) ? ` at an average of about $${p.avgPSF.toLocaleString('en-US')} psf.` : '.'));
   }
-  if (p.top && !/^TBC/.test(p.top)) parts.push(`Expected completion (TOP): ${p.top}.`);
+  if (p.top && !/^TBC/.test(p.top)) parts.push(`${topText(p)}.`);
   if (p.distanceMRT && !/^To be confirmed/.test(p.distanceMRT)) parts.push(`Nearest MRT: ${p.distanceMRT}.`);
   return parts.join(' ');
 }
@@ -230,8 +232,9 @@ function factRows(p) {
   if (!isUpcoming(p) && p.startingPrice && VERIFIED_DETAIL.has(p.id)) rows.push(['Starting price (reported)', 'from ' + money(p.startingPrice)]);
   if (p.landCost) rows.push(['Land cost', p.landCost]);
   if (p.landDate) rows.push(['Land sale', p.landDate]);
-  rows.push(['Expected TOP', p.top || 'TBC']);
-  rows.push(['Nearest MRT', p.distanceMRT || p.mrt || 'To be confirmed']);
+  if (p.availableSource && p.totalUnits) rows.push(['Units left', `${p.availableUnits.toLocaleString('en-US')} of ${p.totalUnits.toLocaleString('en-US')}`, p.availableSource]);
+  rows.push(['Expected TOP', p.top || 'TBC', p.topSource]);
+  rows.push(['Nearest MRT', p.distanceMRT || p.mrt || 'To be confirmed', p.mrtSource]);
   rows.push(['Primary schools within 1 km', p.schools || 'To be confirmed']);
   if (p.siteArea && p.siteArea !== 'TBC') rows.push(['Site area', p.siteArea]);
   return rows;
@@ -245,7 +248,7 @@ function faqFor(p) {
     [isUpcoming(p) ? `When will ${n} launch?` : `When did ${n} launch?`, isUpcoming(p) ? (launchKnown(p) ? `${p.launchDate}. Dates are not final until the developer announces the preview and booking day.` : 'No launch date has been announced yet. We update this page when the developer announces the preview and booking day.') : `${n} launched on ${p.launchDate}.`],
     [`What is the tenure of ${n}?`, tenureKnown(p) ? `${p.tenure}.` : 'The tenure has not been stated by the developer yet.'],
   ];
-  if (p.top && !/^TBC/.test(p.top)) q.push([`When is ${n} expected to be completed?`, `Expected TOP: ${p.top}.`]);
+  if (p.top && !/^TBC/.test(p.top)) q.push([`When is ${n} expected to be completed?`, /^Expected completion /.test(p.top) ? `${topText(p)}.` : `Expected TOP: ${p.top}.`]);
   return q;
 }
 function related(p) {
@@ -270,7 +273,7 @@ function projectPage(p) {
 <div class="tbl"><table><thead><tr><th>Unit type</th><th>Units</th><th>Size</th><th>PSF</th><th>Price</th></tr></thead><tbody>
 ${p.unitMix.map(u => `<tr><td>${esc(u.type)}</td><td>${esc(u.units)}</td><td>${esc(u.size)}</td><td>${esc(u.psfLabel || (u.psf ? '$' + u.psf.toLocaleString('en-US') : '—'))}</td><td>${esc(u.priceLabel || money(u.price) || '—')}</td></tr>`).join('\n')}
 </tbody></table></div>
-<p class="note">${esc(p.pricingNote || 'Indicative figures; check the developer\'s latest price list.')}</p>` : '';
+<p class="note">${p.mixNote ? esc(p.mixNote) + ' ' : ''}${esc(p.pricingNote || 'Indicative figures; check the developer\'s latest price list.')}</p>` : '';
   const overview = verified || p.sources ? `<h2>Overview</h2><p>${esc(p.description)}</p>` : '';
   const srcList = p.sources ? `<h2>Sources</h2><ul class="links">${p.sources.map(x => `<li><a href="${esc(x.u)}" rel="noopener">${esc(x.t)}</a></li>`).join('')}</ul>` : '';
   const faq = faqFor(p);
@@ -286,11 +289,11 @@ ${crumbs(bc)}
 <div class="badges"><span class="badge ${isUpcoming(p) ? 'up' : 'ok'}">${isUpcoming(p) ? 'Upcoming · ' + esc(p.launchShort || 'Not announced') : 'Launched · ' + esc(p.launchDate.replace(/\s*\(.*$/, ''))}</span><span class="badge">${/freehold/i.test(p.tenure) ? 'Freehold' : tenureKnown(p) ? esc(p.tenure.replace(/\s*\(.*$/, '')) : 'Tenure TBC'}</span><span class="badge">${unitsText(p) ? unitsText(p) + ' units' : 'Units TBC'}</span></div>
 ${img}
 <div class="answer"><p>${esc(summary(p))}</p></div>
-<p class="asof">Data as of ${AS_OF_LABEL}. Sources: URA, developer announcements and published launch reports (EdgeProp, Stacked, 99.co, The Business Times).</p>
+<p class="asof">Data as of ${AS_OF_LABEL}. Sources: URA, developer announcements and published launch reports (EdgeProp, Stacked, 99.co, The Business Times). ${p.lastVerified ? `Last verified: ${esc(p.lastVerified)}.` : 'Last verified: not recorded (unverified).'} ${esc(p.verifyNote || '')}</p>
 ${overview}
 <h2>Key facts</h2>
 <table class="facts"><tbody>
-${factRows(p).map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join('\n')}
+${factRows(p).map(([k, v, src]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}${srcNote(src)}</td></tr>`).join('\n')}
 </tbody></table>
 ${mix}
 ${srcList}
