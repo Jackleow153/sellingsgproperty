@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T06:49:52+08:00",
+  "updated": "2026-12-04T09:59:49+08:00",
   "sources": [
     "EdgeProp Singapore",
     "Stacked Homes",
@@ -337,30 +337,6 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/n5e9c8190/",
-      "description": ""
-    },
-    {
-      "id": "n95c9965c",
-      "title": "Five-room flat in Bedok sold for $1.588 million, breaking the town’s HDB resale record for third time in under four weeks",
-      "date": "2026/11/04",
-      "image": "/news/images/placeholder.svg",
-      "sourceName": "EdgeProp.sg",
-      "sourceNameZh": "EdgeProp.sg",
-      "sourceFeed": "google-news",
-      "category": "Real estate",
-      "path": "/news/n95c9965c/",
-      "description": ""
-    },
-    {
-      "id": "n179f206b",
-      "title": "November BTO exercise launches nearly 8,000 flats, including Toa Payoh and Bayshore units",
-      "date": "2026/11/04",
-      "image": "/news/images/placeholder.svg",
-      "sourceName": "EdgeProp.sg",
-      "sourceNameZh": "EdgeProp.sg",
-      "sourceFeed": "google-news",
-      "category": "Real estate",
-      "path": "/news/n179f206b/",
       "description": ""
     }
   ]
