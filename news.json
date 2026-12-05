@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:59:49+08:00",
+  "updated": "2026-12-05T17:05:00+08:00",
   "sources": [
     "EdgeProp Singapore",
     "Stacked Homes",
@@ -313,30 +313,6 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/ncce3da5c/",
-      "description": ""
-    },
-    {
-      "id": "n96d2fc71",
-      "title": "Nov 2026 BTO Launched, Locations, Projects, Prices, Classifications & More",
-      "date": "2026/11/04",
-      "image": "/news/images/placeholder.svg",
-      "sourceName": "99.co",
-      "sourceNameZh": "99.co",
-      "sourceFeed": "google-news",
-      "category": "Real estate",
-      "path": "/news/n96d2fc71/",
-      "description": ""
-    },
-    {
-      "id": "n5e9c8190",
-      "title": "Million-dollar HDB resales hit third straight monthly record in October 2026",
-      "date": "2026/11/04",
-      "image": "/news/images/placeholder.svg",
-      "sourceName": "99.co",
-      "sourceNameZh": "99.co",
-      "sourceFeed": "google-news",
-      "category": "Real estate",
-      "path": "/news/n5e9c8190/",
       "description": ""
     }
   ]
