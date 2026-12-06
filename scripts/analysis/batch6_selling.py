@@ -27,6 +27,7 @@ TOWNS = {'thomson-reserve': ['Bishan', 'Ang Mo Kio'], 'lucerne-grand': ['Jurong 
 HDB6 = {'Jurong East': {'4-room': (549444, 140), '5-room': (712500, 118)}, 'Jurong West': {'4-room': (534500, 592), '5-room': (635444, 460)},
         'Pasir Ris': {'4-room': (635000, 303), '5-room': (735000, 242)}}   # C: our medians, HDB resale records Nov 2025 to Oct 2026
 AS_OF_FILE = '10 Nov 2026'
+SALES_CHECKED = {'lucerne-grand': '2 Dec 2026'}   # sales re-checked after AS_OF_FILE (Stacked Homes / LiveFree caveat counts)
 
 
 def _num(t):
@@ -103,9 +104,9 @@ def make(x):
                ['Nearby food', sc['food'][0], sc['food'][1]], ['MRT proximity', sc['mrt'][0], sc['mrt'][1]]],
         pros=x['pros'][:4], cons=x['cons'][:4],
         compare=[[a[0], (f"${PSF[norm(a[0])]:,}" if PSF.get(norm(a[0])) else ''), '', '', a[1]] for a in x['alts'][:3]],
-        facts=[['Sales so far', x['sold'], 'R', 's0', AS_OF_FILE], ['Price', x['avg'], 'R', 's0', AS_OF_FILE], ['Land cost', x['land'], 'R', 's0', AS_OF_FILE],
+        facts=[['Sales so far', x['sold'], 'R', 's0', SALES_CHECKED.get(x['id'], AS_OF_FILE)], ['Price', x['avg'], 'R', 's0', AS_OF_FILE], ['Land cost', x['land'], 'R', 's0', AS_OF_FILE],
                ['Completion', x['top'], 'R', 's0', AS_OF_FILE], ['Tenure', x['tenure'], 'C', 's0', AS_OF_FILE], ['MRT', x['mrt'], 'C', 'onemap', AS_OF_FILE]],
-        faq_extra=[[f"Is {x['name']} a good buy now?", None], ['How many units are left?', f"{sold_line} (checked {AS_OF_FILE}). Ask the sales team which stacks are still available before deciding."]],
+        faq_extra=[[f"Is {x['name']} a good buy now?", None], ['How many units are left?', f"{sold_line} (checked {SALES_CHECKED.get(x['id'], AS_OF_FILE)}). Ask the sales team which stacks are still available before deciding."]],
         src_extra={**s0, 'onemap': ONEMAP, 'mp': MP}, confidence='Medium',
         self_slugs=tuple({k, re.sub(r'^-|-$', '', re.sub(r'[^a-z0-9]+', '-', x['name'].lower())), re.sub(r'^-|-$', '', re.sub(r'[^a-z0-9]+', '-', (app.get('name') or '').lower()))}))
     return c, (k, k, homes, integ, False)

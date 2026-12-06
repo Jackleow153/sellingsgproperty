@@ -10,7 +10,7 @@ SIZES_NOTE = 'No unit mix released. Sizes are typical of recent executive condos
 MP = ['URA, Master Plan 2025 gazetted, 1 Dec 2025', 'https://www.ura.gov.sg/Corporate/Media-Room/Media-Releases/pr25-64']
 ECRULES = ['EdgeProp, government tightens EC rules with 10-year MOP for sites closing on or after 8 May 2026', 'https://www.edgeprop.sg/property-news/government-tightens-ec-rules-10-year-mop-deferred-payment-scheme-removal-and-higher-first-timer']
 HDBEC = ['HDB, EC sites sold', 'https://www.hdb.gov.sg/-/media/business-partners/land-developers-and-land-users/buying-land-land-sales/sites-sold-by-hdb/ec-sites-sold.pdf']
-HDBCOND = ['HDB, conditions after buying an executive condo (5-year MOP, open market after MOP)', 'https://www.hdb.gov.sg/residential/buying-a-flat/executive-condominium/conditions-after-buying-for-ec']
+HDBCOND = ['HDB, conditions after buying an executive condo (5-year MOP, open market after MOP)', 'https://www.hdb.gov.sg/buying-a-flat/executive-condominiums/conditions-after-buying-an-ec']
 ONEMAP = ['OneMap (SLA), straight-line distances', 'https://www.onemap.gov.sg/']
 TL = lambda when: (f"Buy at the launch ({when}). Executive condos usually complete about 3.5 years after launch, so TOP around 2030 or 2031. The 5-year minimum occupation period "
                    "then runs to about 2036, when any Singaporean or PR can buy it (foreigners only after 10 years). We look at a sale in 2036 (9 years). Its tender closed before 8 May 2026, so the 5-year rule applies; later EC sites have a 10-year MOP.")

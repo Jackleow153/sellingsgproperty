@@ -94,6 +94,8 @@ for pid, rg in REGION.items(): P[pid].setdefault('region', rg)
 
 if __name__ == '__main__':
     out = {pid: std_v2.build(pid, c) for pid, c in P.items()}
+    for pid, c in P.items():   # link to Jack's single-project guide site, shown under the verdict
+        if c.get('guide'): out[pid] = {'v': out[pid]['v'], 'guide': c['guide'], **{k: v for k, v in out[pid].items() if k != 'v'}}
     for pid, c in P.items():   # sold-out post-launch condos (26 Nov 2026): the verdict is a check of the launch price, not advice to buy from the developer
         if not c.get('sold_out'): continue
         s = out[pid]; v = s['strip'][0][1]; walk = s['strip'][2][1]
