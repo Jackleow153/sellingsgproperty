@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:05:00+08:00",
+  "updated": "2026-12-08T19:52:21+08:00",
   "sources": [
     "EdgeProp Singapore",
     "Stacked Homes",
@@ -301,18 +301,6 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/nb18cf7d2/",
-      "description": ""
-    },
-    {
-      "id": "ncce3da5c",
-      "title": "HDB to offer 4,300 BTO flats in February",
-      "date": "2026/11/05",
-      "image": "/news/images/placeholder.svg",
-      "sourceName": "Singapore Business Review",
-      "sourceNameZh": "新加坡商业评论",
-      "sourceFeed": "google-news",
-      "category": "Real estate",
-      "path": "/news/ncce3da5c/",
       "description": ""
     }
   ]
