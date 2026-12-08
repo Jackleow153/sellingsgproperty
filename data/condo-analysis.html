@@ -1796,7 +1796,7 @@ function renderStandard(x, s) {
     ${s.fplans.types.length ? s.fplans.types.map(t => { const rows = s.fplans.rows[t], best = [...rows].sort((a, b) => b.sc - a.sc || b.eff - a.eff)[0];
       return `<h3 style="margin:16px 0 8px">${t}</h3><div class="fpcards">${rows.map(r => `<div class="fpc${r.self ? ' me' : ''}${r === best ? ' best' : ''}">
         <div class="fph"><b>${r.name}</b>${r.self ? '<span class="badge b-good">This project</span>' : `<span class="small muted">${dist(r.dist)}</span>`}${r === best ? `<span class="badge b-warn">${E('🏆')} Best layout here</span>` : ''}</div>
-        <a href="${r.svg}" target="_blank" rel="noopener" class="fpimg"><img src="${r.svg}" alt="${r.name} ${r.type} floor plan sketch" loading="lazy"></a>
+        <a href="${r.svg}" target="_blank" rel="noopener" class="fpimg"><img src="${r.svg}" alt="${r.name} ${r.type} floor plan sketch" width="340" height="170" loading="lazy"></a>
         <div class="small muted">${r.type} · ${r.sqft ? comma(r.sqft) + ' sq ft' : 'size not stated'}${r.harm ? ' · 2023 rules (no AC ledge in the area)' : ''}</div>
         <div class="sbar" style="grid-template-columns:minmax(0,1fr) 48px"><div class="strack"><span class="${r.sc >= 7 ? 'hi' : r.sc >= 5 ? 'mid' : 'lo'}" style="width:${r.sc * 10}%"></span></div><div class="sv"><b>${r.sc}</b>/10</div></div>
         <ul class="fpf">

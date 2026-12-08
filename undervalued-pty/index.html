@@ -1207,7 +1207,7 @@ td.n, th.n { font-variant-numeric: tabular-nums; text-align: right; }
     var buy = pair.buy, compare = pair.compare, checks = pair.checks;
     var localImage = buy.image && buy.image.charAt(0) === "/" && buy.image.indexOf("//") !== 0 && buy.image.indexOf("http") !== 0;
     var thumb = localImage
-      ? '<img class="thumb-img" src="' + esc(buy.image) + '" alt="' + esc(buy.name) + '">'
+      ? '<img class="thumb-img" src="' + esc(buy.image) + '" alt="' + esc(buy.name) + '" width="104" height="80">'
       : '<div class="thumb" role="img" aria-label="Real Estate SG">Real Estate SG</div>';
     var leaseNo = buy.leaseLeft == null ? "lease years not listed" : "under 70 yrs left";
     return '<article class="card listed-card' + (pair.clean ? " tierA" : "") + '"><div class="listed-top">' + thumb +
