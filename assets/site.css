@@ -25,7 +25,7 @@ h3{font-size:1.2rem;margin:1.6rem 0 .5rem}
 .nav::-webkit-scrollbar{display:none}
 .nav a{color:#d5dce4;text-decoration:none;font-size:.92rem;white-space:nowrap;padding:18px 0}
 .nav a:hover,.nav a[aria-current=page]{color:#fff;box-shadow:inset 0 -2px 0 var(--brass)}
-.btn{display:inline-block;background:var(--brass);color:var(--navy);font-weight:700;text-decoration:none;padding:12px 20px;border-radius:3px;font-size:.92rem;letter-spacing:.02em;min-height:44px}
+.btn{display:inline-block;background:var(--brass);color:var(--navy);font-weight:700;text-decoration:none;padding:12px 20px;border-radius:3px;font-size:.92rem;letter-spacing:.02em;min-height:48px}
 .btn:hover{background:var(--brass2);color:var(--navy)}
 .btn.ghost{background:transparent;color:var(--navy);border:1px solid var(--navy)}
 .top .btn{padding:9px 14px;font-size:.85rem;min-height:0}
@@ -61,7 +61,9 @@ h3{font-size:1.2rem;margin:1.6rem 0 .5rem}
 .cta-card h2,.cta-card h3{color:#fff;margin-top:0}
 .cta-card p{font-size:.95rem}
 /* Fact table */
-table.facts{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);font-size:.95rem}
+table.facts{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);font-size:.95rem;margin-top:8px}
+table.facts caption{caption-side:top;text-align:left;font-family:Marcellus,Georgia,serif;font-size:clamp(1.35rem,3vw,1.7rem);color:var(--navy);font-weight:400;padding:0 0 10px}
+.byline{font-size:.95rem;color:var(--navy);margin:14px 0 0}
 table.facts th,table.facts td{overflow-wrap:anywhere;text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
 table.facts th{width:36%;overflow-wrap:anywhere;font-weight:600;color:var(--navy);background:#faf8f3}
 table.facts tr:last-child th,table.facts tr:last-child td{border-bottom:0}
@@ -170,6 +172,7 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:14px}
 .icards{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
 .icards li{background:#fff;border:1px solid var(--line);border-radius:3px;overflow:hidden;min-width:0}
 .icards a{display:flex;flex-direction:column;height:100%;text-decoration:none;color:var(--ink)}
+.icards picture{display:block}
 .icards img,.icards .ph{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--soft)}
 .icards .ph{background:linear-gradient(135deg,var(--navy),var(--navy2));display:flex;align-items:flex-end;padding:14px 16px;box-sizing:border-box}
 .icards .ph span{color:var(--brass2);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;border-top:2px solid var(--brass);padding-top:8px}
@@ -178,3 +181,28 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:14px}
 .icards strong{display:block;font-weight:600;line-height:1.35;color:var(--navy)}
 .icards a:hover strong{text-decoration:underline}
 .icards .d{display:block;font-size:.84rem;color:var(--muted);margin-top:6px}
+
+/* Mobile tap targets: 48×48px. Inline article links expand with padding and a matching
+   negative margin so paragraph line spacing stays. Footer, breadcrumb and nav links
+   use a real 48px box. Tables stay inside .tbl and article overflow-x. */
+@media (max-width: 720px) {
+  .brand { min-height: 48px; display: inline-flex; align-items: center; }
+  /* flex-shrink: 0 so a 48px minimum does not squash the label and paint it over the next link */
+  .nav a { flex: 0 0 auto; min-height: 48px; min-width: 48px; display: inline-flex; align-items: center; padding: 0 10px; }
+  footer .fl a { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; min-width: 48px; padding: 4px 6px; box-sizing: border-box; }
+  .crumbs a, .meta a { flex: 0 0 auto; display: inline-flex; align-items: center; box-sizing: border-box; min-height: 48px; min-width: 48px; max-width: 100%; }
+  .toc a, .links a { display: flex; align-items: center; box-sizing: border-box; min-height: 48px; width: 100%; max-width: 100%; }
+  .article-body a:not(.cta-btn) {
+    display: inline-block;
+    box-sizing: border-box;
+    max-width: 100%;
+    vertical-align: baseline;
+    padding-block: max(0px, calc((48px - 1lh) / 2));
+    margin-block: min(0px, calc((1lh - 48px) / 2));
+    min-height: 48px;
+    min-width: 48px;
+  }
+  .faq summary, .article-body summary { min-height: 48px; }
+  .tabs a { min-height: 48px; min-width: 48px; display: inline-flex; align-items: center; }
+  input[type="checkbox"]:not(.fold-check) { width: 48px; height: 48px; min-width: 48px; min-height: 48px; }
+}

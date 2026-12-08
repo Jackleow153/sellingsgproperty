@@ -838,12 +838,12 @@ DETAIL_CSS = """
     .nav-links a:hover { color: #0f172a; }
     .nav-links a.active { color: var(--violet); font-weight: 700; border-bottom-color: var(--violet); border-radius: 0; }
     .menu-btn {
-      display: none; width: 44px; height: 44px; border: 0; background: transparent;
+      display: none; width: 48px; height: 48px; border: 0; background: transparent;
       font-size: 1.4rem; cursor: pointer; color: #475569;
     }
     .mobile-panel { display: none; background: #fff; color: #0f172a; border-top: 1px solid #e2e8f0; padding: 8px 24px 20px; }
     .mobile-panel.open { display: block; }
-    .mobile-panel a { display: block; text-decoration: none; padding: 12px 4px; font-weight: 500; border-bottom: 1px solid #f1f5f9; }
+    .mobile-panel a { display: flex; align-items: center; text-decoration: none; padding: 12px 4px; min-height: 48px; font-weight: 500; border-bottom: 1px solid #f1f5f9; }
     .mobile-panel a.active { color: var(--violet); font-weight: 700; }
     .story {
       max-width: 760px;
@@ -851,7 +851,9 @@ DETAIL_CSS = """
       padding: 28px 28px 72px;
     }
     .back {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      min-height: 48px;
       margin: 4px 0 18px;
       color: var(--muted);
       text-decoration: none;
@@ -1035,7 +1037,7 @@ DETAIL_CSS = """
       .hero { height: 190px; }
       .hero-fallback { font-size: 1.05rem; letter-spacing: 0.05em; }
       .keypoints li, .questions li { font-size: 1rem; }
-      .lang-switch button { padding: 8px 12px; }
+      .lang-switch button { padding: 8px 12px; min-height: 48px; min-width: 48px; }
     }
 """
 
@@ -1101,6 +1103,14 @@ def json_ld(data: dict) -> str:
     return f'<script type="application/ld+json">\n{raw}\n  </script>'
 
 
+def agent_graph_script() -> str:
+    data = json.loads((ROOT / "scripts" / "agent-graph.json").read_text(encoding="utf-8"))
+    return json_ld({"@context": "https://schema.org", "@graph": [data["agency"], data["agent"]]})
+
+
+JACK_REF = {"@id": "https://www.sellingsgproperty.com/#jackleow"}
+
+
 def detail_schema(item: dict, copy: dict) -> str:
     title = item["title"]
     item = {**item, "image": SHARE_IMAGE}
@@ -1123,7 +1133,8 @@ def detail_schema(item: dict, copy: dict) -> str:
         "image": [image_url],
         "url": page_url,
         "mainEntityOfPage": {"@type": "WebPage", "@id": page_url},
-        "author": {"@id": "https://www.sellingsgproperty.com/#jackleow"},
+        "author": JACK_REF,
+        "reviewedBy": JACK_REF,
         "publisher": {"@id": "https://www.sellingsgproperty.com/#organization"},
         "isAccessibleForFree": True,
         "speakable": {
@@ -1140,7 +1151,7 @@ def detail_schema(item: dict, copy: dict) -> str:
             {"@type": "ListItem", "position": 3, "name": title, "item": page_url},
         ],
     }
-    return "\n  ".join(json_ld(block) for block in (news, crumbs))
+    return "\n  ".join([agent_graph_script(), *(json_ld(block) for block in (news, crumbs))])
 
 
 def render_detail_page(item: dict, copy: dict) -> str:
@@ -1393,9 +1404,11 @@ def render_list_schema(items: list[dict]) -> str:
         "url": "https://www.sellingsgproperty.com/news/",
         "description": "Latest Singapore property market updates for HDB upgraders, condo buyers and sellers, written in plain English.",
         "isPartOf": {"@id": "https://www.sellingsgproperty.com/#website"},
+        "author": JACK_REF,
+        "reviewedBy": JACK_REF,
         "mainEntity": {"@type": "ItemList", "itemListElement": elements},
     }
-    return json_ld(data)
+    return agent_graph_script() + "\n  " + json_ld(data)
 
 
 def write_news_index(items: list[dict]) -> None:

@@ -40,7 +40,8 @@
   @font-face{font-family:'Instrument Serif';font-style:normal;font-display:swap;font-weight:400;src:url(/assets/fonts/instrument-serif-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
   @font-face{font-family:'Instrument Serif';font-style:normal;font-display:swap;font-weight:400;src:url(/assets/fonts/instrument-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
   </style>
-  <!-- value:ld:start --><script type="application/ld+json">
+  <!-- value:ld:start --><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"RealEstateAgent","@id":"https://sg.propnex.com/#organization","name":"PropNex Realty Pte. Ltd.","legalName":"PropNex Realty Pte. Ltd.","url":"https://sg.propnex.com/","telephone":"+65 6820 8000","identifier":[{"@type":"PropertyValue","propertyID":"CEA Estate Agent Licence","value":"L3008022J"},{"@type":"PropertyValue","propertyID":"UEN","value":"199903004H"}],"address":{"@type":"PostalAddress","streetAddress":"480 Lorong 6 Toa Payoh, #10-01 HDB Hub East Wing","addressLocality":"Singapore","postalCode":"310480","addressCountry":"SG"}},{"@type":["RealEstateAgent","Person"],"@id":"https://www.sellingsgproperty.com/#jackleow","name":"Jack Leow","alternateName":"Leow Thai Chee","jobTitle":"Property Agent","email":"sellingsgproperty@gmail.com","identifier":{"@type":"PropertyValue","propertyID":"CEA Registration Number","value":"R074023I"},"parentOrganization":{"@id":"https://sg.propnex.com/#organization"},"worksFor":{"@id":"https://sg.propnex.com/#organization"},"url":"https://www.sellingsgproperty.com/about/","sameAs":["https://www.propertyguru.com.sg/agent/jack-leow-14745618","https://sg.linkedin.com/in/jack-leow"],"areaServed":{"@type":"Country","name":"Singapore"}}]}</script>
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -77,9 +78,15 @@
   },
   "creator": {
     "@id": "https://www.sellingsgproperty.com/#jackleow"
+  },
+  "author": {
+    "@id": "https://www.sellingsgproperty.com/#jackleow"
+  },
+  "reviewedBy": {
+    "@id": "https://www.sellingsgproperty.com/#jackleow"
   }
 }
-</script>
+  </script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -197,9 +204,15 @@
         "text": "The resale prices cover Nov 2025 to Oct 2026 from URA caveats, and the page was last updated on 27 Nov 2026. Selling-now prices come from each condo analysis, dated on its card. A condo's position can change once a few new sales are lodged, so check the latest caveats before you make an offer."
       }
     }
-  ]
+  ],
+  "author": {
+    "@id": "https://www.sellingsgproperty.com/#jackleow"
+  },
+  "reviewedBy": {
+    "@id": "https://www.sellingsgproperty.com/#jackleow"
+  }
 }
-</script><!-- value:ld:end -->
+  </script><!-- value:ld:end -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -219,9 +232,12 @@
   },
   "about": {
     "@id": "https://www.sellingsgproperty.com/undervalued-pty/#app"
+  },
+  "reviewedBy": {
+    "@id": "https://www.sellingsgproperty.com/#jackleow"
   }
 }
-</script>
+  </script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -360,7 +376,7 @@ html[data-kind="hdb"] #propCondo { background: transparent; color: var(--ink); }
 .chip {
   font: inherit;
   font-size: 0.94rem;
-  min-height: 44px;
+  min-height: 48px;
   padding: 0 16px;
   border-radius: 999px;
   border: 1px solid transparent;
@@ -450,7 +466,7 @@ input::placeholder { color: var(--muted); opacity: 1; }
 .more {
   font: inherit;
   font-size: 0.95rem;
-  min-height: 44px;
+  min-height: 48px;
   color: var(--ink);
   background: none;
   border: 0;
@@ -525,7 +541,7 @@ td.n, th.n { font-variant-numeric: tabular-nums; text-align: right; }
   cursor: pointer;
   text-decoration: underline;
   text-underline-offset: 3px;
-  min-height: 44px;
+  min-height: 48px;
   display: inline-flex;
   align-items: center;
 }
@@ -687,7 +703,7 @@ td.n, th.n { font-variant-numeric: tabular-nums; text-align: right; }
 .vc-ctx { display: grid; gap: 6px; font-size: 0.9rem; color: var(--muted); border-left: 2px solid var(--line); padding-left: 12px; }
 .vc-ctx b { color: var(--ink); font-weight: 600; }
 .vc-why { margin: 0; padding-left: 1.1rem; font-size: 0.88rem; color: var(--muted); display: grid; gap: 4px; }
-.vc-more summary, .dist-all summary { cursor: pointer; font-size: 0.92rem; min-height: 44px; display: flex; align-items: center; text-decoration: underline; text-underline-offset: 3px; }
+.vc-more summary, .dist-all summary { cursor: pointer; font-size: 0.92rem; min-height: 48px; display: flex; align-items: center; text-decoration: underline; text-underline-offset: 3px; }
 .vc-more[open] summary, .dist-all[open] summary { margin-bottom: 6px; }
 .vc-link a { color: var(--ink); font-weight: 600; text-underline-offset: 3px; }
 .dist-all { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 4px 16px 8px; }
@@ -711,14 +727,14 @@ td.n, th.n { font-variant-numeric: tabular-nums; text-align: right; }
 .filters .flabel { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
 .filters .row[role="group"], .seg { display: inline-flex; flex-wrap: nowrap; gap: 2px; padding: 3px; border-radius: 999px; background: var(--chip); max-width: 100%; overflow-x: auto; scrollbar-width: none; }
 .filters .row[role="group"]::-webkit-scrollbar, .seg::-webkit-scrollbar { display: none; }
-.filters .row[role="group"] .chip, .seg .chip { min-height: 40px; padding: 0 14px; font-size: 0.92rem; white-space: nowrap; flex: 0 0 auto; }
+.filters .row[role="group"] .chip, .seg .chip { min-height: 48px; padding: 0 14px; font-size: 0.92rem; white-space: nowrap; flex: 0 0 auto; }
 .filters > .row[aria-label="Property type"] { background: transparent; border: 1px solid var(--line); }
 .seg .chip .c { margin-left: 5px; }
-#vdist { margin-left: auto; flex: 0 1 230px; min-width: 0; min-height: 44px; }
+#vdist { margin-left: auto; flex: 0 1 230px; min-width: 0; min-height: 48px; }
 .filters .count { font-size: 0.9rem; white-space: nowrap; }
 .vrow { flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 8px; }
-.vrow input[type="search"] { flex: 1 1 220px; min-height: 44px; }
-.vrow select { flex: 0 0 auto; min-height: 44px; }
+.vrow input[type="search"] { flex: 1 1 220px; min-height: 48px; }
+.vrow select { flex: 0 0 auto; min-height: 48px; }
 .vbar-n[hidden] { display: none; }
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .byline { font-size: 0.9rem; color: var(--muted); }
@@ -726,12 +742,12 @@ td.n, th.n { font-variant-numeric: tabular-nums; text-align: right; }
 .vcta { margin-top: 2.2rem; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between; }
 .vcta p { flex: 1 1 320px; color: var(--muted); }
 .vcta b { color: var(--ink); }
-.vcta-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--ink); color: var(--bg); text-decoration: none; font-weight: 600; font-size: 0.94rem; }
+.vcta-btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 18px; border-radius: 999px; background: var(--ink); color: var(--bg); text-decoration: none; font-weight: 600; font-size: 0.94rem; }
 .vfaq { padding-top: 3.5rem; display: grid; gap: 0; }
 .vfaq > h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); line-height: 1.1; margin-bottom: 1rem; }
 .vfaq details { border-top: 1px solid var(--line); }
 .vfaq details:last-of-type { border-bottom: 1px solid var(--line); }
-.vfaq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 0; min-height: 44px; }
+.vfaq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 0; min-height: 48px; }
 .vfaq summary::-webkit-details-marker { display: none; }
 .vfaq summary::after { content: "+"; font-size: 1.4rem; line-height: 1; color: var(--muted); flex: 0 0 auto; }
 .vfaq details[open] summary::after { content: "–"; }
@@ -750,9 +766,9 @@ td.n, th.n { font-variant-numeric: tabular-nums; text-align: right; }
 .vbar.on { transform: none; visibility: visible; transition: transform .22s ease; }
 .vbar.on.tuck { transform: translateY(-110%); }
 .vbar-in { max-width: 1080px; margin: 0 auto; padding: 6px max(22px, env(safe-area-inset-right)) 6px max(22px, env(safe-area-inset-left)); display: flex; gap: 12px; align-items: center; min-height: 54px; }
-.vbar select { flex: 0 1 300px; min-height: 40px; }
+.vbar select { flex: 0 1 300px; min-height: 48px; }
 .vbar-sum { flex: 1 1 auto; min-width: 0; color: var(--muted); font-size: 0.88rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.vbar-f { font: inherit; font-size: 0.92rem; min-height: 40px; padding: 0 16px; border-radius: 999px; border: 0; background: var(--ink); color: var(--bg); cursor: pointer; display: inline-flex; align-items: center; gap: 8px; flex: 0 0 auto; }
+.vbar-f { font: inherit; font-size: 0.92rem; min-height: 48px; padding: 0 16px; border-radius: 999px; border: 0; background: var(--ink); color: var(--bg); cursor: pointer; display: inline-flex; align-items: center; gap: 8px; flex: 0 0 auto; }
 .vbar-n { min-width: 20px; height: 20px; border-radius: 999px; background: var(--bg); color: var(--ink); font-size: 0.75rem; display: inline-flex; align-items: center; justify-content: center; padding: 0 5px; }
 .vbar-f:focus-visible, .vbar select:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 .dist { scroll-margin-top: 144px; }
@@ -796,10 +812,10 @@ td.n, th.n { font-variant-numeric: tabular-nums; text-align: right; }
   .nav-links a { text-decoration:none; color:#334155; font-size:0.84rem; font-weight:500; padding:8px 8px; border-bottom:3px solid transparent; white-space:nowrap; }
   .nav-links a:hover { color:#0f172a; }
   .nav-links a.active { color:#6d28d9; font-weight:700; border-bottom-color:#6d28d9; }
-  .menu-btn { display:none; width:44px; height:44px; border:0; background:transparent; font-size:1.4rem; cursor:pointer; color:#475569; }
+  .menu-btn { display:none; width:48px; height:48px; border:0; background:transparent; font-size:1.4rem; cursor:pointer; color:#475569; }
   .mobile-panel { display:none; background:#fff; color:#0f172a; border-top:1px solid #e2e8f0; padding:8px 24px 20px; }
   .mobile-panel.open { display:block; }
-  .mobile-panel a { display:block; text-decoration:none; padding:12px 4px; font-weight:500; border-bottom:1px solid #f1f5f9; color:#0f172a; }
+  .mobile-panel a { display:flex; align-items:center; text-decoration:none; padding:12px 4px; min-height:48px; font-weight:500; border-bottom:1px solid #f1f5f9; color:#0f172a; }
   .mobile-panel a.active { color:#6d28d9; font-weight:700; }
   @media (max-width: 1360px) {
     .nav-links { display:none; }
@@ -1191,7 +1207,7 @@ td.n, th.n { font-variant-numeric: tabular-nums; text-align: right; }
     var buy = pair.buy, compare = pair.compare, checks = pair.checks;
     var localImage = buy.image && buy.image.charAt(0) === "/" && buy.image.indexOf("//") !== 0 && buy.image.indexOf("http") !== 0;
     var thumb = localImage
-      ? '<img class="thumb-img" src="' + esc(buy.image) + '" alt="' + esc(buy.name) + '">'
+      ? '<img class="thumb-img" src="' + esc(buy.image) + '" alt="' + esc(buy.name) + '" width="104" height="80">'
       : '<div class="thumb" role="img" aria-label="Real Estate SG">Real Estate SG</div>';
     var leaseNo = buy.leaseLeft == null ? "lease years not listed" : "under 70 yrs left";
     return '<article class="card listed-card' + (pair.clean ? " tierA" : "") + '"><div class="listed-top">' + thumb +

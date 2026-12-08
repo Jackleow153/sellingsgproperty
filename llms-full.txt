@@ -1,0 +1,1003 @@
+# SellingSgProperty fact file
+
+Each block is copied from that page's Key Facts at a Glance table.
+
+## Union Square Residences
+URL: https://www.sellingsgproperty.com/project/union-square-residences/
+Facts as of: 2026-11-13
+- Project: Union Square Residences
+- Developer: City Developments Limited (CDL) (entity: CDL Libra/Conservo/Centro)
+- Location: Havelock Road, District 01 (RCR)
+- Tenure: 99 Years Leasehold
+- Total units: 366
+- Pricing: $3,200 psf (reported average)
+
+## Aurea
+URL: https://www.sellingsgproperty.com/project/aurea/
+Facts as of: 2026-11-13
+- Project: Aurea
+- Developer: GMC Property Pte. Ltd. (JV: Far East Organization & Perennial Holdings)
+- Location: Beach Road, District 07 (CCR)
+- Tenure: 99 Years Leasehold
+- Total units: 188
+- Pricing: $3,005 psf (reported average)
+
+## The Collective at One Sophia
+URL: https://www.sellingsgproperty.com/project/the-collective-at-one-sophia/
+Facts as of: 2026-11-13
+- Project: The Collective at One Sophia
+- Developer: Sophia Residential Pte Ltd / Sophia Commercial Pte Ltd (JV: CEL Development, SingHaiyi Crystal & Ultra Infinity)
+- Location: Sophia Road, District 09 (CCR)
+- Tenure: 99 Years Leasehold
+- Total units: 367
+- Pricing: $2,750 psf (reported average)
+
+## The Orie
+URL: https://www.sellingsgproperty.com/project/the-orie/
+Facts as of: 2026-11-13
+- Project: The Orie
+- Developer: City Developments Ltd, Frasers Property & Sekisui House (entity: Transcend Residential (Toa Payoh) Pte Ltd)
+- Location: Lorong 1 Toa Payoh, District 12 (RCR)
+- Tenure: 99 Years Leasehold
+- Total units: 777
+- Pricing: $2,704 psf (reported average)
+
+## Arina East Residences
+URL: https://www.sellingsgproperty.com/project/arina-east-residences/
+Facts as of: 2026-11-13
+- Project: Arina East Residences
+- Developer: ZACD LV Development Pte Ltd (ZACD Group, Welltech Construction (Qingjian) & FRX Capital)
+- Location: Tanjong Rhu Road, District 15 (RCR)
+- Tenure: Freehold
+- Total units: 107
+- Pricing: $2,811 psf (reported average)
+
+## Meyer Blue
+URL: https://www.sellingsgproperty.com/project/meyer-blue/
+Facts as of: 2026-11-13
+- Project: Meyer Blue
+- Developer: UOL Group & Singapore Land (entity: United Venture Development (Meyer) Pte Ltd)
+- Location: 83 Meyer Road, District 15 (RCR)
+- Tenure: Freehold
+- Total units: 226
+- Pricing: $3,260 psf (reported average)
+
+## Emerald of Katong
+URL: https://www.sellingsgproperty.com/project/emerald-of-katong/
+Facts as of: 2026-11-13
+- Project: Emerald of Katong
+- Developer: Sim Lian Group (entity: Sim Lian JV (Katong) Pte Ltd)
+- Location: Jalan Tembusu, District 15 (RCR)
+- Tenure: 99 Years Leasehold (fr. 2023)
+- Total units: 846
+- Pricing: $2,621 psf (reported average)
+
+## Bagnall Haus
+URL: https://www.sellingsgproperty.com/project/bagnall-haus/
+Facts as of: 2026-11-13
+- Project: Bagnall Haus
+- Developer: Roxy-Pacific Holdings (entity: RL Bagnall Pte Ltd)
+- Location: Upper East Coast Road, District 16 (OCR)
+- Tenure: Freehold
+- Total units: 113
+- Pricing: $2,490 psf (reported average)
+
+## Kassia
+URL: https://www.sellingsgproperty.com/project/kassia/
+Facts as of: 2026-11-13
+- Project: Kassia
+- Developer: Tripartite Developers (Hong Leong Holdings, CDL & TID) (Tripartite Developers Pte Ltd)
+- Location: Flora Drive, District 17 (OCR)
+- Tenure: Freehold
+- Total units: 276
+- Pricing: $2,032 psf (reported average)
+
+## Parktown Residence
+URL: https://www.sellingsgproperty.com/project/parktown-residence/
+Facts as of: 2026-11-13
+- Project: Parktown Residence
+- Developer: UOL, CapitaLand Development & Singapore Land (entity: Topaz Residential/Commercial Pte Ltd)
+- Location: Tampines Street 62, District 18 (OCR)
+- Tenure: 99 Years Leasehold
+- Total units: 1,193
+- Pricing: $2,360 psf (reported average)
+
+## Chuan Park
+URL: https://www.sellingsgproperty.com/project/chuan-park/
+Facts as of: 2026-11-13
+- Project: Chuan Park
+- Developer: Kingsford Development & MCC Land (entity: Chuan Park Development Pte Ltd)
+- Location: Lorong Chuan, District 19 (OCR)
+- Tenure: 99 LH (fr. 2024)
+- Total units: 916
+- Pricing: $2,579 psf (reported average)
+
+## 8@BT
+URL: https://www.sellingsgproperty.com/project/8-bt/
+Facts as of: 2026-11-13
+- Project: 8@BT
+- Developer: Bukit Sembawang Estates (entity: Bukit One Pte Ltd)
+- Location: 6 / 8 Bukit Timah Link, District 21 (OCR)
+- Tenure: 99 LH (fr. 2023)
+- Total units: 158
+- Pricing: $2,674 psf (reported average)
+
+## Nava Grove
+URL: https://www.sellingsgproperty.com/project/nava-grove/
+Facts as of: 2026-11-13
+- Project: Nava Grove
+- Developer: MCL Land & Sinarmas Land (entity: Golden Ray Edge 3 Pte Ltd)
+- Location: 38–42 Pine Grove, District 21 (RCR)
+- Tenure: 99 LH (fr. 2024)
+- Total units: 552
+- Pricing: $2,448 psf (reported average)
+
+## Sora
+URL: https://www.sellingsgproperty.com/project/sora/
+Facts as of: 2026-11-13
+- Project: Sora
+- Developer: SingHaiyi, Chip Eng Seng (CEL) & KSH Holdings (entity: Lakeside Residential Pte Ltd)
+- Location: 72 Yuan Ching Road, District 22 (OCR)
+- Tenure: 99 LH
+- Total units: 440
+- Pricing: $2,160 psf (reported average)
+
+## Norwood Grand
+URL: https://www.sellingsgproperty.com/project/norwood-grand/
+Facts as of: 2026-11-13
+- Project: Norwood Grand
+- Developer: CDL (entity: CDL Stellar Pte Ltd)
+- Location: Champions Way, District 25 (OCR)
+- Tenure: 99 LH (fr. 2023)
+- Total units: 348
+- Pricing: $2,067 psf (reported average)
+
+## Springleaf Residence
+URL: https://www.sellingsgproperty.com/project/springleaf-residence/
+Facts as of: 2026-11-13
+- Project: Springleaf Residence
+- Developer: GuocoLand & Hong Leong Holdings (entity: Springleaf Residence Pte Ltd)
+- Location: Upper Thomson Road, District 26 (OCR)
+- Tenure: 99 LH (fr. 2024)
+- Total units: 941
+- Pricing: $2,175 psf (reported average)
+
+## Coastal Cabana (EC)
+URL: https://www.sellingsgproperty.com/project/coastal-cabana-ec/
+Facts as of: 2026-11-13
+- Project: Coastal Cabana (EC)
+- Developer: Qingjian Realty, Forsea Holdings, ZACD Group & Jianan Capital (entity: Pasir Ris Development Pte Ltd)
+- Location: Jalan Loyang Besar, District 17 (OCR)
+- Tenure: 99 LH (EC)
+- Total units: 748
+- Pricing: $1,734 psf (reported average)
+
+## Narra Residences
+URL: https://www.sellingsgproperty.com/project/narra-residences/
+Facts as of: 2026-11-13
+- Project: Narra Residences
+- Developer: Santarli Realty & Apex Asia (+ partners) (entity: Dairy Farm Walk JV Development Pte Ltd)
+- Location: Dairy Farm Walk, District 23 (OCR)
+- Tenure: 99 LH
+- Total units: 540
+- Pricing: $2,180 psf (reported average)
+
+## Newport Residences
+URL: https://www.sellingsgproperty.com/project/newport-residences/
+Facts as of: 2026-11-13
+- Project: Newport Residences
+- Developer: CDL (entity: CDL Pisces Commercial / Serviced Residences / Hong Leong Properties Pte Ltd)
+- Location: 80 Anson Road, District 02 (CCR)
+- Tenure: Freehold
+- Total units: 246
+- Pricing: $3,370 psf (reported average)
+
+## River Modern
+URL: https://www.sellingsgproperty.com/project/river-modern/
+Facts as of: 2026-11-13
+- Project: River Modern
+- Developer: GuocoLand (entity: River Modern Pte Ltd)
+- Location: River Valley Green, District 09 (CCR)
+- Tenure: 99 LH
+- Total units: 455
+- Pricing: $3,266 psf (reported average)
+
+## Rivelle Tampines (EC)
+URL: https://www.sellingsgproperty.com/project/rivelle-tampines-ec/
+Facts as of: 2026-11-13
+- Project: Rivelle Tampines (EC)
+- Developer: Sim Lian Group (entity: Sim Lian JV (Tampines 7) Pte Ltd)
+- Location: Tampines Street 95 (Tampines West), District 18 (OCR)
+- Tenure: 99 LH (EC)
+- Total units: 572
+- Pricing: $1,893 psf (reported average)
+
+## Pinery Residences
+URL: https://www.sellingsgproperty.com/project/pinery-residences/
+Facts as of: 2026-11-13
+- Project: Pinery Residences
+- Developer: Hoi Hup Realty & Sunway MCL (entity: Hoi Hup Sunway Tampines Residential / Commercial Pte Ltd)
+- Location: Tampines Street 94 (Tampines West), District 18 (OCR)
+- Tenure: 99 LH
+- Total units: 588
+- Pricing: $2,546 psf (reported average)
+
+## Tengah Garden Residences
+URL: https://www.sellingsgproperty.com/project/tengah-garden-residences/
+Facts as of: 2026-11-13
+- Project: Tengah Garden Residences
+- Developer: Hong Leong Holdings, GuocoLand & CSC Land Group (entity: Tengah Garden Development Pte Ltd / TGA Development Pte Ltd)
+- Location: Tengah Garden Walk / Avenue (Tengah), District 24 (OCR)
+- Tenure: 99 LH (fr. 2025)
+- Total units: 863
+- Pricing: $2,120 psf (reported average)
+
+## Vela Bay
+URL: https://www.sellingsgproperty.com/project/vela-bay/
+Facts as of: 2026-11-13
+- Project: Vela Bay
+- Developer: SingHaiyi Group + Haiyi Holdings & Chuan Capital (entity: Bayshore Walk Pte Ltd)
+- Location: Bayshore Road / Bayshore Walk (Bayshore precinct, Bedok), District 16 (OCR)
+- Tenure: 99 LH (fr. 2025)
+- Total units: 515
+- Pricing: $2,886 psf (reported average)
+
+## Hudson Place Residences
+URL: https://www.sellingsgproperty.com/project/hudson-place-residences/
+Facts as of: 2026-11-13
+- Project: Hudson Place Residences
+- Developer: Qingjian Realty, Forsea Holdings, CYZ Land & Jianan Capital (entity: Media Circle Alpha Development Pte Ltd)
+- Location: Media Circle (one-north / Queenstown planning area), District 05 (RCR)
+- Tenure: 99 LH (fr. 2025)
+- Total units: 327
+- Pricing: $2,458 psf (reported average)
+
+## Lentor Gardens Residences
+URL: https://www.sellingsgproperty.com/project/lentor-gardens-residences/
+Facts as of: 2026-12-02
+- Project: Lentor Gardens Residences
+- Developer: Kingsford Group
+- Location: Lentor Gardens, D26
+- Tenure: 99-year leasehold (fresh)
+- Total units: 499 residential (+3 strata terraces)
+- Pricing: $2,350 psf average
+
+## Sophia Meadow
+URL: https://www.sellingsgproperty.com/project/sophia-meadow/
+Facts as of: 2026-11-13
+- Project: Sophia Meadow
+- Developer: Sin Thai Hin Development (Pte) Ltd
+- Location: 132 Sophia Road (Mount Sophia), District 09 (CCR)
+- Tenure: 103-year leasehold (from 15 Mar 2024)
+- Total units: 41
+- Pricing: $2,802 psf average at launch; from $1.27M
+
+## Thomson Reserve
+URL: https://www.sellingsgproperty.com/project/thomson-reserve-condo/
+Facts as of: 2026-12-02
+- Project: Thomson Reserve
+- Developer: UOL · SingLand · CapitaLand JV
+- Location: 11A Bright Hill Drive, D20
+- Tenure: Fresh 99-year leasehold
+- Total units: 1,268
+- Pricing: $2,900 psf average
+
+## Dunearn House
+URL: https://www.sellingsgproperty.com/project/dunearn-house/
+Facts as of: 2026-12-02
+- Project: Dunearn House
+- Developer: Frasers · Sekisui House · CSC Land
+- Location: Dunearn Road, District 11
+- Tenure: 99-year leasehold (from 2025)
+- Total units: 380
+- Pricing: S$3,140 (Jul 2026)
+
+## Duet@Emily
+URL: https://www.sellingsgproperty.com/project/duet-emily/
+Facts as of: 2026-11-13
+- Project: Duet@Emily
+- Developer: ZACD Property Pte Ltd (ZACD Group)
+- Location: Mount Emily Road (Nos. 2, 4 & 6), District 09 (CCR)
+- Tenure: Freehold
+- Total units: 20
+- Pricing: $2,500 psf average at launch; from $1.01M
+
+## Lucerne Grand
+URL: https://www.sellingsgproperty.com/project/lucerne-grand/
+Facts as of: 2026-11-13
+- Project: Lucerne Grand
+- Developer: City Developments Limited (entity: CDL Polaris Properties Pte Ltd)
+- Location: Lakeside Drive (Jurong Lake District), District 22 (OCR)
+- Tenure: 99 LH
+- Total units: 570
+- Pricing: $2,480 psf average at launch; from $1.5M
+
+## Amberwood at Holland
+URL: https://www.sellingsgproperty.com/project/amberwood-at-holland/
+Facts as of: 2026-11-13
+- Project: Amberwood at Holland
+- Developer: Sim Lian Group (entity: Sim Lian JV (Holland) Pte Ltd)
+- Location: 30–52 Holland Link (Holland Plain), District 10 (CCR)
+- Tenure: 99 LH
+- Total units: 212
+- Pricing: $3,019 psf average at launch; from $2.52M
+
+## One Chuan Grove
+URL: https://www.sellingsgproperty.com/project/one-chuan-grove/
+Facts as of: 2026-11-13
+- Project: One Chuan Grove
+- Developer: Chuan Grove Pte Ltd (Sing Holdings Residential 65%, Sunway Developments 35%)
+- Location: Chuan Grove, off Lorong Chuan, District 19 (OCR)
+- Tenure: 99-year leasehold
+- Total units: 1,056 (planned)
+- Est. TOP: Expected completion 2030 (developer; no official TOP date published)
+
+## Wynwood Grand (EC)
+URL: https://www.sellingsgproperty.com/project/wynwood-grand-ec/
+Facts as of: 2026-11-13
+- Project: Wynwood Grand (EC)
+- Developer: City Developments Limited (entity: CDL Divine Pte Ltd)
+- Location: Woodlands Drive 17 (Woodlands South), District 25 (OCR)
+- Tenure: 99 LH (EC)
+- Total units: 430 (planned)
+- Nearest MRT: ~300m to Woodlands South (TE3) MRT
+
+## Solano Grand (EC)
+URL: https://www.sellingsgproperty.com/project/solano-grand-ec/
+Facts as of: 2026-11-13
+- Project: Solano Grand (EC)
+- Developer: City Developments Limited (entity: CDL Constellation Pte Ltd)
+- Location: Senja Close (Bukit Panjang), District 23 (OCR)
+- Tenure: 99 LH (EC)
+- Total units: 302 (planned)
+- Nearest MRT: ~6 min walk to Jelapang LRT; 2 stops to Bukit Panjang (DT1) MRT
+
+## Sembawang Road EC
+URL: https://www.sellingsgproperty.com/project/sembawang-road-ec/
+Facts as of: 2026-11-13
+- Project: Sembawang Road EC
+- Developer: Oriental Pacific Development Pte Ltd
+- Location: Sembawang Road (Sembawang), District 27 (OCR)
+- Tenure: 99 LH (EC)
+- Total units: 265 (planned)
+- Nearest MRT: ~500m to Canberra (NS12) MRT
+
+## Chencharu Central Residences
+URL: https://www.sellingsgproperty.com/project/chencharu-central-residences/
+Facts as of: 2026-11-13
+- Project: Chencharu Central Residences
+- Developer: Evia Real Estate, Gamuda Land & Ho Lee Group (entities: Evia MCS, Gamuda (Singapore), H108)
+- Location: Chencharu Close (Khatib, Yishun), District 27 (OCR)
+- Tenure: 99 LH
+- Total units: 875 (planned)
+- Nearest MRT: ~8–10 min walk to Khatib (NS14) MRT
+
+## Dorset Gardens
+URL: https://www.sellingsgproperty.com/project/dorset-gardens/
+Facts as of: 2026-11-13
+- Project: Dorset Gardens
+- Developer: UOL Group, Singapore Land Group & Kheng Leong (entity: United Venture Development (2022) Pte Ltd)
+- Location: Dorset Road (Farrer Park), District 08 (RCR)
+- Tenure: 99 LH
+- Total units: 428 (planned)
+- Nearest MRT: Next to Farrer Park (NE8) MRT
+
+## Hougang Central (mixed-use)
+URL: https://www.sellingsgproperty.com/project/hougang-central-mixed-use/
+Facts as of: 2026-11-13
+- Project: Hougang Central (mixed-use)
+- Developer: UOL Group, CapitaLand Development, Singapore Land Group & Kheng Leong (commercial: CapitaLand Integrated Commercial Trust)
+- Location: Hougang Central / Hougang Avenue 10, District 19 (OCR)
+- Tenure: 99 LH
+- Total units: 830 (planned)
+- Nearest MRT: Above Hougang (NE14) MRT; Cross Island Line interchange planned
+
+## Telok Blangah Road (GLS)
+URL: https://www.sellingsgproperty.com/project/telok-blangah-road-gls/
+Facts as of: 2026-11-13
+- Project: Telok Blangah Road (GLS)
+- Developer: Kingsford Group (entity: Kingsford Huray Development Pte Ltd)
+- Location: Telok Blangah Road (Berlayar, former Keppel Club), District 04 (RCR)
+- Tenure: 99 LH
+- Total units: 745 (planned)
+
+## Bedok Rise (GLS)
+URL: https://www.sellingsgproperty.com/project/bedok-rise-gls/
+Facts as of: 2026-11-13
+- Project: Bedok Rise (GLS)
+- Developer: Allgreen Properties (entity: Bellis Residential Pte Ltd)
+- Location: Bedok Rise (Tanah Merah), District 16 (OCR)
+- Tenure: 99 LH
+- Total units: 380 (planned)
+- Nearest MRT: Next to Tanah Merah (EW4) MRT
+
+## Bukit Timah Road (Newton GLS)
+URL: https://www.sellingsgproperty.com/project/bukit-timah-road-newton-gls/
+Facts as of: 2026-11-13
+- Project: Bukit Timah Road (Newton GLS)
+- Developer: HH Investment Pte Ltd (Huang Hsiang Construction)
+- Location: Bukit Timah Road (Newton), District 11 (CCR)
+- Tenure: 99 LH
+- Total units: 340 (planned)
+- Nearest MRT: Next to Newton (NS21/DT11) MRT interchange
+
+## Tanjong Rhu Road (GLS)
+URL: https://www.sellingsgproperty.com/project/tanjong-rhu-road-gls/
+Facts as of: 2026-11-13
+- Project: Tanjong Rhu Road (GLS)
+- Developer: City Developments Limited & Woh Hup (90:10; entities CDL Constellation, Bedrock Ventures)
+- Location: Tanjong Rhu Road, District 15 (RCR)
+- Tenure: 99 LH
+- Total units: 520 (planned)
+- Nearest MRT: ~10 min walk to Tanjong Rhu (TE23) MRT
+
+## Dover Drive (GLS)
+URL: https://www.sellingsgproperty.com/project/dover-drive-gls/
+Facts as of: 2026-11-13
+- Project: Dover Drive (GLS)
+- Developer: Qingjian Realty, Forsea Holdings & Jianan Capital (JV)
+- Location: Dover Drive (Dover-Medway, one-north), District 05 (RCR)
+- Tenure: 99 LH
+- Total units: 625 (planned)
+
+## Kallang Close (GLS)
+URL: https://www.sellingsgproperty.com/project/kallang-close-gls/
+Facts as of: 2026-11-13
+- Project: Kallang Close (GLS)
+- Developer: Frasers Property & Mitsubishi Estate (entities: Frasers Property Phoenix, MJR Investment)
+- Location: Kallang Close (Kallang River), District 14 (RCR)
+- Tenure: 99 LH
+- Total units: 470 (planned)
+- Nearest MRT: Close to Kallang (EW10) MRT
+
+## Holland Plain (Sim Lian, 2nd site)
+URL: https://www.sellingsgproperty.com/project/holland-plain-sim-lian-2nd-site/
+Facts as of: 2026-11-13
+- Project: Holland Plain (Sim Lian, 2nd site)
+- Developer: Sim Lian Group (Sim Lian Land & Sim Lian Development)
+- Location: Holland Plain (off Old Holland Road), District 10 (CCR)
+- Tenure: 99 LH
+- Total units: 280 (planned)
+- Nearest MRT: ~15 min walk to King Albert Park (DT6) MRT
+
+## Dunearn Road (Turf City 2nd site)
+URL: https://www.sellingsgproperty.com/project/dunearn-road-turf-city-2nd-site/
+Facts as of: 2026-11-13
+- Project: Dunearn Road (Turf City 2nd site)
+- Developer: Wing Tai Holdings & Metro Holdings (entities: Winrich Investment, Metrobilt Construction)
+- Location: Dunearn Road (Bukit Timah Turf City), District 11 (CCR)
+- Tenure: 99 LH
+- Total units: 330 (planned)
+- Nearest MRT: Near Sixth Avenue (DT7) MRT; future Turf City (CRL) station in precinct
+
+## Lentor Central (GLS, 4th site)
+URL: https://www.sellingsgproperty.com/project/lentor-central-gls-4th-site/
+Facts as of: 2026-11-13
+- Project: Lentor Central (GLS, 4th site)
+- Developer: GuocoLand, Intrepid Investments & TID Residential (Hong Leong Group JV)
+- Location: Lentor Central (Lentor Hills), District 26 (OCR)
+- Tenure: 99 LH
+- Total units: 553 (planned)
+- Nearest MRT: Next to Lentor (TE5) MRT
+
+## River Opus
+URL: https://www.sellingsgproperty.com/project/river-opus/
+Facts as of: 2026-11-13
+- Project: River Opus
+- Developer: Frasers Property (51%) & Mitsubishi Estate (49%)
+- Location: 491 River Valley Road (Singapore River), District 10 (CCR)
+- Tenure: 999-year leasehold
+- Total units: 407 (planned)
+- Nearest MRT: Near Great World (TE15) MRT
+
+## Woodlands Drive 17 EC (Sim Lian)
+URL: https://www.sellingsgproperty.com/project/woodlands-drive-17-ec-sim-lian/
+Facts as of: 2026-11-13
+- Project: Woodlands Drive 17 EC (Sim Lian)
+- Developer: Sim Lian Group (Sim Lian Land & Sim Lian Development)
+- Location: Woodlands Drive 17 (Woodlands South), District 25 (OCR)
+- Tenure: 99 LH (EC)
+- Total units: 560 (planned)
+- Nearest MRT: Close to Woodlands South (TE3) MRT
+
+## Miltonia Close EC
+URL: https://www.sellingsgproperty.com/project/miltonia-close-ec/
+Facts as of: 2026-11-13
+- Project: Miltonia Close EC
+- Developer: Hoi Hup Realty Pte Ltd
+- Location: Miltonia Close (Yishun), District 27 (OCR)
+- Tenure: 99 LH (EC)
+- Total units: 450 (planned)
+
+## Upper Thomson Road (Parcel A)
+URL: https://www.sellingsgproperty.com/project/upper-thomson-road-parcel-a/
+Facts as of: 2026-11-13
+- Project: Upper Thomson Road (Parcel A)
+- Developer: Wee Hur Property & GSC Holdings
+- Location: Upper Thomson Road (Springleaf), District 26 (OCR)
+- Tenure: 99 LH
+- Total units: 595 (planned)
+- Nearest MRT: Springleaf (TE4), next to the site (reported)
+
+## Lorong Puntong (Sin Ming Avenue GLS)
+URL: https://www.sellingsgproperty.com/project/lorong-puntong-sin-ming-avenue-gls/
+Facts as of: 2026-11-13
+- Project: Lorong Puntong (Sin Ming Avenue GLS)
+- Developer: Eco World Development (S) Pte Ltd
+- Location: Lorong Puntong / Sin Ming Avenue (near Bright Hill MRT), District 20 (RCR)
+- Tenure: 99 LH
+- Total units: 140 (planned)
+- Nearest MRT: Bright Hill (TE7), nearby
+
+## Dairy Farm Walk (2026 GLS site)
+URL: https://www.sellingsgproperty.com/project/dairy-farm-walk-2026-gls-site/
+Facts as of: 2026-11-13
+- Project: Dairy Farm Walk (2026 GLS site)
+- Developer: ABR Holdings, LWH Holdings, Macly Capital & RP Ventures (Roxy-Pacific)
+- Location: Dairy Farm Walk (Dairy Farm), District 23 (OCR)
+- Tenure: 99 LH
+- Total units: 480 (planned)
+
+## Berlayar Drive (GLS)
+URL: https://www.sellingsgproperty.com/project/berlayar-drive-gls/
+Facts as of: 2026-11-13
+- Project: Berlayar Drive (GLS)
+- Developer: Intrepid Investments & GuocoLand (Singapore) (Hong Leong Group)
+- Location: Berlayar Drive (former Keppel Club, Greater Southern Waterfront), District 04 (RCR)
+- Tenure: 99 LH
+- Total units: 415 (planned)
+
+## Peck Hay Road (GLS)
+URL: https://www.sellingsgproperty.com/project/peck-hay-road-gls/
+Facts as of: 2026-11-13
+- Project: Peck Hay Road (GLS)
+- Developer: City Developments Limited & Hong Leong Group (entities: CDL Constellation, Garden Estates)
+- Location: Peck Hay Road (Newton), District 09 (CCR)
+- Tenure: 99 LH
+- Total units: 315 (planned)
+
+## River Valley Green (Parcel C)
+URL: https://www.sellingsgproperty.com/project/river-valley-green-parcel-c/
+Facts as of: 2026-11-13
+- Project: River Valley Green (Parcel C)
+- Developer: Sunway MCL & CSC Land Group (entities: SMCL Haven 3, CSC Land Group (Singapore))
+- Location: River Valley Green (Great World), District 09 (CCR)
+- Tenure: 99 LH
+- Total units: 470 (planned)
+- Nearest MRT: Great World (TE15), nearby
+
+## Bayshore Drive (mixed-use GLS)
+URL: https://www.sellingsgproperty.com/project/bayshore-drive-mixed-use-gls/
+Facts as of: 2026-11-13
+- Project: Bayshore Drive (mixed-use GLS)
+- Developer: Frasers Property-led consortium with Sunway MCL, Sekisui House & Lum Chang (entities: Gemini Residential, Gemini Trustee)
+- Location: Bayshore Drive (Bedok South), District 16 (OCR)
+- Tenure: 99 LH
+- Total units: 1,280 (planned)
+- Nearest MRT: Bedok South (TE30), under construction
+
+## New Upper Changi Road (GLS)
+URL: https://www.sellingsgproperty.com/project/new-upper-changi-road-gls/
+Facts as of: 2026-11-13
+- Project: New Upper Changi Road (GLS)
+- Developer: UOL Group, Singapore Land Group & CapitaLand Development (entities: United Venture Development (Daisy), CL Sapphire)
+- Location: New Upper Changi Road (Bedok), District 16 (OCR)
+- Tenure: 99 LH
+- Total units: 1,010 (planned)
+- Nearest MRT: Bedok (EW5), walking distance (reported)
+
+## Marina Gardens Lane (2026 GLS site)
+URL: https://www.sellingsgproperty.com/project/marina-gardens-lane-2026-gls-site/
+Facts as of: 2026-11-13
+- Project: Marina Gardens Lane (2026 GLS site)
+- Developer: EL Development Pte Ltd
+- Location: Marina Gardens Lane (Marina South), District 01 (RCR)
+- Tenure: 99 LH
+- Total units: 390 (planned)
+
+## Orchard Boulevard (2026 GLS site)
+URL: https://www.sellingsgproperty.com/project/orchard-boulevard-2026-gls-site/
+Facts as of: 2026-11-13
+- Project: Orchard Boulevard (2026 GLS site)
+- Developer: Intrepid Investments & TID Residential (Hong Leong Group)
+- Location: Orchard Boulevard / Tomlinson Road, District 10 (CCR)
+- Tenure: 99 LH
+- Total units: 110 (planned)
+
+## Canberra Drive EC
+URL: https://www.sellingsgproperty.com/project/canberra-drive-ec/
+Facts as of: 2026-11-13
+- Project: Canberra Drive EC
+- Developer: Santarli, Heeton, Kay Lim & Sunray consortium (entities: SNC3 Realty, HS Invesco, Kay Lim Realty)
+- Location: Canberra Drive (Sembawang), District 27 (OCR)
+- Tenure: 99 LH (EC)
+- Total units: 185 (planned)
+- Nearest MRT: Canberra (NS12), nearby
+
+## Yishun 10 Redevelopment
+URL: https://www.sellingsgproperty.com/project/yishun-10-redevelopment/
+Facts as of: 2026-11-13
+- Project: Yishun 10 Redevelopment
+- Developer: Frasers Property
+- Location: 51 Yishun Central 1 (Yishun 10), District 27 (OCR)
+- Total units: 110 (planned)
+- Est. TOP: 2031 (developer target)
+- Nearest MRT: Yishun (NS13), next to the site
+
+## Loyang Valley Redevelopment
+URL: https://www.sellingsgproperty.com/project/loyang-valley-redevelopment/
+Facts as of: 2026-11-13
+- Project: Loyang Valley Redevelopment
+- Developer: SingHaiyi Group and partners (consortium)
+- Location: Loyang Valley (Loyang), District 17 (OCR)
+- Total units: about 1,249 (planned)
+- Nearest MRT: Future Loyang station (Cross Island Line)
+
+## Tan Boon Liat Building Redevelopment
+URL: https://www.sellingsgproperty.com/project/tan-boon-liat-building-redevelopment/
+Facts as of: 2026-11-13
+- Project: Tan Boon Liat Building Redevelopment
+- Developer: Kingsford Group (entity: Kingsford Havelock Pte Ltd)
+- Location: 315 Outram Road (Havelock), District 03 (RCR)
+- Tenure: Freehold
+- Nearest MRT: Havelock (TE16), next to the site
+
+## 8 Thomson Lane
+URL: https://www.sellingsgproperty.com/project/8-thomson-lane/
+Facts as of: 2026-11-13
+- Project: 8 Thomson Lane
+- Developer: Sustained Land and partners (consortium)
+- Location: 8 Thomson Lane (off Thomson Road, Novena), District 11 (CCR)
+- Tenure: 105-year leasehold (reported)
+- Total units: 776 (planned)
+
+## Marina Square Residences (Raffles Boulevard)
+URL: https://www.sellingsgproperty.com/project/marina-square-residences-raffles-boulevard/
+Facts as of: 2026-11-13
+- Project: Marina Square Residences (Raffles Boulevard)
+- Developer: Singapore Land Group (UOL Group)
+- Location: 6 Raffles Boulevard (Marina Square), District 01 (CCR)
+- Total units: 204 (planned)
+- Est. TOP: 2031 (whole redevelopment, developer target)
+
+## 51 Anson
+URL: https://www.sellingsgproperty.com/project/51-anson/
+Facts as of: 2026-11-13
+- Project: 51 Anson
+- Developer: Hong Leong Holdings
+- Location: 51 Anson Road (Tanjong Pagar), District 02 (CCR)
+- Total units: 82 (planned)
+- Nearest MRT: Tanjong Pagar (EW15) / Shenton Way (TE19)
+
+## Former Siglap Court
+URL: https://www.sellingsgproperty.com/project/former-siglap-court/
+Facts as of: 2026-11-13
+- Project: Former Siglap Court
+- Developer: Crescendas Group
+- Location: 8 Siglap Road (Siglap), District 15 (OCR)
+- Tenure: Freehold
+- Total units: 42 (planned)
+- Nearest MRT: Siglap (TE28)
+
+## The Island Residence (Keppel Bay)
+URL: https://www.sellingsgproperty.com/project/the-island-residence-keppel-bay/
+Facts as of: 2026-11-13
+- Project: The Island Residence (Keppel Bay)
+- Developer: Keppel Bay Pte Ltd (Keppel)
+- Location: Keppel Bay Vista (Keppel Island), District 04 (RCR)
+- Total units: 84 (planned)
+- Est. TOP: Q1 2030 (est.)
+- Nearest MRT: HarbourFront (NE1/CC29) area
+
+## Town Hall Link (White site)
+URL: https://www.sellingsgproperty.com/land-sites/town-hall-link/
+Facts as of: 2026-11-13
+- Site: Town Hall Link (White site)
+- Location: Town Hall Link (Jurong Lake District), District 22 (OCR)
+- Programme: 2H2026 Confirmed List
+- Status: Tender closes 17 Nov 2026
+- Estimated homes: up to 1,200
+- Allowed use: White site (office, residential, retail and other uses)
+
+## De Souza Avenue (GLS site)
+URL: https://www.sellingsgproperty.com/land-sites/de-souza-avenue/
+Facts as of: 2026-11-13
+- Site: De Souza Avenue
+- Location: De Souza Avenue (Upper Bukit Timah), District 21 (OCR)
+- Programme: 2H2026 Confirmed List
+- Status: Tender launch planned Nov 2026
+- Estimated homes: about 415
+- Allowed use: Residential
+
+## Tanjong Rhu Close (GLS site)
+URL: https://www.sellingsgproperty.com/land-sites/tanjong-rhu-close/
+Facts as of: 2026-11-13
+- Site: Tanjong Rhu Close
+- Location: Tanjong Rhu Close, District 15 (RCR)
+- Programme: 2H2026 Confirmed List
+- Status: Tender launch planned Nov 2026
+- Estimated homes: about 505
+- Allowed use: Residential
+
+## East Coast Road (GLS site)
+URL: https://www.sellingsgproperty.com/land-sites/east-coast-road/
+Facts as of: 2026-11-13
+- Site: East Coast Road
+- Location: East Coast Road (Siglap), District 15 (RCR)
+- Programme: 2H2026 Confirmed List
+- Status: Tender closes 3 Dec 2026
+- Estimated homes: about 85
+- Allowed use: Residential
+
+## Berlayar Close (GLS site)
+URL: https://www.sellingsgproperty.com/land-sites/berlayar-close/
+Facts as of: 2026-11-13
+- Site: Berlayar Close
+- Location: Berlayar Close (former Keppel Club, Greater Southern Waterfront), District 04 (RCR)
+- Programme: 2H2026 Confirmed List
+- Status: Tender launch planned Dec 2026
+- Estimated homes: about 695
+- Allowed use: Residential
+
+## Holland Plain (2H2026 GLS site)
+URL: https://www.sellingsgproperty.com/land-sites/holland-plain-2h2026/
+Facts as of: 2026-11-13
+- Site: Holland Plain (2H2026 GLS site)
+- Location: Holland Plain (off Holland Road), District 10 (CCR)
+- Programme: 2H2026 Confirmed List
+- Status: Tender launch planned Dec 2026
+- Estimated homes: capped at 610
+- Allowed use: Residential
+
+## Jurong East Avenue 1 (EC site)
+URL: https://www.sellingsgproperty.com/land-sites/jurong-east-avenue-1-ec/
+Facts as of: 2026-11-13
+- Site: Jurong East Avenue 1
+- Location: Jurong East Avenue 1, District 22 (OCR)
+- Programme: 2H2026 Confirmed List
+- Status: Tender launch planned Dec 2026 (HDB)
+- Estimated homes: about 735
+- Allowed use: Executive condominium
+
+## Admiralty Walk (EC site)
+URL: https://www.sellingsgproperty.com/land-sites/admiralty-walk-ec/
+Facts as of: 2026-11-13
+- Site: Admiralty Walk
+- Location: Admiralty Walk (Sembawang), District 27 (OCR)
+- Programme: 1H2026 Confirmed List
+- Status: Tender closes 17 Dec 2026 (HDB)
+- Estimated homes: about 450
+- Tenure: 99 years
+
+## Chuan Grove (third site, Reserve List)
+URL: https://www.sellingsgproperty.com/land-sites/chuan-grove-reserve/
+Facts as of: 2026-11-13
+- Site: Chuan Grove (third site, Reserve List)
+- Location: Chuan Grove (off Lorong Chuan), District 19 (OCR)
+- Programme: 2H2026 Reserve List
+- Status: Open for application since 27 Oct 2026
+- Estimated homes: about 935
+- Allowed use: Residential
+
+## Plymouth Avenue / Dunearn Road (Reserve List)
+URL: https://www.sellingsgproperty.com/land-sites/plymouth-avenue-dunearn-road/
+Facts as of: 2026-11-13
+- Site: Plymouth Avenue / Dunearn Road
+- Location: Plymouth Avenue / Dunearn Road, District 11 (CCR)
+- Programme: 2H2026 Reserve List
+- Status: Open for application since 27 Oct 2026
+- Estimated homes: about 250
+- Allowed use: Residential with commercial at 1st storey
+
+## Serangoon North View (Reserve List)
+URL: https://www.sellingsgproperty.com/land-sites/serangoon-north-view/
+Facts as of: 2026-11-13
+- Site: Serangoon North View
+- Location: Serangoon North View, District 19 (OCR)
+- Programme: 2H2026 Reserve List
+- Status: Open for application since 29 Sep 2026
+- Estimated homes: about 235
+- Allowed use: Residential
+
+## Kitchener Link (Reserve List)
+URL: https://www.sellingsgproperty.com/land-sites/kitchener-link/
+Facts as of: 2026-11-13
+- Site: Kitchener Link
+- Location: Kitchener Link (near Farrer Park MRT), District 08 (RCR)
+- Programme: Reserve List (1H2026, carried into 2H2026)
+- Status: Open for application since 25 Jun 2026
+- Estimated homes: about 145
+- Allowed use: Residential
+
+## Morrison Lane (Reserve List)
+URL: https://www.sellingsgproperty.com/land-sites/morrison-lane/
+Facts as of: 2026-11-13
+- Site: Morrison Lane
+- Location: Morrison Lane (off Mohamed Sultan Road), District 09 (CCR)
+- Programme: Reserve List (1H2026, carried into 2H2026)
+- Status: Open for application since 25 Feb 2026
+- Estimated homes: about 205
+- Tenure: 99 years
+
+## Media Circle (Parcel B) (Reserve List)
+URL: https://www.sellingsgproperty.com/land-sites/media-circle-parcel-b/
+Facts as of: 2026-11-13
+- Site: Media Circle (Parcel B)
+- Location: Media Circle (one-north), District 05 (RCR)
+- Programme: 2H2026 Reserve List
+- Status: Open for application
+- Estimated homes: about 500
+- Allowed use: Residential with commercial at 1st storey
+
+## Marina Gardens Crescent (White site, Reserve List)
+URL: https://www.sellingsgproperty.com/land-sites/marina-gardens-crescent/
+Facts as of: 2026-11-13
+- Site: Marina Gardens Crescent
+- Location: Marina Gardens Crescent (Marina South), District 01 (RCR)
+- Programme: 2H2026 Reserve List
+- Status: Open for application
+- Estimated homes: about 775
+- Allowed use: White site
+
+## Woodlands Avenue 2 (White site, Reserve List)
+URL: https://www.sellingsgproperty.com/land-sites/woodlands-avenue-2/
+Facts as of: 2026-11-13
+- Site: Woodlands Avenue 2
+- Location: Woodlands Avenue 2 (Woodlands Regional Centre), District 25 (OCR)
+- Programme: 2H2026 Reserve List
+- Status: Open for application
+- Estimated homes: about 440
+- Allowed use: White site
+
+## Promenade Peak
+URL: https://www.sellingsgproperty.com/condo-analysis/promenade-peak/
+Facts as of: 2026-11-25
+- Project: Promenade Peak
+- Location: Zion Road / River Valley, D03
+- Tenure: 99 years from 4 Nov 2024
+- Total units: 596
+- Completed: About Feb 2031
+
+## Zyon Grand
+URL: https://www.sellingsgproperty.com/condo-analysis/zyon-grand/
+Facts as of: 2026-11-25
+- Project: Zyon Grand
+- Location: Zion Road / River Valley, D03
+- Tenure: 99 years from 15 Jul 2024
+- Total units: 706
+- Completed: Not stated; keys by 30 Sep 2032 at the latest
+
+## The Robertson Opus
+URL: https://www.sellingsgproperty.com/condo-analysis/the-robertson-opus/
+Facts as of: 2026-11-25
+- Project: The Robertson Opus
+- Location: Robertson Quay, D09
+- Tenure: 999 years
+- Total units: 348
+- Completed: Sources conflict: about 2029, or Q2 2030
+
+## One Marina Gardens
+URL: https://www.sellingsgproperty.com/condo-analysis/one-marina-gardens/
+Facts as of: 2026-11-25
+- Project: One Marina Gardens
+- Location: Marina South, D01
+- Tenure: 99 years from 9 Oct 2023
+- Total units: 937
+- Completed: About Apr 2029
+
+## ELTA
+URL: https://www.sellingsgproperty.com/condo-analysis/elta/
+Facts as of: 2026-11-25
+- Project: ELTA
+- Location: Clementi Avenue 1, D05
+- Tenure: 99 years
+- Total units: 501
+- Completed: Sources conflict: Q1 2028, or 31 Mar 2029
+
+## The Sen
+URL: https://www.sellingsgproperty.com/condo-analysis/the-sen/
+Facts as of: 2026-11-25
+- Project: The Sen
+- Location: Upper Bukit Timah / Jalan Jurong Kechil, D21
+- Tenure: 99 years
+- Total units: 347
+- Completed: Sources conflict: about 2029, or Aug 2030
+
+## W Residences Marina View
+URL: https://www.sellingsgproperty.com/condo-analysis/w-residences-marina-view/
+Facts as of: 2026-11-25
+- Project: W Residences Marina View
+- Location: Marina View / Downtown, D01
+- Tenure: 99 years from 27 Dec 2021
+- Total units: 683
+- Completed: Keys by 31 Mar 2029; one place says H2 2028
+
+## The Panorama
+URL: https://www.sellingsgproperty.com/condo-analysis/panorama/
+Facts as of: 2026-11-25
+- Project: The Panorama
+- Developer: Pinehill Investments Pte Ltd (Wheelock Properties)
+- Location: Ang Mo Kio Avenue 2
+- Tenure: 99 years from 2013
+- Total units: 698
+- Completed: 2017
+
+## AMO Residence
+URL: https://www.sellingsgproperty.com/condo-analysis/amo-residence/
+Facts as of: 2026-11-13
+- Project: AMO Residence
+- Developer: United Venture Development (2021) Pte Ltd
+- Location: Ang Mo Kio Rise
+- Tenure: 99 years from 2021
+- Total units: 372
+- Completed: 2025
+
+## Thomson Impressions
+URL: https://www.sellingsgproperty.com/condo-analysis/thomson-impressions/
+Facts as of: 2026-11-25
+- Project: Thomson Impressions
+- Developer: NS Property (Thomson) Pte Ltd
+- Location: Lorong Puntong
+- Tenure: 99 years
+- Total units: 288
+- Completed: 2018
+
+## Centro Residences
+URL: https://www.sellingsgproperty.com/condo-analysis/centro-residences/
+Facts as of: 2026-11-25
+- Project: Centro Residences
+- Developer: Eunos Link Technology Park Ltd (Far East Organisation, per Stacked Homes)
+- Location: Ang Mo Kio Avenue 8
+- Tenure: 99 years
+- Total units: 329
+- Completed: 2014
+
+## Thomson Three
+URL: https://www.sellingsgproperty.com/condo-analysis/thomson-three/
+Facts as of: 2026-11-25
+- Project: Thomson Three
+- Developer: United Venture Development (Thomson) Pte Ltd
+- Location: Bright Hill Drive
+- Tenure: 99 years from 2012
+- Total units: 445
+- Completed: 2016
+
+## Lentor Modern
+URL: https://www.sellingsgproperty.com/condo-analysis/lentor-modern/
+Facts as of: 2026-11-13
+- Project: Lentor Modern
+- Developer: Lentor Central Pte Ltd and partner company
+- Location: Lentor Central
+- Tenure: 99 years from 2021
+- Total units: 605
+- Completed: 2025
+
+## Jadescape
+URL: https://www.sellingsgproperty.com/condo-analysis/jadescape/
+Facts as of: 2026-11-25
+- Project: Jadescape
+- Developer: Qingjian Realty (Marymount) Pte Ltd
+- Location: Shunfu Road
+- Tenure: 99 years
+- Total units: 1206
+- Completed: 2022
+
+## Sky Vue
+URL: https://www.sellingsgproperty.com/condo-analysis/sky-vue/
+Facts as of: 2026-11-25
+- Project: Sky Vue
+- Developer: Allamanda Residential Development Pte Ltd
+- Location: Bishan Street 15
+- Tenure: 99 years from 2013
+- Total units: 694
+- Completed: 2016
+
+## Sky Habitat
+URL: https://www.sellingsgproperty.com/condo-analysis/sky-habitat/
+Facts as of: 2026-11-25
+- Project: Sky Habitat
+- Developer: Bishan Residential Development Pte Ltd (CapitaLand and Mitsubishi Estate Asia)
+- Location: Bishan Street 15
+- Tenure: 99 years
+- Total units: 509
+- Completed: 2015
