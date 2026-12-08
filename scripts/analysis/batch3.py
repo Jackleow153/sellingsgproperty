@@ -50,7 +50,7 @@ P['telok-blangah-road-site'] = dict(
             'edgeprop_tb': ['EdgeProp, Kingsford tops tender for Telok Blangah Road GLS site with $1,326 psf ppr bid, Nov 2025', 'https://www.edgeprop.sg/property-news/kingsford-tops-tender-telok-blangah-road-gls-site-1326-psf-ppr-bid'],
             'cbre_tb': ['CBRE, commentary on the Telok Blangah Road tender closing, Nov 2025', 'https://www.cbre.com.sg/press-releases/commentary-on-ura-tender-closing-at-telok-blangah-road-residential-site'],
             'berlayar': ['EdgeProp, Hong Leong-GuocoLand sole bid for Berlayar Drive at $1,515 psf ppr', 'https://www.edgeprop.sg/property-news/hong-leong-holdings-guocoland-jv-submits-sole-bid-berlayar-drive-gls-site-1515-psf-ppr'],
-            'gsw': ['URA, Greater Southern Waterfront', 'https://www.ura.gov.sg/Corporate/Planning/Master-Plan/Urban-Transformations/Greater-Southern-Waterfront'],
+            'gsw': ['URA, Greater Southern Waterfront', 'https://www.ura.gov.sg/land-planning/planning-strategies/optimising-land/'],
             'mp': MP},
  confidence='Low')
 

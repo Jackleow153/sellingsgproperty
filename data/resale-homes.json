@@ -703,4 +703,8 @@
 "KINGSFORD WATERBAY|UPPER SERANGOON VIEW":{"units":1165,"top":2018,"lat":1.3744722075826,"lon":103.90307015293,"slug":"kingsford-waterbay"},
 "THE VERANDAH RESIDENCES|PASIR PANJANG ROAD":{"units":170,"top":2021,"lat":1.2796461023767,"lon":103.78453909663,"slug":"the-verandah-residences"},
 "FERNWOOD TOWERS|FERNWOOD TERRACE":{"units":243,"top":1994,"lat":1.3094456121619,"lon":103.92502541835,"slug":"fernwood-towers"},
-"THE SEAWIND|LORONG M TELOK KURAU":{"units":222,"top":2015,"lat":1.3106103395856,"lon":103.9143847369,"slug":"the-seawind"}}
+"THE SEAWIND|LORONG M TELOK KURAU":{"units":222,"top":2015,"lat":1.3106103395856,"lon":103.9143847369,"slug":"the-seawind"},
+"SUITES@ KATONG|TANJONG KATONG ROAD":{"units":51,"top":2012,"lat":1.3078079658757,"lon":103.89554765527,"slug":"suites-katong"},
+"CAMBIO SUITES|LIM TUA TOW ROAD":{"units":53,"top":2016,"lat":1.3552094849565,"lon":103.8764584966,"slug":"cambio-suites"},
+"EVELYN MANSIONS|EVELYN ROAD":{"units":40,"top":1997,"lat":1.3164747582613,"lon":103.83916837809,"slug":"evelyn-mansions"},
+"38 JERVOIS|JERVOIS ROAD":{"units":27,"top":2019,"lat":1.294084510905,"lon":103.82276971323,"slug":"38-jervois"}}

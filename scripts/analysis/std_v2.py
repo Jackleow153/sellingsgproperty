@@ -18,6 +18,7 @@ IDX = {"2021Q1": 157.1, "2021Q2": 158.8, "2021Q3": 159.9, "2021Q4": 168.4, "2022
 NOW_Q = '2026Q3'
 HARMONISED_FROM = 202306      # launches from June 2023 follow the harmonised floor-area rules
 NEW_PREMIUM, HARMONISE, INTEG, WALK = 0.15, 0.05, 0.10, 0.05
+MIN_AT_2KM = int(os.environ.get('MIN_AT_2KM', '2'))   # Jack, 6 Dec 2026: cap at 2 km once 2 competitors qualify (was 3)
 GROWTH_CAP = 0.047   # URA non-landed index, Q3 2016 to Q3 2026: about 4.7% a year
 INTEGRATED = {'North Park Residences', 'Sengkang Grand Residences', 'The Woodleigh Residences', 'Watertown', 'Bedok Residences',
               'Hillion Residences', 'The Poiz Residences', 'The Venue Residences', 'Park Place Residences', 'Lentor Modern'}
@@ -111,7 +112,7 @@ EXTRA_PLAN = {  # Confirmed or Planned items not tied to an existing station (so
  'dunearn-road-plot-2': [['Turf City station on the Cross Island Line (Phase 2)', 'In the Turf City precinct', 'Targeted 2032', 'A new MRT line next to the site', 'Confirmed', 'rail_cross', 0.01]],
  'lucerne-grand': [['Jurong Lake District: the largest business district outside the city centre', 'Around the site', 'Over the next 10 to 20 years', 'More jobs and amenities; also more homes', 'Planned', 'jld', 0]],
  'sora': [['Jurong Lake District: the largest business district outside the city centre', 'About 1 km', 'Over the next 10 to 20 years', 'More jobs and amenities; also more homes', 'Planned', 'jld', 0]]}
-JLD = ['URA, Jurong Lake District', 'https://www.ura.gov.sg/Corporate/Planning/Master-Plan/Urban-Transformations/Jurong-Lake-District']
+JLD = ['URA, Jurong Lake District', 'https://www.ura.gov.sg/land-planning/shaping-our-city/jurong-lake-district/']
 
 
 def _launch_month(t):
@@ -338,7 +339,7 @@ def _resale_pool(c, radius=3000):
 
 def competitors(c):
     """Up to 5 competitors. Near-twins first (within 1.5 km, 0.5x to 2x the homes, completed 2016+ or a recent launch),
-    then every suitable condo within 1 km, widening to 2 km and 3 km only if fewer than 3. Returns list of dicts."""
+    then every suitable condo within 1 km, widening to 2 km if fewer than 3, and to 3 km only if fewer than 2 within 2 km (6 Dec 2026). Returns list of dicts."""
     homes, lh = c['homes'], c.get('leasehold', True)
     pool = _resale_pool(c)
     for x in pool:
@@ -363,14 +364,17 @@ def competitors(c):
     # newer (completed 2011+ or a recent launch) come first, then any condo completed 2000 or later.
     recent = lambda x: x['kind'] != 'Resale' or (x['top'] or 0) >= 2011
     big = lambda x: not x['units'] or x['units'] >= 0.25 * homes   # a boutique of under a quarter of this project's homes is not a fair match (26 Nov 2026)
+    # 2 km cap (Jack, 6 Dec 2026): fill within 1 km until 3 qualify; then within 2 km, stopping once MIN_AT_2KM (2) qualify; 3 km only if fewer
+    need = lambda band: MIN_AT_2KM if band == 2000 else 3
+    done = False
     for allow_small in (False, True):
         for band in (1000, 2000, 3000):
             for test in (lambda x: x['size_ok'] and recent(x), lambda x: recent(x) and (allow_small or big(x)), lambda x: x['size_ok'] and x['new'], lambda x: x['new'] and (allow_small or big(x))):
                 for x in sorted([y for y in pool if y['dist'] <= band and y not in pick and test(y)], key=lambda y: y['dist']):
                     if len(pick) < 5: pick.append(x)
-                if len(pick) >= 3: break
-            if len(pick) >= 3: break
-        if len(pick) >= 3: break
+                if len(pick) >= need(band): break
+            if len(pick) >= need(band): done = True; break
+        if done: break
     for x in pick:
         if x['kind'] == 'Resale':
             x['adj_h'] = 0 if x['harmonised'] else HARMONISE
@@ -646,7 +650,7 @@ def build(pid, c):
     checks.append(['New supply within 2 km', f"{len(sup)} project{'s' if len(sup) != 1 else ''}", (f"About {sum(p['units'] or 0 for p in sup):,} homes launched since 2024 or coming: " + ', '.join(p['name'] for p in sup[:5]) + ('…' if len(sup) > 5 else '') + '.') if sup else 'No other project launched since 2024 or coming within 2 km.'])
     if c.get('absorb'):
         u_, sp_, mo_ = c['absorb']; sold_ = round(u_ * sp_ / 100); pace = sold_ / max(1, mo_); left = u_ - sold_
-        checks.append(['Sales pace', f"About {pace:,.0f} a month", f"{sold_:,} of {u_:,} homes sold in about {max(1, mo_)} month{'s' if mo_ > 1 else ''} since launch; {left:,} left" + (f", about {left / pace:.0f} months at that pace." if pace >= 1 and left else '.')])
+        checks.append(['Sales pace', f"About {pace:,.0f} a month", f"{sold_:,} of {u_:,} homes sold in about {max(1, mo_)} month{'s' if mo_ > 1 else ''} since launch; {left:,} left" + ((", under a month at that pace." if left / pace < 1 else f", about {left / pace:.0f} month{'s' if round(left / pace) != 1 else ''} at that pace.") if pace >= 1 and left else '.')])
     if c.get('land'):
         nl = [r for r in land_rows if r[6]]
         checks.append(['Price to land cost', f"{mid / c['land']:.2f}x", f"Price psf divided by land psf ppr." + (f" Launched projects nearby: {sum(r[6] / r[2] for r in nl) / len(nl):.2f}x on average." if nl else '')])
@@ -757,7 +761,7 @@ def build(pid, c):
     rec = [['🎯', 'Target', f"{' or '.join(good_units) if good_units else best} at or below {fmt_money(buy)} psf; a {best} of about {bu['size']:,} sq ft is about {fmt_q(round(buy * bu['size'], -3))}."],
            ['🛑', 'Walk away', f"Above {fmt_money(walk)} psf (a {best} above about {fmt_q(round(walk * bu['size'], -3))})." + f" The {EXP} {RNG} psf is {'within' if hi <= walk else 'partly above' if lo <= walk else 'above'} that."]]
     if walkers: rec.append(['🚫', 'Own stay only', f"The {(', '.join(walkers[:-1]) + ' and ' + walkers[-1]) if len(walkers) > 1 else walkers[0]}: few buyer groups could fund it today, so buy it only to live in long term."])
-    if fam: rec.insert(1, ['🛏️', 'Best size here', f"{' and '.join(fam)}: this is an {prof['kind'].lower()}" + (", and family sizes sell fastest (Thomson Reserve's 3- and 4-bedders sold out at launch; its 2-bedders were the slowest)." if prof['kind'] != 'Rental and investment area' else ', where smaller units suit investors and tenants.')])
+    if fam: rec.insert(1, ['🛏️', 'Best size here', f"{' and '.join(fam)}: this is {'an' if prof['kind'].lower()[:1] in 'aeiou' else 'a'} {prof['kind'].lower()}" + (", and family sizes sell fastest (Thomson Reserve's 3- and 4-bedders sold out at launch; its 2-bedders were the slowest)." if prof['kind'] != 'Rental and investment area' else ', where smaller units suit investors and tenants.')])
     rec.append(['⏳', 'Hold', f"Plan to keep it until about {c['buy_year'] + int(n)} ({n:g} years)" + (": the 5-year minimum occupation period applies." if c.get('ec') else ": Seller's Stamp Duty applies if you sell within 4 years.")])
     if ref: rec.append(['🔍', 'Before you book', f"Compare your unit's psf with {ref['name']} ({fmt_money(ref['psf'])} psf, {ref['basis']}) and ask for the price of each stack; a higher floor or better facing should not push you past {fmt_money(walk)} psf."])
     if hi_up: rec.append(['🏗️', 'Watch', f"The {hi_up[0]} launch nearby: likely at about {fmt_money(hi_up[8])}" + (f" to {fmt_money(hi_up[9])}" if hi_up[9] != hi_up[8] else '') + f" psf ({'analysts' if hi_up[10] == 'analysts' else 'our estimate'}). It sets the next price benchmark for this area."])
@@ -895,9 +899,9 @@ def build(pid, c):
      'comps': [[x['name'], x['dist'], x['units'], x['tenure'], x['top'] or '–', x['kind'], round(x['psf']), x.get('time'), x['adj_h'], x['adj_n'], x['adj_i'], round(x['equiv']), x['g'], x.get('basis'), bool(x.get('twin'))] for x in comps],
      'compsNote': (f"{len(near1)} of the {len(comps)} competitors are within 1 km. " if near1 else 'No suitable competitor within 1 km, so the nearest within 2 to 3 km are used. ')
                   + ("Only executive condos are compared (an EC sells below private condos because of its buyer rules). " if c.get('ec') else '')
-                  + "Near-twins come first: up to two condos within 1.5 km with a similar number of homes (half to double) completed in 2016 or later. Then every suitable condo within 1 km (same tenure, completed 2011 or later first), widening to 2 km and 3 km only if fewer than 3"
+                  + "Near-twins come first: up to two condos within 1.5 km with a similar number of homes (half to double) completed in 2016 or later. Then every suitable condo within 1 km (same tenure, completed 2011 or later first), widening to 2 km if fewer than 3, and to 3 km only if fewer than 2 qualify within 2 km"
                   + (". Resale ECs past their 5-year minimum occupation period sell to any Singaporean or PR" if c.get('ec') else '; executive condos are left out')
-                  + ". Resale prices are URA medians for the last 6 months where there were at least 5 resales, otherwise the last 12 months. Condos launched before June 2023 measured their areas under the old rules (including air-con ledges), so their psf is raised 5% to compare like for like.",
+                  + ". Resale prices in this table are averages for resales of a similar size to this project's 3-bed (within about 15%), from the last 6 months where there were at least 3, otherwise 12 or 24 months; all-size URA medians are in the latest transactions. Condos launched before June 2023 measured their areas under the old rules (including air-con ledges), so their psf is raised 5% to compare like for like.",
      'prem': {'txt': prem_txt, 'rk': pinfo['rk'], 'a0': round(pinfo['a0'], 3), 'b': round(pinfo['b'], 4), 'n': pinfo['launches'], 'pairs': pinfo['pairs']},
      'ecCap': ([ec_top[0], ec_cap, ec_capped] if ec_capped else None),
      'priceDecide': (f"EC cap: launch prices of executive condos are held down by the $16,000 income ceiling and the 30% mortgage limit, so the buy-at is capped at the highest EC launch of the past 24 months moved to today, plus 5% ({ec_top[0]}, about {fmt_money(ec_cap)} psf); this applies to the " + ', '.join(ec_capped) + ". " if ec_capped else '') + f"Like for like by size: for each unit type we take each resale competitor's average psf for units within about 15% of that size (last 6 months, or 12 or 24 if too few). Where a competitor has too few resales of a size, that size is estimated from its own nearest size, so every unit type is judged against the same competitors. Each is raised by {prem_why}. Buy at or below = the average of the competitors' equivalents for that size (a launch nearby from the last 2 years counts for half); walk away above = 5% more. " + '; '.join(f"{t}: buy at or below {fmt_money(per[t]['buy'])}, walk away above {fmt_money(per[t]['walk'])}, this project about {fmt_money(round(per[t]['mid']))} psf" for t in sizes) + ". " + ("This project's price by unit type is from the developer's caveats. " if any(per[t]['how'] == 'caveats' for t in sizes) else "This condo's price by unit type is its own average resale psf for that size (URA caveats, last 6 to 24 months). " if any(per[t]['how'] == 'resales' for t in sizes) else "This project's price by unit type follows the developer's launch 'from' prices. " if any(per[t]['how'] == 'from' for t in sizes) else f"This project's price by unit type follows how psf changes with size in launches selling now (developers' caveats, {BETA_NL_N} launches): it changes little, about {(2 ** BETA_NL - 1) * 100:+.0f}% per sq ft for a unit twice the size. ") + ("No developer floor can be worked out: the developers already owned the land." if floor is None else f"The developer breaks even at about {fmt_money(floor[0])} psf (EdgeProp's method); launches since 2023 priced on average {MARGIN['avg'] * 100:.0f}% above break-even, which points to about {fmt_money(floor[1])} psf" + (', so expect the launch above our buy-at price.' if buy < floor[0] else '.')),

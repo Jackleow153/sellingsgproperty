@@ -16,7 +16,7 @@ S = {
  'uol': ['UOL 1H2026 results presentation (SGX), 12 Aug 2026', 'https://links.sgx.com/FileOpen/UOL%201H2026%20Results%20Presentation.ashx?App=Announcement&FileID=900463'],
  'cict': ['CICT 3Q 2026 business update (SGX), 29 Oct 2026', 'https://investor.cict.com.sg/newsroom/20261029_070044_C38U_3PQVW1J3DJO49A76.1.pdf'],
  'lta': ['LTA, next phase of rail development, Mar 2026', 'https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/3/news-releases/next-phase-of-rail-development.html'],
- 'gamuda': ['Gamuda Berhad Bursa filing, 29 Sep 2025 (Chencharu Close), as set out on chencharuyishun.sg', 'https://chencharuyishun.sg/developer/'],
+ 'gamuda': ['Gamuda Berhad Bursa announcement, 29 Sep 2025 (Chencharu Close letter of award)', 'https://gamuda.listedcompany.com/news.html/id/2580621'],
  'arcadis': ['Arcadis Construction Cost Handbook Singapore 2022', 'https://media.arcadis.com/-/media/project/arcadiscom/com/perspectives/asia/publications/cch/2022/singapore-construction-cost-handbook-2022.pdf?rev=842b76624b8c40a0affc61f99debde9f'],
  'ppi': ['URA private residential price index, non-landed (data.gov.sg), Q3 2026', 'https://data.gov.sg/datasets/d_97f8a2e995022d311c6c68cfda6d034c/view'],
  'ura': ['URA, 3rd Quarter 2026 real estate statistics, 23 Oct 2026', 'https://www.ura.gov.sg/news/media/pr26-73/'],

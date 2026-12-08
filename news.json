@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T18:02:36+08:00",
+  "updated": "2026-12-08T19:52:21+08:00",
   "sources": [
     "EdgeProp Singapore",
     "Stacked Homes",
@@ -12,8 +12,7 @@
     "DollarsAndSense.sg",
     "PropertyNet.SG",
     "Business Times",
-    "Home & Decor Singapore",
-    "AsiaOne"
+    "Home & Decor Singapore"
   ],
   "items": [
     {
@@ -26,7 +25,7 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/n6b589835/",
-      "description": "KSH's half-year earnings were $6.5 million, stated as 23.3% higher, on Singapore condo joint ventures."
+      "description": ""
     },
     {
       "id": "n373b7909",
@@ -38,7 +37,7 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/n373b7909/",
-      "description": "A Stacked Homes list put five HDB asking prices from $1,560,000 to $1,899,999, all on 99-year leases."
+      "description": ""
     },
     {
       "id": "n9d207b45",
@@ -50,19 +49,19 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/n9d207b45/",
-      "description": "At 5pm on 11 November, Huttons counted 35,603 applicants for 7,964 flats, about 4.5 per flat."
+      "description": ""
     },
     {
       "id": "n41ef7a07",
       "title": "We Review The February 2027 BTO Launch Sites (Bishan, Tampines, Toa Payoh & Tengah)",
       "date": "2026/11/12",
-      "image": "/news/images/placeholder.svg",
+      "image": "/news/images/n41ef7a07.jpg",
       "sourceName": "Stacked Homes",
       "sourceNameZh": "Stacked Homes",
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/n41ef7a07/",
-      "description": "Stacked Homes puts the February 2027 BTO at about 4,300 flats in Bishan, Toa Payoh, Tampines and Tengah."
+      "description": ""
     },
     {
       "id": "nec63a2e8",
@@ -74,19 +73,19 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/nec63a2e8/",
-      "description": "On 26 October a 1,227 sq ft three-bedroom at Mirage Tower sold for $3.28 million, or $2,673 psf."
+      "description": ""
     },
     {
       "id": "n04b4506d",
       "title": "Good Class Bungalow in Ridley Park put on market with undisclosed guide price",
       "date": "2026/11/12",
-      "image": "/news/images/placeholder.svg",
+      "image": "/news/images/n04b4506d.jpg",
       "sourceName": "EdgeProp.sg",
       "sourceNameZh": "EdgeProp.sg",
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/n04b4506d/",
-      "description": "A two-storey bungalow on a 27,443 sq ft site in Ridley Park is for sale by expression of interest, with no guide price stated."
+      "description": ""
     },
     {
       "id": "n28f17bb8",
@@ -98,7 +97,7 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/n28f17bb8/",
-      "description": "A 99.co and SRX flash estimate put four-room flats at 41.6% of 2,178 October HDB resale deals."
+      "description": ""
     },
     {
       "id": "n0c706bfd",
@@ -110,7 +109,7 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/n0c706bfd/",
-      "description": "By 5pm on 11 November, Zaobao counted 35,603 applications for 7,964 flats, with a first-timer family median of 2.6."
+      "description": ""
     },
     {
       "id": "n0301c38f",
@@ -122,7 +121,7 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/n0301c38f/",
-      "description": "At 5pm on 11 November, the November 2026 exercise had more than 35,600 applicants for 7,964 flats, an overall rate of 4.5."
+      "description": ""
     },
     {
       "id": "ne345ad8b",
@@ -134,7 +133,7 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/ne345ad8b/",
-      "description": "An executive flat at Block 652 Yishun Avenue 4 sold for S$1,328,888 in November 2026, the first HDB resale there above S$1.3 million."
+      "description": ""
     },
     {
       "id": "nebf39d4e",
@@ -146,19 +145,19 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/nebf39d4e/",
-      "description": "By 5pm on Wednesday, 35,603 people had applied for 7,964 flats in the November exercise, nearly 4.5 applicants per flat."
+      "description": ""
     },
     {
       "id": "nbdaff927",
       "title": "HDB deficit narrows to $4.7 billion, down from $6.34 billion a year ago",
       "date": "2026/11/11",
-      "image": "/news/images/placeholder.svg",
+      "image": "/news/images/nbdaff927.jpg",
       "sourceName": "The Straits Times",
       "sourceNameZh": "海峡时报",
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/nbdaff927/",
-      "description": "The Straits Times put HDB's FY2025 net deficit at $4.7 billion, down from $6.34 billion, with $4 billion on home ownership."
+      "description": ""
     },
     {
       "id": "n1e01f29b",
@@ -170,7 +169,7 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/n1e01f29b/",
-      "description": "The article estimates the household income needed for November 2026 BTO flats after subsidies, and treats the sums as a guide."
+      "description": ""
     },
     {
       "id": "nbf426300",
@@ -182,7 +181,7 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/nbf426300/",
-      "description": "Flash estimates from 99.co and SRX put overall HDB resale prices 0.2% lower in October than the month before."
+      "description": ""
     },
     {
       "id": "n88f449a3",
@@ -194,7 +193,7 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/n88f449a3/",
-      "description": "Stacked Homes sets The Esta's two-bedder yield at 2.29% and #1 Suites at 5.75%, and says a higher yield can be a weaker price."
+      "description": ""
     },
     {
       "id": "n3199077c",
@@ -206,7 +205,7 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/n3199077c/",
-      "description": "CNA calls jumbo HDB flats rare, roomy and pricey. What buyers should check before paying extra for the space."
+      "description": ""
     },
     {
       "id": "9824",
@@ -218,7 +217,7 @@
       "sourceFeed": "propnex",
       "category": "Real estate",
       "path": "/news/9824/",
-      "description": "Bishan flats with shorter waiting times among BTO launches in February."
+      "description": ""
     },
     {
       "id": "n5a68e6e0",
@@ -230,7 +229,7 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/n5a68e6e0/",
-      "description": "Selling a Jurong West HDB Flat 2026: 4-Room Median $534,500 and What You Can Upgrade To."
+      "description": ""
     },
     {
       "id": "9819",
@@ -242,7 +241,7 @@
       "sourceFeed": "propnex",
       "category": "Real estate",
       "path": "/news/9819/",
-      "description": "Three stations open on 26 December: Bedok South and Sungei Bedok on the Thomson-East Coast Line, and Xilin on the Downtown Line. Sungei Bedok is an."
+      "description": ""
     },
     {
       "id": "9817",
@@ -254,7 +253,7 @@
       "sourceFeed": "propnex",
       "category": "Real estate",
       "path": "/news/9817/",
-      "description": "Senior Minister of State for Law Murali Pillai told Parliament that only a small share of residential rent disputes in the Small Claims Tribunal involve a."
+      "description": ""
     },
     {
       "id": "nba13776a",
@@ -266,7 +265,7 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/nba13776a/",
-      "description": "Home & Decor lists Merpati Meadow as 438 flats, Plus on the specification list, with four-room prices up to $726,000."
+      "description": ""
     },
     {
       "id": "n15c8d016",
@@ -278,7 +277,7 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/n15c8d016/",
-      "description": "Bayshore Sails is a Plus BTO in Bedok. This report puts the Bedok 4-room resale median at $600,000."
+      "description": ""
     },
     {
       "id": "n3a4efa83",
@@ -290,7 +289,7 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/n3a4efa83/",
-      "description": "November 2026 BTO launch: 7 standout features buyers should know."
+      "description": ""
     },
     {
       "id": "nb18cf7d2",
@@ -302,91 +301,7 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/nb18cf7d2/",
-      "description": "Feb 2027 BTO launch to include second Mount Pleasant project, Bishan flats with shorter waiting times."
-    },
-    {
-      "id": "ncce3da5c",
-      "title": "HDB to offer 4,300 BTO flats in February",
-      "date": "2026/11/05",
-      "image": "/news/images/placeholder.svg",
-      "sourceName": "Singapore Business Review",
-      "sourceNameZh": "新加坡商业评论",
-      "sourceFeed": "google-news",
-      "category": "Real estate",
-      "path": "/news/ncce3da5c/",
-      "description": "HDB will launch about 4,300 Build-To-Order flats in February 2027, across five projects in Toa Payoh, Bishan, Tampines and Tengah. There is one project each."
-    },
-    {
-      "id": "n96d2fc71",
-      "title": "Nov 2026 BTO Launched, Locations, Projects, Prices, Classifications & More",
-      "date": "2026/11/04",
-      "image": "/news/images/placeholder.svg",
-      "sourceName": "99.co",
-      "sourceNameZh": "99.co",
-      "sourceFeed": "google-news",
-      "category": "Real estate",
-      "path": "/news/n96d2fc71/",
-      "description": "99.co's 4 November note lists 7,964 November BTO flats in seven projects, all with waits under four years."
-    },
-    {
-      "id": "n5e9c8190",
-      "title": "Million-dollar HDB resales hit third straight monthly record in October 2026",
-      "date": "2026/11/04",
-      "image": "/news/images/placeholder.svg",
-      "sourceName": "99.co",
-      "sourceNameZh": "99.co",
-      "sourceFeed": "google-news",
-      "category": "Real estate",
-      "path": "/news/n5e9c8190/",
-      "description": "Unofficial figures from 99.co and SRX counted 238 HDB resale flats sold for at least $1 million in October 2026. That was the third month in a row with a new."
-    },
-    {
-      "id": "n95c9965c",
-      "title": "Five-room flat in Bedok sold for $1.588 million, breaking the town’s HDB resale record for third time in under four weeks",
-      "date": "2026/11/04",
-      "image": "/news/images/placeholder.svg",
-      "sourceName": "EdgeProp.sg",
-      "sourceNameZh": "EdgeProp.sg",
-      "sourceFeed": "google-news",
-      "category": "Real estate",
-      "path": "/news/n95c9965c/",
-      "description": "A five-room flat at Block 152B Bedok South Road, in Bedok South Horizon, sold for $1.588 million in November 2026, or about $1,305 per square foot. It is the."
-    },
-    {
-      "id": "n179f206b",
-      "title": "November BTO exercise launches nearly 8,000 flats, including Toa Payoh and Bayshore units",
-      "date": "2026/11/04",
-      "image": "/news/images/placeholder.svg",
-      "sourceName": "EdgeProp.sg",
-      "sourceNameZh": "EdgeProp.sg",
-      "sourceFeed": "google-news",
-      "category": "Real estate",
-      "path": "/news/n179f206b/",
-      "description": "HDB’s November 2026 Build-To-Order exercise launched 7,964 flats, close to the “nearly 8,000” in the headline. The flats are in seven projects across Bedok."
-    },
-    {
-      "id": "nb873e1da",
-      "title": "HDB launches 7,964 BTO flats across 6 towns in first exercise under higher income ceilings",
-      "date": "2026/11/04",
-      "image": "/news/images/placeholder.svg",
-      "sourceName": "AsiaOne",
-      "sourceNameZh": "亚洲新闻网",
-      "sourceFeed": "google-news",
-      "category": "Real estate",
-      "path": "/news/nb873e1da/",
-      "description": "HDB launched 7,964 Build-To-Order flats on 4 November 2026, the last sales exercise of the year. Seven projects are on sale in Bedok, Geylang, Sembawang."
-    },
-    {
-      "id": "9808",
-      "title": "1 in 5 prime-region private home resale deals made at a loss in Q3",
-      "date": "2026/11/03",
-      "image": "/news/images/placeholder.svg",
-      "sourceName": "Business Times",
-      "sourceNameZh": "商业时报",
-      "sourceFeed": "propnex",
-      "category": "Real estate",
-      "path": "/news/9808/",
-      "description": "Cushman & Wakefield told Business Times that 19.5% of prime-region resales in its Q3 count made a loss."
+      "description": ""
     }
   ]
 }

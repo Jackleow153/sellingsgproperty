@@ -18,7 +18,7 @@ SRC = {
  'hdbresale': ['HDB resale flat prices (data.gov.sg), Nov 2025 to Oct 2026, our medians', 'https://data.gov.sg/datasets/d_8b84c4ee58e3cfc0ece0d773c8ca6abc/view'],
  'parktown': ['EdgeProp, ParkTown Residence average $2,360 psf, Feb 2025', 'https://edgeprop.sg/property-news/uol-capitaland-moves-1041-units-parktown-residence-launch-day-average-price-achieved-2360-psf'],
  'arcadis': ['Arcadis Construction Cost Handbook Singapore 2022', 'https://media.arcadis.com/-/media/project/arcadiscom/com/perspectives/asia/publications/cch/2022/singapore-construction-cost-handbook-2022.pdf?rev=842b76624b8c40a0affc61f99debde9f'],
- 'gamuda': ['Gamuda Berhad Bursa filing, 29 Sep 2025 (Chencharu Close), as set out on chencharuyishun.sg', 'https://chencharuyishun.sg/developer/'],
+ 'gamuda': ['Gamuda Berhad Bursa announcement, 29 Sep 2025 (Chencharu Close letter of award)', 'https://gamuda.listedcompany.com/news.html/id/2580621'],
 }
 MALL = {  # C: launch (year, psf), completion year and yearly average psf from URA caveats (our mall-condo study)
  'North Park Residences': (2015.3, 1374, 2018, {'2015': 1359, '2016': 1310, '2017': 1319, '2018': 1317, '2019': 1572, '2020': 1472, '2021': 1563, '2022': 1654, '2023': 1766, '2024': 1809, '2025': 1865, '2026': 1863}),
@@ -46,6 +46,7 @@ HDB = {  # C: our medians from HDB resale records, Nov 2025 to Oct 2026 [price, 
 P = {}
 # ------------------------------------------------------------------ Chencharu
 P['chencharu-central-residences'] = dict(
+ guide=['https://chencharuyishun.sg/', 'Chencharu Central Residences', "Every Chencharu Close fact with its source and label (the agency guide prices, the reported launch dates, the bus interchange and hawker centre, and the condo vs BTO comparison) is in Jack's independent guide:"],
  name='Chencharu Central Residences', land=980, land_src='Gamuda filing / HDB award: $1,012,588,989.89, about $980 psf ppr (C)', build=448, build_lab='R', build_src='gamuda',
  build_note="This project's own preliminary main construction cost in Gamuda's Bursa filing (it includes the podium for the bus interchange and hawker centre).",
  route1=[('ParkTown Residence launch average (integrated, mature town)', 2360, '2025Q1', 'parktown'), ('Tengah Garden Residences launch average (first private condo in a new HDB town)', 2120, '2026Q2', 'tengah')],
@@ -59,7 +60,7 @@ P['chencharu-central-residences'] = dict(
  who='Most buyers at resale will be HDB upgraders from Yishun and Sembawang, plus Chencharu BTO owners later (their 5-year minimum occupation periods end mostly after 2032). Families near Khatib and Yishun schools add to the pool.',
  district=[
   ['10-year price trend', 'URA non-landed index about 4.7% a year islandwide (Q3 2016 to Q3 2026). Yishun\'s integrated North Park Residences grew 2.7% a year from launch in 2015 to 2026; Symphony Suites 2.5%.', 'C', 'mall'],
-  ['New vs older resale gap', 'Expected $2,300 to $2,450 psf here against North Park Residences at $1,934 (URA, past 12 months) and The Wisteria (completed 2018, mixed-use) at $1,395. A new buyer pays 19% to 27% more than North Park, Yishun\'s best-performing condo.', 'C', 'caveats'],
+  ['New vs older resale gap', 'Expected $2,300 to $2,450 psf here against North Park Residences at $1,934 psf (URA median, all sizes, past 12 months; its 3-bed-size resales average $1,868) and The Wisteria (completed 2018, mixed-use) at $1,395. A new buyer pays 19% to 27% more than North Park, Yishun\'s best-performing condo.', 'C', 'caveats'],
   ['Volume and liquidity', '25 resale condos within 3 km, only 2 within 1 km: a thin private resale market. How fast units sell: Not available yet.', 'C', 'caveats'],
   ['Rents', 'Gross yields: North Park Residences 2.7%, Symphony Suites 3.4% (our study). URA: suburban (OCR) rents rose 3.1% in Q3 2026.', 'C', 'ura'],
   ['Supply risk', 'No other private condo within 2 km. The Miltonia Close executive condo site (about 2.1 km) and Canberra Drive EC site (about 2.9 km) add EC supply. About 10,000 homes are planned in Chencharu by 2040, at least 80% public.', 'C', 'hdbplan']],
@@ -73,8 +74,8 @@ P['chencharu-central-residences'] = dict(
  score=[['Location', 6, 'A new estate inside mature Yishun, one stop from Northpoint City at Yishun MRT; large upgrader pool (796 four-room resales a year in Yishun). Not a town centre.'],
         ['Entry price', None, 'entry'], ['Exit plan', None, 'exit'],
         ['Nearby food', 9, 'A hawker centre of at least 3,500 sq m and a supermarket inside the development (Confirmed, Gamuda filing). Not open until the project is complete.'],
-        ['MRT proximity', 7, 'Within 450 m of Khatib MRT (Confirmed, Gamuda filing): about a 6-minute walk.']],
- pros=['Bus interchange, hawker centre and supermarket in the development', 'Lowest land rate of the three ($980 psf ppr), so the lowest developer floor', 'Within 450 m of Khatib MRT, one stop from Northpoint City', 'No other private condo within 2 km'],
+        ['MRT proximity', 7, "Gamuda's filing says within 450 m of Khatib MRT (Confirmed; it does not say this is a walking route). Walking-time claims range from about 5 to 9 minutes (Gamuda Land's project page 5 minutes, the PropNex ebook under 6, 99.co 9); no walking route has been surveyed yet."]],
+ pros=['Bus interchange, hawker centre and supermarket in the development', 'Lowest land rate of the three ($980 psf ppr), so the lowest developer floor', "Within 450 m of Khatib MRT (Gamuda's filing), one stop from Northpoint City", 'No other private condo within 2 km'],
  cons=['Comparable Yishun condos grew only about 2.5% to 3.4% a year', 'Thin private resale market near Khatib; exit relies on HDB upgraders', 'Large new HDB supply in Chencharu through 2040', 'Completion period runs to September 2032'],
  compare=[['ParkTown Residence', '$2,360', 'Feb 2025', 'Bus interchange, hawker centre, mall', 'Not tested'], ['Tengah Garden Residences', '$2,120', 'Apr 2026', 'First private condo in a new town', 'Not tested'], ['North Park Residences', '$1,374 at launch', 'Apr 2015', 'Integrated, Yishun MRT', '3.4% a year to TOP+1']],
  facts=[['Land price', '$1,012,588,989.89, about $980 psf ppr', 'C', 'gamuda', '26 Sep 2025'], ['Bids', '3; next bids about $818 and $670 psf ppr', 'C', 'edgeprop_c', '11 Sep 2025'],
@@ -84,9 +85,9 @@ P['chencharu-central-residences'] = dict(
  faq_extra=[['Is Chencharu Central Residences a good investment?', None], ['How does it compare with Chencharu BTO flats?', 'They serve different buyers: a Chencharu Acres 4-room BTO flat is $353,000 to $428,000 before grants (HDB, Nov 2026), with income and ownership rules. See our Chencharu guide for the side-by-side.']],
  src_extra={'tengah': ['Hong Leong Holdings, Tengah Garden Residences 99% sold at $2,120 psf, Apr 2026', 'https://www.hongleong.com.sg/tengah-garden-residences-99-sold-at-launch/'],
             'caveats': ['URA private residential transactions (caveats), Nov 2025 to Oct 2026', '/condo-analysis/chencharu-central-residences/#near'],
-            'hdbplan': ['HDB, Masterplan for Chencharu, 12 Jun 2024', 'https://www.hdb.gov.sg/about-us/news-and-publications/press-releases/HDB-Unveils-Masterplan-for-Chencharu'],
-            'lta_nsc': ['LTA, North-South Corridor timeline, Sep 2026, as set out on chencharuyishun.sg', 'https://chencharuyishun.sg/location/'],
-            'mothership': ['Mothership, citing HDB, 12 Jun 2024 (Reported)', 'https://chencharuyishun.sg/facts/'],
+            'hdbplan': ['HDB, Masterplan for Chencharu, 12 Jun 2024', 'https://www.hdb.gov.sg/hdb-pulse/news/2024/hdb-unveils-masterplan-for-chencharu'],
+            'lta_nsc': ['LTA, North-South Corridor revised completion timeline, 17 Sep 2026', 'https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/9/news-releases/north-south-corridor--revised-completion-timeline-due-to-complex.html'],
+            'mothership': ['Mothership, citing HDB, 12 Jun 2024 (Reported)', 'https://mothership.sg/2024/06/yishun-hawker-centre-bus-interchange/'],
             'edgeprop_c': ['EdgeProp, Chencharu Close tender, Sep 2025', 'https://www.edgeprop.sg/property-news/evia-real-estate-led-consortium-submits-top-bid-980-psf-ppr-first-mixed-use-site-chencharu-close'],
             'tagency': ['PropNex agency ebook, 16 Nov 2026, as set out on chencharuyishun.sg (Reported)', 'https://chencharuyishun.sg/floor-plans/'],
             'guide': ['Our Chencharu guide, chencharuyishun.sg', 'https://chencharuyishun.sg/']},
@@ -94,6 +95,7 @@ P['chencharu-central-residences'] = dict(
 )
 # ------------------------------------------------------------------ One Chuan Grove
 P['one-chuan-grove'] = dict(
+ guide=['https://the-one-chuan-grove.sg/', 'One Chuan Grove', "Every One Chuan Grove fact with its source and label (the analyst price range, the reported preview and booking dates, the unit mix and the third Chuan Grove site) is in Jack's independent guide:"],
  name='One Chuan Grove', land=1355, land_src='Two URA parcels, $1,376 and $1,331 psf ppr; blended $1,355 (our division of the total price by combined floor area)', build=380, build_lab='E', build_src='arcadis',
  build_note='No developer cost published. Arcadis 2022 put above-average condos at S$2,550 to 3,350 per sq m of construction area (about $237 to $311 psf); allowing for construction area above floor area and cost rises since 2022 gives about $380 psf of floor area.',
  route1=[('Chuan Park launch average (next door, at Lorong Chuan MRT)', 2579, '2024Q4', 'chuanpark')],
@@ -131,8 +133,8 @@ P['one-chuan-grove'] = dict(
  faq_extra=[['Is One Chuan Grove a good investment?', None], ['How does it compare with Chuan Park?', 'Chuan Park launched at $2,579 psf in November 2024 at Lorong Chuan MRT and is 99% sold (EdgeProp). One Chuan Grove is expected at $2,600 to $2,800 psf, two years later, about 400 m from the station.']],
  src_extra={'chuanpark': ['EdgeProp, Chuan Park 76% sold at $2,579 psf; Chuan Grove context', 'https://www.edgeprop.sg/property-news/gls-plots-chuan-grove-and-former-raffles-town-club-site-released-can-yield-930-and-250-residential'],
             'caveats': ['URA private residential transactions (caveats), Nov 2025 to Oct 2026', '/condo-analysis/one-chuan-grove/#near'],
-            'reserve': ['URA, Chuan Grove Reserve List site, released 27 Oct 2026', 'https://www.ura.gov.sg/land-sales/sites-for-application/chuan-grove-oct26/'],
-            'lta_ccl': ['LTA, Circle Line Stage 6 opening', 'https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/5/news-releases/circle-line-stage-6-to-open-for-public-'],
+            'reserve': ['URA, Chuan Grove Reserve List site, released 27 Oct 2026', 'https://www.ura.gov.sg/news/media/pr26-75/'],
+            'lta_ccl': ['LTA, Circle Line Stage 6 opening', 'https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/5/news-releases/circle-line-stage-6-to-open-for-public-preview-on-4-july-2026.html'],
             'mp': ['URA, Master Plan 2025 gazetted, 1 Dec 2025', 'https://www.ura.gov.sg/Corporate/Media-Room/Media-Releases/pr25-64'],
             'edgeprop_o': ['EdgeProp, Chuan Grove tender (parcel 1), Jul 2025', 'https://www.edgeprop.sg/property-news/sing-holdings-sunway-developments-jv-tops-seven-bids-chuan-grove-gls-site-1376-psf-ppr'],
             'singholdings': ['Sing Holdings, One Chuan Grove project page', 'https://singholdings.com/projects/one-chuan-grove/'],
