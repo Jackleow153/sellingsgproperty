@@ -120,7 +120,7 @@
 
   <!-- (Article schema moved to end of body for better initial render performance while keeping SEO value) -->
 
-    <link rel="stylesheet" href="/assets/home.css?v=d86f8207">
+    <link rel="stylesheet" href="/assets/home.css?v=5c297102">
     <!-- Brand fonts, self-hosted (@font-face lives in /assets/home.css) -->
     <link rel="preload" href="/assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -377,7 +377,8 @@
 
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800">
+<body class="bg-slate-50 text-slate-800 h-dvh flex flex-col overflow-hidden">
+    <div id="page-scroll" class="min-h-0 flex-1 overflow-y-auto">
     
     <!-- TOP NAV -->
     <nav class="bg-white border-b border-slate-200 sticky top-0 z-50 shadow-sm">
@@ -395,19 +396,19 @@
 
                 <!-- Desktop Navigation -->
                 <div class="hidden xl:flex items-center gap-x-0.5 2xl:gap-x-1 text-[13px] 2xl:text-sm font-medium">
-                    <a href="/new-launch-condos/" class="nav-link whitespace-nowrap px-1.5 2xl:px-2 py-2 rounded-3xl">New Launches</a>
-                    <a href="/about/" data-page="about" class="nav-link whitespace-nowrap px-1.5 2xl:px-2 py-2 rounded-3xl" id="nav-about">About</a>
-                    <a href="/insights/" data-page="blog" class="nav-link whitespace-nowrap px-1.5 2xl:px-2 py-2 rounded-3xl" id="nav-blog">Insights</a>
-                    <a href="/news/" class="nav-link whitespace-nowrap px-1.5 2xl:px-2 py-2 rounded-3xl">News</a>
-                    <a href="/undervalued-pty/" class="nav-link whitespace-nowrap px-1.5 2xl:px-2 py-2 rounded-3xl">Undervalued Pty</a>
-                    <a href="/hdb-resale-timeline/" class="nav-link whitespace-nowrap px-1.5 2xl:px-2 py-2 rounded-3xl">HDB Timeline</a>
-                    <a href="/condo-analysis/" class="nav-link whitespace-nowrap px-1.5 2xl:px-2 py-2 rounded-3xl">Condo Analysis</a>
-                    <a href="/contact/" data-page="contact" class="nav-link whitespace-nowrap px-1.5 2xl:px-2 py-2 rounded-3xl text-[13px] 2xl:text-sm font-semibold" id="nav-situation">Free situation check</a>
-                    <a href="/mortgage-calculator/" data-page="mortgage-calculator" class="nav-link whitespace-nowrap px-1.5 2xl:px-2 py-2 rounded-3xl text-[13px] 2xl:text-sm font-semibold" id="nav-mortgage">Mortgage calculator</a>
-                    <a href="/cov.html" class="nav-link whitespace-nowrap px-1.5 2xl:px-2 py-2 rounded-3xl">COV Calculation</a>
+                    <a href="/new-launch-condos/" class="nav-link inline-flex min-h-12 items-center whitespace-nowrap rounded-3xl px-1.5 2xl:px-2">New Launches</a>
+                    <a href="/about/" data-page="about" class="nav-link inline-flex min-h-12 items-center whitespace-nowrap rounded-3xl px-1.5 2xl:px-2" id="nav-about">About</a>
+                    <a href="/insights/" data-page="blog" class="nav-link inline-flex min-h-12 items-center whitespace-nowrap rounded-3xl px-1.5 2xl:px-2" id="nav-blog">Insights</a>
+                    <a href="/news/" class="nav-link inline-flex min-h-12 items-center whitespace-nowrap rounded-3xl px-1.5 2xl:px-2">News</a>
+                    <a href="/undervalued-pty/" class="nav-link inline-flex min-h-12 items-center whitespace-nowrap rounded-3xl px-1.5 2xl:px-2">Undervalued Pty</a>
+                    <a href="/hdb-resale-timeline/" class="nav-link inline-flex min-h-12 items-center whitespace-nowrap rounded-3xl px-1.5 2xl:px-2">HDB Timeline</a>
+                    <a href="/condo-analysis/" class="nav-link inline-flex min-h-12 items-center whitespace-nowrap rounded-3xl px-1.5 2xl:px-2">Condo Analysis</a>
+                    <a href="/contact/" data-page="contact" class="nav-link inline-flex min-h-12 items-center whitespace-nowrap rounded-3xl px-1.5 2xl:px-2 text-[13px] 2xl:text-sm font-semibold" id="nav-situation">Free situation check</a>
+                    <a href="/mortgage-calculator/" data-page="mortgage-calculator" class="nav-link inline-flex min-h-12 items-center whitespace-nowrap rounded-3xl px-1.5 2xl:px-2 text-[13px] 2xl:text-sm font-semibold" id="nav-mortgage">Mortgage calculator</a>
+                    <a href="/cov.html" class="nav-link inline-flex min-h-12 items-center whitespace-nowrap rounded-3xl px-1.5 2xl:px-2">COV Calculation</a>
                 </div>
 
-                <button id="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="xl:hidden w-11 h-11 flex items-center justify-center text-slate-600 hover:text-violet-700">
+                <button id="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="xl:hidden flex h-12 w-12 items-center justify-center text-slate-600 hover:text-violet-700">
                     <i class="fa-solid fa-bars text-xl" aria-hidden="true"></i>
                 </button>
             </div>
@@ -421,18 +422,18 @@
         <header class="relative bg-slate-900 text-white overflow-hidden">
             <div class="absolute inset-0 bg-[radial-gradient(#ffffff10_1px,transparent_1px)] bg-[length:4px_4px]"></div>
             
-            <div class="max-w-screen-2xl mx-auto px-8 pt-16 pb-20 grid md:grid-cols-12 gap-8 items-center relative z-10">
+            <div class="max-w-screen-2xl mx-auto px-8 pt-8 pb-6 md:pt-16 md:pb-10 grid md:grid-cols-12 gap-8 md:items-start relative z-10">
                 <div class="md:col-span-7">
-                    <h1 class="heading-display text-5xl sm:text-6xl md:text-7xl leading-[1.05] tracking-tighter font-bold mb-6 text-white">
+                    <h1 class="heading-display text-4xl sm:text-6xl leading-[1.05] tracking-tighter font-bold mb-4 md:mb-6 text-white">
                         New Launch<br>Condos.<br>Developer Prices.<br>Independent Advice.
                     </h1>
                     
-                    <p class="max-w-lg text-xl text-slate-300 mb-8">
+                    <p class="max-w-lg text-lg md:text-xl text-slate-300 mb-4 md:mb-8">
                         Not sure if upgrading makes sense for you? See the real numbers first — no pressure, no hard sell.
                     </p>
                     
                     <div class="mb-4">
-                        <a href="/insights/" class="text-sm text-violet-300 hover:text-white underline underline-offset-4 inline-flex items-center gap-x-1.5 transition">
+                        <a href="/insights/" class="inline-flex min-h-12 items-center gap-x-1.5 text-base text-violet-300 underline underline-offset-4 transition hover:text-white">
                             <span>Read our in-depth Property Insights (<!--BUILD:VAL:articles-->32<!--/BUILD:VAL--> articles)</span>
                             <i class="fa-solid fa-arrow-right text-xs"></i>
                         </a>
@@ -449,8 +450,13 @@
                             <span>Browse Projects</span>
                         </button>
                     </div>
+
+                    <p class="mt-3 max-w-xl text-base leading-snug text-slate-200">
+                        <a href="tel:+6580621538" class="inline-flex min-h-12 items-center font-semibold text-white underline underline-offset-4 md:min-h-0">Jack Leow · 8062 1538</a><span class="hidden md:inline"> · </span><br class="md:hidden">
+                        CEA Reg. No. <a href="https://eservices.cea.gov.sg/aceas/public-register/sales/1/?registrationNumber=R074023I" target="_blank" rel="noopener noreferrer" class="font-semibold text-white underline underline-offset-4">R074023I</a> · PropNex Realty Pte Ltd (L3008022J)
+                    </p>
                     
-                    <div class="mt-10 text-sm text-slate-300">
+                    <div class="mt-4 hidden text-sm text-slate-300 md:block">
                         <p class="max-w-md">New site, no inflated numbers. Just independent, data-driven new launch research — read it before you commit.</p>
                     </div>
                 </div>
@@ -485,7 +491,7 @@
                 <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-100 flex flex-col justify-center">
                     <span class="text-4xl font-bold text-slate-900"><!--BUILD:VAL:y2026-->16<!--/BUILD:VAL--></span>
                     <div class="text-sm font-medium text-slate-600 mt-1">Condos launched in 2026</div>
-                    <div class="text-xs text-slate-500 mt-1"><a href="/new-launch-condos/" class="underline underline-offset-2">See launch results</a></div>
+                    <div class="mt-1 text-base text-slate-600"><a href="/new-launch-condos/" class="inline-flex min-h-12 items-center underline underline-offset-2">See launch results</a></div>
                 </div>
                 <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-100 flex flex-col justify-center">
                     <span class="text-4xl font-bold text-slate-900">$0</span>
@@ -538,14 +544,14 @@
                 
                 <div class="flex flex-wrap items-center gap-3">
                     <label for="sort-select" class="sr-only">Sort projects by</label>
-                    <select id="sort-select" aria-label="Sort projects by" class="bg-white border border-slate-300 text-sm py-3 px-4 rounded-3xl outline-none cursor-pointer">
+                    <select id="sort-select" aria-label="Sort projects by" class="min-h-12 cursor-pointer rounded-3xl border border-slate-300 bg-white px-4 py-3 text-base outline-none">
                         <option value="newest">Newest Launch</option>
                         <option value="lowest-price">Lowest Starting Price</option>
                         <option value="highest-psf">Highest PSF</option>
                         <option value="most-units">Most Units Available</option>
                     </select>
                     
-                    <button onclick="resetFilters()" class="px-4 py-3 text-sm border border-slate-300 hover:bg-slate-100 rounded-3xl flex items-center gap-x-2 transition">
+                    <button onclick="resetFilters()" class="inline-flex min-h-12 min-w-12 items-center gap-x-2 rounded-3xl border border-slate-300 px-4 text-base transition hover:bg-slate-100">
                         <i class="fa-solid fa-undo"></i>
                         <span class="hidden md:inline">Reset</span>
                     </button>
@@ -554,20 +560,20 @@
             
             <!-- Quick Filters: one swipeable row on mobile, wrapped rows from sm up -->
             <div id="quick-filters" class="no-scrollbar flex flex-nowrap gap-2 mb-6 -mx-8 px-8 overflow-x-auto overscroll-x-contain sm:flex-wrap sm:mx-0 sm:px-0 sm:overflow-visible">
-                <div onclick="applyQuickFilter('all')" class="quick-filter shrink-0 whitespace-nowrap px-5 py-1.5 text-xs font-medium border border-slate-300 hover:border-violet-400 rounded-3xl cursor-pointer active-filter" data-filter="all">All Projects</div>
-                <div onclick="applyQuickFilter('2024')" class="quick-filter shrink-0 whitespace-nowrap px-5 py-1.5 text-xs font-medium border border-slate-300 hover:border-violet-400 rounded-3xl cursor-pointer" data-filter="2024">Launched in 2024</div>
-                <div onclick="applyQuickFilter('2025')" class="quick-filter shrink-0 whitespace-nowrap px-5 py-1.5 text-xs font-medium border border-slate-300 hover:border-violet-400 rounded-3xl cursor-pointer" data-filter="2025">Launched in 2025</div>
-                <div onclick="applyQuickFilter('2026')" class="quick-filter shrink-0 whitespace-nowrap px-5 py-1.5 text-xs font-medium border border-slate-300 hover:border-violet-400 rounded-3xl cursor-pointer" data-filter="2026">Launched in 2026</div>
-                <div onclick="applyQuickFilter('2027')" class="quick-filter shrink-0 whitespace-nowrap px-5 py-1.5 text-xs font-medium border border-slate-300 hover:border-violet-400 rounded-3xl cursor-pointer" data-filter="2027">Upcoming 2027+</div>
-                <div onclick="applyQuickFilter('gls')" class="quick-filter shrink-0 whitespace-nowrap px-5 py-1.5 text-xs font-medium border border-slate-300 hover:border-violet-400 rounded-3xl cursor-pointer" data-filter="gls">Land sites (GLS)</div>
-                <div onclick="applyQuickFilter('ccr')" class="quick-filter shrink-0 whitespace-nowrap px-5 py-1.5 text-xs font-medium border border-slate-300 hover:border-violet-400 rounded-3xl cursor-pointer" data-filter="ccr">Core Central (CCR)</div>
-                <div onclick="applyQuickFilter('rcr')" class="quick-filter shrink-0 whitespace-nowrap px-5 py-1.5 text-xs font-medium border border-slate-300 hover:border-violet-400 rounded-3xl cursor-pointer" data-filter="rcr">Rest of Central (RCR)</div>
-                <div onclick="applyQuickFilter('ocr')" class="quick-filter shrink-0 whitespace-nowrap px-5 py-1.5 text-xs font-medium border border-slate-300 hover:border-violet-400 rounded-3xl cursor-pointer" data-filter="ocr">Outside Central (OCR)</div>
-                <div onclick="applyQuickFilter('ec')" class="quick-filter shrink-0 whitespace-nowrap px-5 py-1.5 text-xs font-medium border border-slate-300 hover:border-violet-400 rounded-3xl cursor-pointer" data-filter="ec">Executive Condo (EC)</div>
-                <div onclick="applyQuickFilter('mall')" class="quick-filter shrink-0 whitespace-nowrap px-5 py-1.5 text-xs font-medium border border-slate-300 hover:border-violet-400 rounded-3xl cursor-pointer" data-filter="mall">Integrated with mall</div>
-                <div onclick="applyQuickFilter('u-s')" class="quick-filter shrink-0 whitespace-nowrap px-5 py-1.5 text-xs font-medium border border-slate-300 hover:border-violet-400 rounded-3xl cursor-pointer" data-filter="u-s">Under 500 units</div>
-                <div onclick="applyQuickFilter('u-m')" class="quick-filter shrink-0 whitespace-nowrap px-5 py-1.5 text-xs font-medium border border-slate-300 hover:border-violet-400 rounded-3xl cursor-pointer" data-filter="u-m">500–999 units</div>
-                <div onclick="applyQuickFilter('u-l')" class="quick-filter shrink-0 whitespace-nowrap px-5 py-1.5 text-xs font-medium border border-slate-300 hover:border-violet-400 rounded-3xl cursor-pointer" data-filter="u-l">1,000+ units</div>
+                <div onclick="applyQuickFilter('all')" class="quick-filter inline-flex min-h-12 shrink-0 items-center whitespace-nowrap rounded-3xl border border-slate-300 px-4 text-sm font-medium hover:border-violet-400 cursor-pointer active-filter" data-filter="all">All Projects</div>
+                <div onclick="applyQuickFilter('2024')" class="quick-filter inline-flex min-h-12 shrink-0 items-center whitespace-nowrap rounded-3xl border border-slate-300 px-4 text-sm font-medium hover:border-violet-400 cursor-pointer" data-filter="2024">Launched in 2024</div>
+                <div onclick="applyQuickFilter('2025')" class="quick-filter inline-flex min-h-12 shrink-0 items-center whitespace-nowrap rounded-3xl border border-slate-300 px-4 text-sm font-medium hover:border-violet-400 cursor-pointer" data-filter="2025">Launched in 2025</div>
+                <div onclick="applyQuickFilter('2026')" class="quick-filter inline-flex min-h-12 shrink-0 items-center whitespace-nowrap rounded-3xl border border-slate-300 px-4 text-sm font-medium hover:border-violet-400 cursor-pointer" data-filter="2026">Launched in 2026</div>
+                <div onclick="applyQuickFilter('2027')" class="quick-filter inline-flex min-h-12 shrink-0 items-center whitespace-nowrap rounded-3xl border border-slate-300 px-4 text-sm font-medium hover:border-violet-400 cursor-pointer" data-filter="2027">Upcoming 2027+</div>
+                <div onclick="applyQuickFilter('gls')" class="quick-filter inline-flex min-h-12 shrink-0 items-center whitespace-nowrap rounded-3xl border border-slate-300 px-4 text-sm font-medium hover:border-violet-400 cursor-pointer" data-filter="gls">Land sites (GLS)</div>
+                <div onclick="applyQuickFilter('ccr')" class="quick-filter inline-flex min-h-12 shrink-0 items-center whitespace-nowrap rounded-3xl border border-slate-300 px-4 text-sm font-medium hover:border-violet-400 cursor-pointer" data-filter="ccr">Core Central (CCR)</div>
+                <div onclick="applyQuickFilter('rcr')" class="quick-filter inline-flex min-h-12 shrink-0 items-center whitespace-nowrap rounded-3xl border border-slate-300 px-4 text-sm font-medium hover:border-violet-400 cursor-pointer" data-filter="rcr">Rest of Central (RCR)</div>
+                <div onclick="applyQuickFilter('ocr')" class="quick-filter inline-flex min-h-12 shrink-0 items-center whitespace-nowrap rounded-3xl border border-slate-300 px-4 text-sm font-medium hover:border-violet-400 cursor-pointer" data-filter="ocr">Outside Central (OCR)</div>
+                <div onclick="applyQuickFilter('ec')" class="quick-filter inline-flex min-h-12 shrink-0 items-center whitespace-nowrap rounded-3xl border border-slate-300 px-4 text-sm font-medium hover:border-violet-400 cursor-pointer" data-filter="ec">Executive Condo (EC)</div>
+                <div onclick="applyQuickFilter('mall')" class="quick-filter inline-flex min-h-12 shrink-0 items-center whitespace-nowrap rounded-3xl border border-slate-300 px-4 text-sm font-medium hover:border-violet-400 cursor-pointer" data-filter="mall">Integrated with mall</div>
+                <div onclick="applyQuickFilter('u-s')" class="quick-filter inline-flex min-h-12 shrink-0 items-center whitespace-nowrap rounded-3xl border border-slate-300 px-4 text-sm font-medium hover:border-violet-400 cursor-pointer" data-filter="u-s">Under 500 units</div>
+                <div onclick="applyQuickFilter('u-m')" class="quick-filter inline-flex min-h-12 shrink-0 items-center whitespace-nowrap rounded-3xl border border-slate-300 px-4 text-sm font-medium hover:border-violet-400 cursor-pointer" data-filter="u-m">500–999 units</div>
+                <div onclick="applyQuickFilter('u-l')" class="quick-filter inline-flex min-h-12 shrink-0 items-center whitespace-nowrap rounded-3xl border border-slate-300 px-4 text-sm font-medium hover:border-violet-400 cursor-pointer" data-filter="u-l">1,000+ units</div>
             </div>
             
             <!-- Projects Grid -->
@@ -598,7 +604,7 @@
                         <div class="p-5">
                             <div class="flex items-start justify-between">
                                 <div>
-                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/wynwood-grand-ec/" class="hover:text-violet-700">Wynwood Grand (EC)</a></h3>
+                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/wynwood-grand-ec/" class="hover:text-violet-700 inline-flex min-h-12 items-center">Wynwood Grand (EC)</a></h3>
                                     <div class="flex items-center text-xs text-slate-500 mt-0.5">
                                         <i class="fa-solid fa-map-marker-alt mr-1.5 text-violet-400"></i>
                                         <span>Woodlands Drive 17 (Woodlands South)</span>
@@ -612,13 +618,16 @@
 
                             </div>
                             
-                            <div class="flex flex-wrap items-center justify-between gap-2 mt-4 text-xs">
-                                <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: Jan 2027 (booking, est.)</div>
-                                <div class="flex flex-wrap items-center gap-2">
-                                    
-                                    <a href="/project/wynwood-grand-ec/" class="px-5 py-1.5 text-xs font-semibold border border-violet-700 text-violet-700 hover:bg-violet-700 hover:text-white rounded-2xl transition whitespace-nowrap" aria-label="View details of Wynwood Grand (EC)">
-                                        View Details
-                                    </a>
+                            <div class="mt-4 flex flex-col gap-2">
+                                <a href="https://wa.me/6580621538?text=Hi%20Jack%2C%20please%20send%20the%20floor%20plans%20and%20balance%20unit%20chart%20for%20Wynwood%20Grand%20(EC)%2C%20when%20available." target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-emerald-800 px-3 py-2 text-center text-sm font-semibold leading-snug text-white transition hover:bg-emerald-900" aria-label="Download Floor Plans &amp; Balance Unit Chart, when available for Wynwood Grand (EC)">Download Floor Plans &amp; Balance Unit Chart, when available</a>
+                                <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                                    <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: Jan 2027 (booking, est.)</div>
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        
+                                        <a href="/project/wynwood-grand-ec/" class="inline-flex min-h-12 items-center whitespace-nowrap rounded-2xl border border-violet-700 px-4 text-sm font-semibold text-violet-700 transition hover:bg-violet-700 hover:text-white" aria-label="View details of Wynwood Grand (EC)">
+                                            View Details
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -645,7 +654,7 @@
                         <div class="p-5">
                             <div class="flex items-start justify-between">
                                 <div>
-                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/chencharu-central-residences/" class="hover:text-violet-700">Chencharu Central Residences</a></h3>
+                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/chencharu-central-residences/" class="hover:text-violet-700 inline-flex min-h-12 items-center">Chencharu Central Residences</a></h3>
                                     <div class="flex items-center text-xs text-slate-500 mt-0.5">
                                         <i class="fa-solid fa-map-marker-alt mr-1.5 text-violet-400"></i>
                                         <span>Chencharu Close (Khatib</span>
@@ -659,13 +668,16 @@
 
                             </div>
                             
-                            <div class="flex flex-wrap items-center justify-between gap-2 mt-4 text-xs">
-                                <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: Jan 2027 (preview, est.)</div>
-                                <div class="flex flex-wrap items-center gap-2">
-                                    <a href="https://chencharuyishun.sg/" target="_blank" rel="noopener noreferrer" class="px-5 py-1.5 text-xs font-semibold bg-violet-700 text-white rounded-2xl">Chencharu guide</a>
-                                    <a href="/project/chencharu-central-residences/" class="px-5 py-1.5 text-xs font-semibold border border-violet-700 text-violet-700 hover:bg-violet-700 hover:text-white rounded-2xl transition whitespace-nowrap" aria-label="View details of Chencharu Central Residences">
-                                        View Details
-                                    </a>
+                            <div class="mt-4 flex flex-col gap-2">
+                                <a href="https://wa.me/6580621538?text=Hi%20Jack%2C%20please%20send%20the%20floor%20plans%20and%20balance%20unit%20chart%20for%20Chencharu%20Central%20Residences%2C%20when%20available." target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-emerald-800 px-3 py-2 text-center text-sm font-semibold leading-snug text-white transition hover:bg-emerald-900" aria-label="Download Floor Plans &amp; Balance Unit Chart, when available for Chencharu Central Residences">Download Floor Plans &amp; Balance Unit Chart, when available</a>
+                                <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                                    <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: Jan 2027 (preview, est.)</div>
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        <a href="https://chencharuyishun.sg/" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 items-center rounded-2xl bg-violet-700 px-4 text-sm font-semibold text-white">Chencharu guide</a>
+                                        <a href="/project/chencharu-central-residences/" class="inline-flex min-h-12 items-center whitespace-nowrap rounded-2xl border border-violet-700 px-4 text-sm font-semibold text-violet-700 transition hover:bg-violet-700 hover:text-white" aria-label="View details of Chencharu Central Residences">
+                                            View Details
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -692,7 +704,7 @@
                         <div class="p-5">
                             <div class="flex items-start justify-between">
                                 <div>
-                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/one-chuan-grove/" class="hover:text-violet-700">One Chuan Grove</a></h3>
+                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/one-chuan-grove/" class="hover:text-violet-700 inline-flex min-h-12 items-center">One Chuan Grove</a></h3>
                                     <div class="flex items-center text-xs text-slate-500 mt-0.5">
                                         <i class="fa-solid fa-map-marker-alt mr-1.5 text-violet-400"></i>
                                         <span>Chuan Grove</span>
@@ -706,13 +718,16 @@
 
                             </div>
                             
-                            <div class="flex flex-wrap items-center justify-between gap-2 mt-4 text-xs">
-                                <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: Feb 2027 (reported)</div>
-                                <div class="flex flex-wrap items-center gap-2">
-                                    <a href="https://the-one-chuan-grove.sg/" target="_blank" rel="noopener noreferrer" class="px-5 py-1.5 text-xs font-semibold bg-violet-700 text-white rounded-2xl">One Chuan Grove guide</a>
-                                    <a href="/project/one-chuan-grove/" class="px-5 py-1.5 text-xs font-semibold border border-violet-700 text-violet-700 hover:bg-violet-700 hover:text-white rounded-2xl transition whitespace-nowrap" aria-label="View details of One Chuan Grove">
-                                        View Details
-                                    </a>
+                            <div class="mt-4 flex flex-col gap-2">
+                                <a href="https://wa.me/6580621538?text=Hi%20Jack%2C%20please%20send%20the%20floor%20plans%20and%20balance%20unit%20chart%20for%20One%20Chuan%20Grove%2C%20when%20available." target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-emerald-800 px-3 py-2 text-center text-sm font-semibold leading-snug text-white transition hover:bg-emerald-900" aria-label="Download Floor Plans &amp; Balance Unit Chart, when available for One Chuan Grove">Download Floor Plans &amp; Balance Unit Chart, when available</a>
+                                <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                                    <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: Feb 2027 (reported)</div>
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        <a href="https://the-one-chuan-grove.sg/" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 items-center rounded-2xl bg-violet-700 px-4 text-sm font-semibold text-white">One Chuan Grove guide</a>
+                                        <a href="/project/one-chuan-grove/" class="inline-flex min-h-12 items-center whitespace-nowrap rounded-2xl border border-violet-700 px-4 text-sm font-semibold text-violet-700 transition hover:bg-violet-700 hover:text-white" aria-label="View details of One Chuan Grove">
+                                            View Details
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -739,7 +754,7 @@
                         <div class="p-5">
                             <div class="flex items-start justify-between">
                                 <div>
-                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/sembawang-road-ec/" class="hover:text-violet-700">Sembawang Road EC</a></h3>
+                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/sembawang-road-ec/" class="hover:text-violet-700 inline-flex min-h-12 items-center">Sembawang Road EC</a></h3>
                                     <div class="flex items-center text-xs text-slate-500 mt-0.5">
                                         <i class="fa-solid fa-map-marker-alt mr-1.5 text-violet-400"></i>
                                         <span>Sembawang Road (Sembawang)</span>
@@ -753,13 +768,16 @@
 
                             </div>
                             
-                            <div class="flex flex-wrap items-center justify-between gap-2 mt-4 text-xs">
-                                <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: Early 2027 (est.)</div>
-                                <div class="flex flex-wrap items-center gap-2">
-                                    
-                                    <a href="/project/sembawang-road-ec/" class="px-5 py-1.5 text-xs font-semibold border border-violet-700 text-violet-700 hover:bg-violet-700 hover:text-white rounded-2xl transition whitespace-nowrap" aria-label="View details of Sembawang Road EC">
-                                        View Details
-                                    </a>
+                            <div class="mt-4 flex flex-col gap-2">
+                                <a href="https://wa.me/6580621538?text=Hi%20Jack%2C%20please%20send%20the%20floor%20plans%20and%20balance%20unit%20chart%20for%20Sembawang%20Road%20EC%2C%20when%20available." target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-emerald-800 px-3 py-2 text-center text-sm font-semibold leading-snug text-white transition hover:bg-emerald-900" aria-label="Download Floor Plans &amp; Balance Unit Chart, when available for Sembawang Road EC">Download Floor Plans &amp; Balance Unit Chart, when available</a>
+                                <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                                    <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: Early 2027 (est.)</div>
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        
+                                        <a href="/project/sembawang-road-ec/" class="inline-flex min-h-12 items-center whitespace-nowrap rounded-2xl border border-violet-700 px-4 text-sm font-semibold text-violet-700 transition hover:bg-violet-700 hover:text-white" aria-label="View details of Sembawang Road EC">
+                                            View Details
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -786,7 +804,7 @@
                         <div class="p-5">
                             <div class="flex items-start justify-between">
                                 <div>
-                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/solano-grand-ec/" class="hover:text-violet-700">Solano Grand (EC)</a></h3>
+                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/solano-grand-ec/" class="hover:text-violet-700 inline-flex min-h-12 items-center">Solano Grand (EC)</a></h3>
                                     <div class="flex items-center text-xs text-slate-500 mt-0.5">
                                         <i class="fa-solid fa-map-marker-alt mr-1.5 text-violet-400"></i>
                                         <span>Senja Close (Bukit Panjang)</span>
@@ -800,13 +818,16 @@
 
                             </div>
                             
-                            <div class="flex flex-wrap items-center justify-between gap-2 mt-4 text-xs">
-                                <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: Q1 2027 (est.)</div>
-                                <div class="flex flex-wrap items-center gap-2">
-                                    
-                                    <a href="/project/solano-grand-ec/" class="px-5 py-1.5 text-xs font-semibold border border-violet-700 text-violet-700 hover:bg-violet-700 hover:text-white rounded-2xl transition whitespace-nowrap" aria-label="View details of Solano Grand (EC)">
-                                        View Details
-                                    </a>
+                            <div class="mt-4 flex flex-col gap-2">
+                                <a href="https://wa.me/6580621538?text=Hi%20Jack%2C%20please%20send%20the%20floor%20plans%20and%20balance%20unit%20chart%20for%20Solano%20Grand%20(EC)%2C%20when%20available." target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-emerald-800 px-3 py-2 text-center text-sm font-semibold leading-snug text-white transition hover:bg-emerald-900" aria-label="Download Floor Plans &amp; Balance Unit Chart, when available for Solano Grand (EC)">Download Floor Plans &amp; Balance Unit Chart, when available</a>
+                                <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                                    <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: Q1 2027 (est.)</div>
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        
+                                        <a href="/project/solano-grand-ec/" class="inline-flex min-h-12 items-center whitespace-nowrap rounded-2xl border border-violet-700 px-4 text-sm font-semibold text-violet-700 transition hover:bg-violet-700 hover:text-white" aria-label="View details of Solano Grand (EC)">
+                                            View Details
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -833,7 +854,7 @@
                         <div class="p-5">
                             <div class="flex items-start justify-between">
                                 <div>
-                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/upper-thomson-road-parcel-a/" class="hover:text-violet-700">Upper Thomson Road (Parcel A)</a></h3>
+                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/upper-thomson-road-parcel-a/" class="hover:text-violet-700 inline-flex min-h-12 items-center">Upper Thomson Road (Parcel A)</a></h3>
                                     <div class="flex items-center text-xs text-slate-500 mt-0.5">
                                         <i class="fa-solid fa-map-marker-alt mr-1.5 text-violet-400"></i>
                                         <span>Upper Thomson Road (Springleaf)</span>
@@ -847,13 +868,16 @@
 
                             </div>
                             
-                            <div class="flex flex-wrap items-center justify-between gap-2 mt-4 text-xs">
-                                <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: Late 2026–2027 (est.)</div>
-                                <div class="flex flex-wrap items-center gap-2">
-                                    
-                                    <a href="/project/upper-thomson-road-parcel-a/" class="px-5 py-1.5 text-xs font-semibold border border-violet-700 text-violet-700 hover:bg-violet-700 hover:text-white rounded-2xl transition whitespace-nowrap" aria-label="View details of Upper Thomson Road (Parcel A)">
-                                        View Details
-                                    </a>
+                            <div class="mt-4 flex flex-col gap-2">
+                                <a href="https://wa.me/6580621538?text=Hi%20Jack%2C%20please%20send%20the%20floor%20plans%20and%20balance%20unit%20chart%20for%20Upper%20Thomson%20Road%20(Parcel%20A)%2C%20when%20available." target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-emerald-800 px-3 py-2 text-center text-sm font-semibold leading-snug text-white transition hover:bg-emerald-900" aria-label="Download Floor Plans &amp; Balance Unit Chart, when available for Upper Thomson Road (Parcel A)">Download Floor Plans &amp; Balance Unit Chart, when available</a>
+                                <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                                    <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: Late 2026–2027 (est.)</div>
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        
+                                        <a href="/project/upper-thomson-road-parcel-a/" class="inline-flex min-h-12 items-center whitespace-nowrap rounded-2xl border border-violet-700 px-4 text-sm font-semibold text-violet-700 transition hover:bg-violet-700 hover:text-white" aria-label="View details of Upper Thomson Road (Parcel A)">
+                                            View Details
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -880,7 +904,7 @@
                         <div class="p-5">
                             <div class="flex items-start justify-between">
                                 <div>
-                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/telok-blangah-road-gls/" class="hover:text-violet-700">Telok Blangah Road (GLS)</a></h3>
+                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/telok-blangah-road-gls/" class="hover:text-violet-700 inline-flex min-h-12 items-center">Telok Blangah Road (GLS)</a></h3>
                                     <div class="flex items-center text-xs text-slate-500 mt-0.5">
                                         <i class="fa-solid fa-map-marker-alt mr-1.5 text-violet-400"></i>
                                         <span>Telok Blangah Road (Berlayar</span>
@@ -894,13 +918,16 @@
 
                             </div>
                             
-                            <div class="flex flex-wrap items-center justify-between gap-2 mt-4 text-xs">
-                                <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: 2027 (est.)</div>
-                                <div class="flex flex-wrap items-center gap-2">
-                                    
-                                    <a href="/project/telok-blangah-road-gls/" class="px-5 py-1.5 text-xs font-semibold border border-violet-700 text-violet-700 hover:bg-violet-700 hover:text-white rounded-2xl transition whitespace-nowrap" aria-label="View details of Telok Blangah Road (GLS)">
-                                        View Details
-                                    </a>
+                            <div class="mt-4 flex flex-col gap-2">
+                                <a href="https://wa.me/6580621538?text=Hi%20Jack%2C%20please%20send%20the%20floor%20plans%20and%20balance%20unit%20chart%20for%20Telok%20Blangah%20Road%20(GLS)%2C%20when%20available." target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-emerald-800 px-3 py-2 text-center text-sm font-semibold leading-snug text-white transition hover:bg-emerald-900" aria-label="Download Floor Plans &amp; Balance Unit Chart, when available for Telok Blangah Road (GLS)">Download Floor Plans &amp; Balance Unit Chart, when available</a>
+                                <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                                    <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: 2027 (est.)</div>
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        
+                                        <a href="/project/telok-blangah-road-gls/" class="inline-flex min-h-12 items-center whitespace-nowrap rounded-2xl border border-violet-700 px-4 text-sm font-semibold text-violet-700 transition hover:bg-violet-700 hover:text-white" aria-label="View details of Telok Blangah Road (GLS)">
+                                            View Details
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -927,7 +954,7 @@
                         <div class="p-5">
                             <div class="flex items-start justify-between">
                                 <div>
-                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/bedok-rise-gls/" class="hover:text-violet-700">Bedok Rise (GLS)</a></h3>
+                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/bedok-rise-gls/" class="hover:text-violet-700 inline-flex min-h-12 items-center">Bedok Rise (GLS)</a></h3>
                                     <div class="flex items-center text-xs text-slate-500 mt-0.5">
                                         <i class="fa-solid fa-map-marker-alt mr-1.5 text-violet-400"></i>
                                         <span>Bedok Rise (Tanah Merah)</span>
@@ -941,13 +968,16 @@
 
                             </div>
                             
-                            <div class="flex flex-wrap items-center justify-between gap-2 mt-4 text-xs">
-                                <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: 2027 (est.)</div>
-                                <div class="flex flex-wrap items-center gap-2">
-                                    
-                                    <a href="/project/bedok-rise-gls/" class="px-5 py-1.5 text-xs font-semibold border border-violet-700 text-violet-700 hover:bg-violet-700 hover:text-white rounded-2xl transition whitespace-nowrap" aria-label="View details of Bedok Rise (GLS)">
-                                        View Details
-                                    </a>
+                            <div class="mt-4 flex flex-col gap-2">
+                                <a href="https://wa.me/6580621538?text=Hi%20Jack%2C%20please%20send%20the%20floor%20plans%20and%20balance%20unit%20chart%20for%20Bedok%20Rise%20(GLS)%2C%20when%20available." target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-emerald-800 px-3 py-2 text-center text-sm font-semibold leading-snug text-white transition hover:bg-emerald-900" aria-label="Download Floor Plans &amp; Balance Unit Chart, when available for Bedok Rise (GLS)">Download Floor Plans &amp; Balance Unit Chart, when available</a>
+                                <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                                    <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: 2027 (est.)</div>
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        
+                                        <a href="/project/bedok-rise-gls/" class="inline-flex min-h-12 items-center whitespace-nowrap rounded-2xl border border-violet-700 px-4 text-sm font-semibold text-violet-700 transition hover:bg-violet-700 hover:text-white" aria-label="View details of Bedok Rise (GLS)">
+                                            View Details
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -974,7 +1004,7 @@
                         <div class="p-5">
                             <div class="flex items-start justify-between">
                                 <div>
-                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/bukit-timah-road-newton-gls/" class="hover:text-violet-700">Bukit Timah Road (Newton GLS)</a></h3>
+                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/bukit-timah-road-newton-gls/" class="hover:text-violet-700 inline-flex min-h-12 items-center">Bukit Timah Road (Newton GLS)</a></h3>
                                     <div class="flex items-center text-xs text-slate-500 mt-0.5">
                                         <i class="fa-solid fa-map-marker-alt mr-1.5 text-violet-400"></i>
                                         <span>Bukit Timah Road (Newton)</span>
@@ -988,13 +1018,16 @@
 
                             </div>
                             
-                            <div class="flex flex-wrap items-center justify-between gap-2 mt-4 text-xs">
-                                <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: 2027 (est.)</div>
-                                <div class="flex flex-wrap items-center gap-2">
-                                    
-                                    <a href="/project/bukit-timah-road-newton-gls/" class="px-5 py-1.5 text-xs font-semibold border border-violet-700 text-violet-700 hover:bg-violet-700 hover:text-white rounded-2xl transition whitespace-nowrap" aria-label="View details of Bukit Timah Road (Newton GLS)">
-                                        View Details
-                                    </a>
+                            <div class="mt-4 flex flex-col gap-2">
+                                <a href="https://wa.me/6580621538?text=Hi%20Jack%2C%20please%20send%20the%20floor%20plans%20and%20balance%20unit%20chart%20for%20Bukit%20Timah%20Road%20(Newton%20GLS)%2C%20when%20available." target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-emerald-800 px-3 py-2 text-center text-sm font-semibold leading-snug text-white transition hover:bg-emerald-900" aria-label="Download Floor Plans &amp; Balance Unit Chart, when available for Bukit Timah Road (Newton GLS)">Download Floor Plans &amp; Balance Unit Chart, when available</a>
+                                <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                                    <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: 2027 (est.)</div>
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        
+                                        <a href="/project/bukit-timah-road-newton-gls/" class="inline-flex min-h-12 items-center whitespace-nowrap rounded-2xl border border-violet-700 px-4 text-sm font-semibold text-violet-700 transition hover:bg-violet-700 hover:text-white" aria-label="View details of Bukit Timah Road (Newton GLS)">
+                                            View Details
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1021,7 +1054,7 @@
                         <div class="p-5">
                             <div class="flex items-start justify-between">
                                 <div>
-                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/lentor-central-gls-4th-site/" class="hover:text-violet-700">Lentor Central (GLS, 4th site)</a></h3>
+                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/lentor-central-gls-4th-site/" class="hover:text-violet-700 inline-flex min-h-12 items-center">Lentor Central (GLS, 4th site)</a></h3>
                                     <div class="flex items-center text-xs text-slate-500 mt-0.5">
                                         <i class="fa-solid fa-map-marker-alt mr-1.5 text-violet-400"></i>
                                         <span>Lentor Central (Lentor Hills)</span>
@@ -1035,13 +1068,16 @@
 
                             </div>
                             
-                            <div class="flex flex-wrap items-center justify-between gap-2 mt-4 text-xs">
-                                <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: 1H 2027 (developer target)</div>
-                                <div class="flex flex-wrap items-center gap-2">
-                                    
-                                    <a href="/project/lentor-central-gls-4th-site/" class="px-5 py-1.5 text-xs font-semibold border border-violet-700 text-violet-700 hover:bg-violet-700 hover:text-white rounded-2xl transition whitespace-nowrap" aria-label="View details of Lentor Central (GLS, 4th site)">
-                                        View Details
-                                    </a>
+                            <div class="mt-4 flex flex-col gap-2">
+                                <a href="https://wa.me/6580621538?text=Hi%20Jack%2C%20please%20send%20the%20floor%20plans%20and%20balance%20unit%20chart%20for%20Lentor%20Central%20(GLS%2C%204th%20site)%2C%20when%20available." target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-emerald-800 px-3 py-2 text-center text-sm font-semibold leading-snug text-white transition hover:bg-emerald-900" aria-label="Download Floor Plans &amp; Balance Unit Chart, when available for Lentor Central (GLS, 4th site)">Download Floor Plans &amp; Balance Unit Chart, when available</a>
+                                <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                                    <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: 1H 2027 (developer target)</div>
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        
+                                        <a href="/project/lentor-central-gls-4th-site/" class="inline-flex min-h-12 items-center whitespace-nowrap rounded-2xl border border-violet-700 px-4 text-sm font-semibold text-violet-700 transition hover:bg-violet-700 hover:text-white" aria-label="View details of Lentor Central (GLS, 4th site)">
+                                            View Details
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1068,7 +1104,7 @@
                         <div class="p-5">
                             <div class="flex items-start justify-between">
                                 <div>
-                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/dorset-gardens/" class="hover:text-violet-700">Dorset Gardens</a></h3>
+                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/dorset-gardens/" class="hover:text-violet-700 inline-flex min-h-12 items-center">Dorset Gardens</a></h3>
                                     <div class="flex items-center text-xs text-slate-500 mt-0.5">
                                         <i class="fa-solid fa-map-marker-alt mr-1.5 text-violet-400"></i>
                                         <span>Dorset Road (Farrer Park)</span>
@@ -1082,13 +1118,16 @@
 
                             </div>
                             
-                            <div class="flex flex-wrap items-center justify-between gap-2 mt-4 text-xs">
-                                <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: 1H 2027 (target)</div>
-                                <div class="flex flex-wrap items-center gap-2">
-                                    
-                                    <a href="/project/dorset-gardens/" class="px-5 py-1.5 text-xs font-semibold border border-violet-700 text-violet-700 hover:bg-violet-700 hover:text-white rounded-2xl transition whitespace-nowrap" aria-label="View details of Dorset Gardens">
-                                        View Details
-                                    </a>
+                            <div class="mt-4 flex flex-col gap-2">
+                                <a href="https://wa.me/6580621538?text=Hi%20Jack%2C%20please%20send%20the%20floor%20plans%20and%20balance%20unit%20chart%20for%20Dorset%20Gardens%2C%20when%20available." target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-emerald-800 px-3 py-2 text-center text-sm font-semibold leading-snug text-white transition hover:bg-emerald-900" aria-label="Download Floor Plans &amp; Balance Unit Chart, when available for Dorset Gardens">Download Floor Plans &amp; Balance Unit Chart, when available</a>
+                                <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                                    <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: 1H 2027 (target)</div>
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        
+                                        <a href="/project/dorset-gardens/" class="inline-flex min-h-12 items-center whitespace-nowrap rounded-2xl border border-violet-700 px-4 text-sm font-semibold text-violet-700 transition hover:bg-violet-700 hover:text-white" aria-label="View details of Dorset Gardens">
+                                            View Details
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1115,7 +1154,7 @@
                         <div class="p-5">
                             <div class="flex items-start justify-between">
                                 <div>
-                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/woodlands-drive-17-ec-sim-lian/" class="hover:text-violet-700">Woodlands Drive 17 EC (Sim Lian)</a></h3>
+                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="/project/woodlands-drive-17-ec-sim-lian/" class="hover:text-violet-700 inline-flex min-h-12 items-center">Woodlands Drive 17 EC (Sim Lian)</a></h3>
                                     <div class="flex items-center text-xs text-slate-500 mt-0.5">
                                         <i class="fa-solid fa-map-marker-alt mr-1.5 text-violet-400"></i>
                                         <span>Woodlands Drive 17 (Woodlands South)</span>
@@ -1129,13 +1168,16 @@
 
                             </div>
                             
-                            <div class="flex flex-wrap items-center justify-between gap-2 mt-4 text-xs">
-                                <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: Q2 2027 (est.)</div>
-                                <div class="flex flex-wrap items-center gap-2">
-                                    
-                                    <a href="/project/woodlands-drive-17-ec-sim-lian/" class="px-5 py-1.5 text-xs font-semibold border border-violet-700 text-violet-700 hover:bg-violet-700 hover:text-white rounded-2xl transition whitespace-nowrap" aria-label="View details of Woodlands Drive 17 EC (Sim Lian)">
-                                        View Details
-                                    </a>
+                            <div class="mt-4 flex flex-col gap-2">
+                                <a href="https://wa.me/6580621538?text=Hi%20Jack%2C%20please%20send%20the%20floor%20plans%20and%20balance%20unit%20chart%20for%20Woodlands%20Drive%2017%20EC%20(Sim%20Lian)%2C%20when%20available." target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-emerald-800 px-3 py-2 text-center text-sm font-semibold leading-snug text-white transition hover:bg-emerald-900" aria-label="Download Floor Plans &amp; Balance Unit Chart, when available for Woodlands Drive 17 EC (Sim Lian)">Download Floor Plans &amp; Balance Unit Chart, when available</a>
+                                <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                                    <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">Launch: Q2 2027 (est.)</div>
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        
+                                        <a href="/project/woodlands-drive-17-ec-sim-lian/" class="inline-flex min-h-12 items-center whitespace-nowrap rounded-2xl border border-violet-700 px-4 text-sm font-semibold text-violet-700 transition hover:bg-violet-700 hover:text-white" aria-label="View details of Woodlands Drive 17 EC (Sim Lian)">
+                                            View Details
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1144,12 +1186,25 @@
             </div>
             
             <div class="text-center mt-10">
-                <button id="show-all-btn" onclick="showAllProjects()" class="px-8 py-3 border border-violet-700 text-violet-700 hover:bg-violet-50 font-semibold rounded-3xl text-sm flex items-center gap-x-2 mx-auto transition">
+                <button id="show-all-btn" onclick="showAllProjects()" class="mx-auto inline-flex min-h-12 items-center gap-x-2 rounded-3xl border border-violet-700 px-8 text-base font-semibold text-violet-700 transition hover:bg-violet-50">
                     <span id="show-all-label">Show all projects</span>
                     <i class="fa-solid fa-chevron-down"></i>
                 </button>
-                <p class="mt-4 text-sm text-slate-600"><a href="/new-launch-condos/" class="underline hover:text-violet-700">Full list of Singapore new launch condos (2024&ndash;2027), with launch results and expected 2027 launches &rarr;</a></p>
-                <p class="mt-2 text-sm text-slate-600"><a href="/new-launch-condos/#gls" class="underline hover:text-violet-700">Government land sites (GLS) still to be sold: tender dates, size and estimated homes &rarr;</a></p>
+                <p class="mt-4 text-base text-slate-600"><a href="/new-launch-condos/" class="inline-flex min-h-12 items-center underline hover:text-violet-700">Full list of Singapore new launch condos (2024&ndash;2027), with launch results and expected 2027 launches &rarr;</a></p>
+                <p class="mt-2 text-base text-slate-600"><a href="/new-launch-condos/#gls" class="inline-flex min-h-12 items-center underline hover:text-violet-700">Government land sites (GLS) still to be sold: tender dates, size and estimated homes &rarr;</a></p>
+            </div>
+        </section>
+
+        <section aria-label="Ask about floor plans" class="mx-auto max-w-screen-2xl px-6 pb-16 sm:px-8">
+            <div class="rounded-3xl border border-slate-200 bg-white p-6 md:flex md:items-center md:justify-between md:gap-8 md:p-8">
+                <div class="max-w-xl">
+                    <h2 class="text-2xl font-bold tracking-tight text-slate-900 md:text-3xl">Floor plans and the balance unit chart</h2>
+                    <p class="mt-2 text-base text-slate-600">Ask Jack Leow about a project on this list. He sends what the developer has published, and says so when it is not out yet.</p>
+                </div>
+                <div class="mt-5 flex shrink-0 flex-col gap-3 md:mt-0">
+                    <a href="https://wa.me/6580621538?text=Hi%20Jack%2C%20please%20send%20the%20floor%20plans%20and%20balance%20unit%20chart%20for%20a%20project%20on%20your%20list%2C%20when%20available." target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 items-center justify-center gap-2 rounded-3xl bg-emerald-800 px-6 text-base font-semibold text-white hover:bg-emerald-900">Ask on WhatsApp</a>
+                    <button type="button" onclick="showContactModal()" class="inline-flex min-h-12 items-center justify-center rounded-3xl border border-slate-300 px-6 text-base font-semibold text-slate-800 hover:bg-slate-50">Use the contact form</button>
+                </div>
             </div>
         </section>
 
@@ -1805,7 +1860,7 @@
                 <p class="text-sm text-slate-600 mt-1">Jack offers free 30-min strategy calls for qualified buyers. You pay nothing — we're paid by the developer. Zero obligation.</p>
               </div>
               <a href="https://wa.me/6580621538" target="_blank"
-                 class="shrink-0 px-6 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-3xl flex items-center gap-x-2 transition text-sm whitespace-nowrap">
+                 class="inline-flex min-h-12 shrink-0 items-center gap-x-2 whitespace-nowrap rounded-3xl bg-emerald-800 px-6 py-3 text-base font-bold text-white transition hover:bg-emerald-900">
                 <i class="fa-brands fa-whatsapp text-lg"></i>
                 <span>Get my free 30-min check</span>
               </a>
@@ -1856,30 +1911,36 @@
   <!-- Name -->
   <div>
     <label class="block text-xs font-semibold mb-2 text-slate-600" for="name">Full Name *</label>
-    <input type="text" id="name" name="name" class="w-full border border-slate-300 focus:border-violet-500 rounded-2xl px-5 py-3.5 text-sm outline-none" required placeholder="Enter your full name" />
+    <input type="text" id="name" name="name" class="w-full border border-slate-300 focus:border-violet-500 rounded-2xl min-h-12 px-5 py-3.5 text-base outline-none" required placeholder="Enter your full name" />
   </div>
 
   <!-- Mobile No. -->
   <div class="mt-6">
     <label class="block text-xs font-semibold mb-2 text-slate-600" for="mobile">Mobile No. *</label>
-    <input type="tel" id="mobile" name="mobile" class="w-full border border-slate-300 focus:border-violet-500 rounded-2xl px-5 py-3.5 text-sm outline-none" required placeholder="e.g. 8123 4567" />
+    <input type="tel" id="mobile" name="mobile" class="w-full border border-slate-300 focus:border-violet-500 rounded-2xl min-h-12 px-5 py-3.5 text-base outline-none" required placeholder="e.g. 8123 4567" />
   </div>
 
-  <!-- Message with suggestions -->
+  <input type="hidden" name="project" id="contact-project" value="" />
+
+  <!-- Message (optional) -->
   <div class="mt-6">
-    <label class="block text-xs font-semibold mb-2 text-slate-600" for="message">Message *</label>
+    <label class="block text-base font-semibold mb-2 text-slate-600" for="message">Message</label>
     <textarea 
       id="message" 
       name="message" 
-      rows="6" 
-      required 
-      class="w-full border border-slate-300 focus:border-violet-500 rounded-3xl px-5 py-3.5 text-sm outline-none"
+      rows="4" 
+      class="w-full border border-slate-300 focus:border-violet-500 rounded-3xl min-h-12 px-5 py-3.5 text-base outline-none"
       placeholder="Example: I'm interested in Union Square Residences or Thomson Reserve. My budget is around $2.5M - $3M. Looking to buy for own stay / investment in 2026. Please advise on the best options."
     ></textarea>
-    <p class="text-sm text-slate-500 mt-1">Tip: Mention the project name, your budget, and whether you're buying for own stay or investment.</p>
+    <p class="mt-1 text-base text-slate-500">Optional. Name the project if you have one in mind.</p>
   </div>
 
-  <button type="submit" class="mt-8 w-full py-4 bg-violet-700 hover:bg-violet-800 transition text-white font-semibold rounded-3xl flex items-center justify-center gap-x-2 text-sm">
+  <label class="mt-6 flex min-h-12 items-start gap-3 text-base leading-snug text-slate-700">
+    <input type="checkbox" name="consent" value="yes" required class="mt-1 h-6 w-6 shrink-0 accent-emerald-800">
+    <span>I agree to be contacted by Jack Leow (PropNex) about this project, per the <a href="/privacy/" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-900 underline">Privacy Policy</a>.</span>
+  </label>
+
+  <button type="submit" class="mt-8 flex min-h-12 w-full items-center justify-center gap-x-2 rounded-3xl bg-violet-700 py-4 text-base font-semibold text-white transition hover:bg-violet-800">
     <span>Send Message</span>
   </button>
 </form>
@@ -1896,7 +1957,8 @@
                                     </div>
                                     <div>
                                         <div class="font-semibold">WhatsApp</div>
-                                        <a href="https://wa.me/6580621538" class="text-emerald-600 font-medium">+65 8062 1538</a>
+                                        <a href="tel:+6580621538" class="inline-flex min-h-12 items-center font-semibold text-emerald-800 underline">8062 1538</a>
+                                        <a href="mailto:sellingsgproperty@gmail.com" class="inline-flex min-h-12 items-center text-base text-slate-800 underline">sellingsgproperty@gmail.com</a>
                                         <div class="text-xs text-slate-500">Fast response</div>
                                     </div>
                                 </div>
@@ -1911,10 +1973,10 @@
 
     <!-- CONTACT MODAL (simple 3-field for free situation check) -->
     <div id="contact-modal" onclick="if (event.target.id === 'contact-modal') hideContactModal()" class="hidden fixed inset-0 bg-black/70 backdrop-blur-sm z-[100] flex items-center justify-center p-4">
-      <div onclick="event.stopImmediatePropagation()" class="bg-white w-full max-w-md rounded-3xl overflow-hidden shadow-2xl">
+      <div onclick="event.stopImmediatePropagation()" class="max-h-[85vh] w-full max-w-md overflow-y-auto rounded-3xl bg-white shadow-2xl">
         <div class="px-8 py-5 border-b flex items-center justify-between bg-slate-50">
           <div class="font-bold text-lg">Get my free situation check</div>
-          <button aria-label="Close" onclick="hideContactModal()" class="w-9 h-9 flex items-center justify-center text-slate-400 hover:text-slate-600">
+          <button aria-label="Close" onclick="hideContactModal()" class="flex h-12 w-12 items-center justify-center text-slate-400 hover:text-slate-600">
             <i class="fa-solid fa-times text-2xl"></i>
           </button>
         </div>
@@ -1936,30 +1998,41 @@
             <!-- Name -->
             <div>
               <label class="block text-xs font-semibold mb-2 text-slate-600" for="modal-name">Full Name *</label>
-              <input type="text" id="modal-name" name="name" class="w-full border border-slate-300 focus:border-violet-500 rounded-2xl px-5 py-3.5 text-sm outline-none" required placeholder="Enter your full name">
+              <input type="text" id="modal-name" name="name" class="w-full border border-slate-300 focus:border-violet-500 rounded-2xl min-h-12 px-5 py-3.5 text-base outline-none" required placeholder="Enter your full name">
             </div>
 
             <!-- Mobile No. -->
             <div class="mt-4">
               <label class="block text-xs font-semibold mb-2 text-slate-600" for="modal-mobile">Mobile No. *</label>
-              <input type="tel" id="modal-mobile" name="mobile" class="w-full border border-slate-300 focus:border-violet-500 rounded-2xl px-5 py-3.5 text-sm outline-none" required placeholder="e.g. 8123 4567">
+              <input type="tel" id="modal-mobile" name="mobile" class="w-full border border-slate-300 focus:border-violet-500 rounded-2xl min-h-12 px-5 py-3.5 text-base outline-none" required placeholder="e.g. 8123 4567">
             </div>
 
-            <!-- Message with suggestions -->
-            <div class="mt-4">
-              <label class="block text-xs font-semibold mb-2 text-slate-600" for="modal-message">Message *</label>
+            <input type="hidden" name="project" id="modal-project" value="">
+
+            <p class="mt-4 text-base text-slate-700">
+              <a href="tel:+6580621538" class="inline-flex min-h-12 items-center font-semibold text-emerald-800 underline underline-offset-4">8062 1538</a>
+              <span class="mx-1 text-slate-400" aria-hidden="true">·</span>
+              <a href="mailto:sellingsgproperty@gmail.com" class="inline-flex min-h-12 items-center font-medium text-slate-800 underline underline-offset-4">sellingsgproperty@gmail.com</a>
+            </p>
+
+            <!-- Message (optional) -->
+            <div class="mt-2">
+              <label class="mb-2 block text-base font-semibold text-slate-600" for="modal-message">Message</label>
               <textarea 
                 id="modal-message" 
                 name="message" 
-                rows="5" 
-                required 
-                class="w-full border border-slate-300 focus:border-violet-500 rounded-3xl px-5 py-3.5 text-sm outline-none"
-                placeholder="Example: I'm interested in Union Square Residences or Thomson Reserve. My budget is around $2.5M - $3M. Looking to buy for own stay / investment in 2026. Please advise on the best options."
+                rows="3" 
+                class="min-h-12 w-full rounded-3xl border border-slate-300 px-5 py-3.5 text-base outline-none focus:border-violet-500"
+                placeholder="Optional. Name the project if you have one in mind."
               ></textarea>
-              <p class="text-sm text-slate-500 mt-1">Tip: Mention the project name, your budget, and whether you're buying for own stay or investment.</p>
             </div>
 
-            <button type="submit" class="mt-6 w-full py-3.5 bg-violet-700 hover:bg-violet-800 transition text-white font-semibold rounded-3xl text-sm">
+            <label class="mt-4 flex min-h-12 items-start gap-3 text-base leading-snug text-slate-700">
+              <input type="checkbox" name="consent" value="yes" required class="mt-1 h-6 w-6 shrink-0 accent-emerald-800">
+              <span>I agree to be contacted by Jack Leow (PropNex) about this project, per the <a href="/privacy/" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-900 underline">Privacy Policy</a>.</span>
+            </label>
+
+            <button type="submit" class="mt-6 min-h-12 w-full rounded-3xl bg-violet-700 py-3.5 text-base font-semibold text-white transition hover:bg-violet-800">
               Send Message
             </button>
           </form>
@@ -1972,7 +2045,7 @@
       <div onclick="event.stopImmediatePropagation()" class="bg-white w-full max-w-2xl max-h-[85vh] rounded-3xl overflow-hidden shadow-2xl flex flex-col">
         <div class="px-6 py-4 border-b flex items-center justify-between bg-slate-50 flex-shrink-0">
           <div id="legal-modal-title" class="font-bold text-lg"></div>
-          <button aria-label="Close" onclick="hideLegalPopup()" class="w-9 h-9 flex items-center justify-center text-slate-400 hover:text-slate-600">
+          <button aria-label="Close" onclick="hideLegalPopup()" class="flex h-12 w-12 items-center justify-center text-slate-400 hover:text-slate-600">
             <i class="fa-solid fa-times text-2xl"></i>
           </button>
         </div>
@@ -3434,17 +3507,17 @@ function toggleAmortization(){
             
             <div class="px-8 py-5 border-b flex items-center justify-between bg-slate-50">
                 <div id="modal-header-content" class="flex items-center gap-x-4"></div>
-                <button aria-label="Close" onclick="hideProjectModal()" class="w-9 h-9 flex items-center justify-center text-slate-400 hover:text-slate-600">
+                <button aria-label="Close" onclick="hideProjectModal()" class="flex h-12 w-12 items-center justify-center text-slate-400 hover:text-slate-600">
                     <i class="fa-solid fa-times text-2xl"></i>
                 </button>
             </div>
             
             <div id="project-tab-bar" class="px-8 pt-4 border-b flex overflow-x-auto">
-                <div onclick="switchProjectTab(0)" class="project-tab active px-5 py-3 text-sm font-medium cursor-pointer whitespace-nowrap" data-tab="0">Overview</div>
-                <div onclick="switchProjectTab(1)" class="project-tab px-5 py-3 text-sm font-medium cursor-pointer whitespace-nowrap" data-tab="1">Unit Mix &amp; Pricing</div>
-                <div onclick="switchProjectTab(2)" class="project-tab px-5 py-3 text-sm font-medium cursor-pointer whitespace-nowrap" data-tab="2">Site Plan &amp; Location</div>
-                <div onclick="switchProjectTab(3)" class="project-tab px-5 py-3 text-sm font-medium cursor-pointer whitespace-nowrap" data-tab="3">Amenities</div>
-                <div onclick="switchProjectTab(4)" class="project-tab px-5 py-3 text-sm font-medium cursor-pointer whitespace-nowrap" data-tab="4">Developers</div>
+                <div onclick="switchProjectTab(0)" class="project-tab active inline-flex min-h-12 items-center whitespace-nowrap px-5 text-base font-medium cursor-pointer" data-tab="0">Overview</div>
+                <div onclick="switchProjectTab(1)" class="project-tab inline-flex min-h-12 items-center whitespace-nowrap px-5 text-base font-medium cursor-pointer" data-tab="1">Unit Mix &amp; Pricing</div>
+                <div onclick="switchProjectTab(2)" class="project-tab inline-flex min-h-12 items-center whitespace-nowrap px-5 text-base font-medium cursor-pointer" data-tab="2">Site Plan &amp; Location</div>
+                <div onclick="switchProjectTab(3)" class="project-tab inline-flex min-h-12 items-center whitespace-nowrap px-5 text-base font-medium cursor-pointer" data-tab="3">Amenities</div>
+                <div onclick="switchProjectTab(4)" class="project-tab inline-flex min-h-12 items-center whitespace-nowrap px-5 text-base font-medium cursor-pointer" data-tab="4">Developers</div>
             </div>
             
             <div id="modal-tab-content" class="flex-1 overflow-auto p-8 text-sm">
@@ -3454,7 +3527,7 @@ function toggleAmortization(){
             <div class="border-t px-8 py-5 bg-white flex flex-col sm:flex-row items-center gap-3 justify-between">
                 <div class="text-xs text-slate-500">The information is for general guidance only. Please seek professional advice before committing.</div>
                 <div class="flex gap-x-3 w-full sm:w-auto">
-                    <a href="https://wa.me/6580621538" target="_blank" rel="noopener noreferrer" onclick="hideProjectModal()" class="flex-1 sm:flex-none px-8 py-3 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold rounded-3xl flex items-center justify-center gap-x-2 transition">
+                    <a href="https://wa.me/6580621538" target="_blank" rel="noopener noreferrer" onclick="hideProjectModal()" class="flex min-h-12 flex-1 items-center justify-center gap-x-2 rounded-3xl bg-emerald-800 px-8 py-3 text-base font-semibold text-white transition hover:bg-emerald-900 sm:flex-none">
                         <i class="fa-brands fa-whatsapp"></i> 
                         <span>find out more</span>
                     </a>
@@ -3463,14 +3536,17 @@ function toggleAmortization(){
         </div>
     </div>
 
-        <script src="/assets/app.js?v=5d7a9ae7"></script>
+        <script src="/assets/app.js?v=f86fa95f"></script>
 <footer class="bg-white border-t py-10 text-xs text-slate-600">
         <div class="max-w-screen-2xl mx-auto px-8">
+            <p class="mb-4 text-base font-medium leading-relaxed text-slate-800">
+                Jack Leow · <a href="tel:+6580621538" class="inline-flex min-h-12 items-center underline">8062 1538</a> · CEA Reg. No. <a href="https://eservices.cea.gov.sg/aceas/public-register/sales/1/?registrationNumber=R074023I" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 items-center underline">R074023I</a> · PropNex Realty Pte Ltd (L3008022J)
+            </p>
             <div class="max-w-6xl space-y-3 leading-relaxed">
-                <p>sellingsgproperty.com is an educational and branding platform operated by CEA-licensed salespersons of PropNex Realty Pte Ltd. Our individual CEA registration details can be found on the <a href="#" onclick="if(typeof showPage==='function'){showPage('about');}return false;" class="underline hover:text-slate-800">About Us page</a>.</p>
+                <p>sellingsgproperty.com is an educational and branding platform operated by CEA-licensed salespersons of PropNex Realty Pte Ltd. Our individual CEA registration details can be found on the <a href="/about/" data-page="about" class="underline hover:text-slate-800">About Us page</a>.</p>
                 <p>All property-related enquiries are handled by CEA-licensed salespersons registered with PropNex Realty Pte Ltd. Advertising and promotional activities for sellingsgproperty.com, including Google Ads, are managed at the team level under PropNex Realty Pte Ltd.</p>
                 <p>This site is not the official website of any property developer and does not represent itself as an exclusive sales portal.</p>
-                <p>The information on this site is for general guidance only. We do not guarantee its accuracy or suitability and are not liable for any loss arising from reliance on this content. Please seek professional advice before acting. <span onclick="showLegalPopup('terms')" class="underline cursor-pointer hover:text-slate-800">T&amp;C</span> and <span onclick="showLegalPopup('privacy')" class="underline cursor-pointer hover:text-slate-800">Privacy Policy</span> apply.</p>
+                <p>The information on this site is for general guidance only. We do not guarantee its accuracy or suitability and are not liable for any loss arising from reliance on this content. Please seek professional advice before acting. <span onclick="showLegalPopup('terms')" class="underline cursor-pointer hover:text-slate-800">T&amp;C</span> and <a href="/privacy/" class="underline hover:text-slate-800">Privacy Policy</a> apply.</p>
             </div>
             <div class="mt-6 pt-4 border-t border-slate-100 text-center text-[10px] text-slate-500">
                 © 2026 sellingsgproperty.com · Singapore
@@ -3478,13 +3554,6 @@ function toggleAmortization(){
         </div>
     </footer>
 
-    <!-- Sticky WhatsApp floating button (bottom right, always visible on scroll) -->
-    <a href="https://wa.me/6580621538" target="_blank" rel="noopener noreferrer"
-      class="fixed bottom-6 right-6 z-[9999] flex h-14 w-14 items-center justify-center rounded-full bg-emerald-600 text-white shadow-xl transition-all hover:bg-emerald-700 hover:scale-110 active:scale-95 focus:outline-none focus:ring-2 focus:ring-emerald-400 focus:ring-offset-2"
-      aria-label="Chat with Jack on WhatsApp"
-      title="Chat with Jack on WhatsApp">
-      <i class="fa-brands fa-whatsapp text-2xl"></i>
-    </a>
 
   <!-- ===== ARTICLE SCHEMA (all 26 articles - updated for SEO/AEO) ===== -->
   <!-- Moved here from <head> to reduce render-blocking/head size for better mobile performance (FCP etc) while preserving full SEO/AEO value. -->
@@ -3524,5 +3593,10 @@ function toggleAmortization(){
     ]
   }
   </script>
+    </div>
+    <a id="wa-dock" href="https://wa.me/6580621538" target="_blank" rel="noopener noreferrer" class="flex min-h-12 shrink-0 items-center justify-center gap-3 bg-emerald-800 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 text-base font-semibold text-white hover:bg-emerald-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-emerald-800" aria-label="WhatsApp Jack Leow on 8062 1538">
+      <i class="fa-brands fa-whatsapp text-2xl" aria-hidden="true"></i>
+      <span>WhatsApp Jack · 8062 1538</span>
+    </a>
 </body>
 </html>

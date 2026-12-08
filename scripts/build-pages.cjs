@@ -923,7 +923,7 @@ function sitemap() {
   // scripts/refresh-news.py. Do not keep stale /news/<id>/ blocks: the old
   // comment strip froze deleted stories in the sitemap and dropped the markers.
   const keep = [...old.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(m => m[1])
-    .filter(u => !/\/insights|\/project\/|\/new-launch-condos|\/land-sites\/|\/condo-analysis|\/news\/[^<]+/.test(u))
+    .filter(u => !/\/insights|\/project\/|\/new-launch-condos|\/land-sites\/|\/condo-analysis|\/news\/[^<]+|\/privacy\//.test(u))
     .map(u => u.replace(/<loc>(https:\/\/www\.sellingsgproperty\.com\/(?:about|contact|mortgage-calculator|news|undervalued-pty|hdb-resale-timeline|deep-analysis\/arina-east-residences))<\/loc>/, '<loc>$1/</loc>'))
     .map(u => `  <url>${u.trim().replace(/\s*\n\s*/g, '\n    ').replace(/^/, '\n    ')}\n  </url>`);
   const entry = (loc, lastmod, pr) => `  <url>\n    <loc>${SITE}${loc}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${pr}</priority>\n  </url>`;
@@ -952,7 +952,7 @@ function sitemap() {
     }
   }
   if (!inserted) withNews.push(newsBlock);
-  const add = [entry('/new-launch-condos/', AS_OF, '0.9'), entry('/condo-analysis/', AS_OF, '0.8'), entry('/insights/', AS_OF, '0.8')]
+  const add = [entry('/new-launch-condos/', AS_OF, '0.9'), entry('/condo-analysis/', AS_OF, '0.8'), entry('/insights/', AS_OF, '0.8'), entry('/privacy/', '2026-06-07', '0.3')]
     .concat(projects.map(p => entry(projectPath(p), projectLastmod(p), isUpcoming(p) || p.year === '2026' ? '0.8' : '0.6')))
     .concat(landSites.map(g => entry(landPath(g), contentDate(`land-sites/${g.slug}/index.html`, AS_OF), '0.6')))
     .concat([...CA.files].filter(([, f]) => caIndexable(f)).map(([id]) => entry(caPath(id), contentDate(`condo-analysis/${id}/index.html`, AS_OF), '0.7')))

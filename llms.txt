@@ -6,6 +6,7 @@ SellingSgProperty is an educational and property advisory platform operated by C
 
 - Agent: Jack Leow, CEA Registration R074023I, PropNex Realty Pte Ltd
 - Website: https://www.sellingsgproperty.com/
+- Privacy policy: https://www.sellingsgproperty.com/privacy/
 
 ## Tools
 

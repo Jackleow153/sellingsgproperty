@@ -207,6 +207,30 @@
         }
         function projectUrl(project) { return `/project/${projectSlug(project)}/` }
 
+        // Floor-plan sketches that exist in data/floorplans.json. Keys are project slugs
+        // (thomson-reserve and coastal-cabana use the sketch file's slug, not the page slug).
+        // 8@BT and anything not in this set has no published plan here, so the card says "when available".
+        const PLANS_ON_SITE = new Set(['union-square-residences','aurea','the-collective-at-one-sophia','the-orie','meyer-blue','kassia','parktown-residence','sora','norwood-grand','springleaf-residence','coastal-cabana','narra-residences','newport-residences','river-modern','pinery-residences','vela-bay','hudson-place-residences','lentor-gardens-residences','sophia-meadow','thomson-reserve','dunearn-house','lucerne-grand','amberwood-at-holland'])
+        function plansReady(project) {
+            const slug = projectSlug(project)
+            if (PLANS_ON_SITE.has(slug)) return true
+            if (slug === 'thomson-reserve-condo' && PLANS_ON_SITE.has('thomson-reserve')) return true
+            if (slug === 'coastal-cabana-ec' && PLANS_ON_SITE.has('coastal-cabana')) return true
+            return false
+        }
+        function plansCtaLabel(project) {
+            const base = 'Download Floor Plans & Balance Unit Chart'
+            return plansReady(project) ? base : base + ', when available'
+        }
+        function plansAskText(project) {
+            return plansReady(project)
+                ? `Hi Jack, please send the floor plans and balance unit chart for ${project.name}.`
+                : `Hi Jack, please send the floor plans and balance unit chart for ${project.name}, when available.`
+        }
+        function htmlEscape(s) {
+            return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+        }
+
         // Render Projects
         function renderProjects(filteredProjects) {
             const grid = document.getElementById('projects-grid')
@@ -247,7 +271,7 @@
                         <div class="p-5">
                             <div class="flex items-start justify-between">
                                 <div>
-                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="${projectUrl(project)}" class="hover:text-violet-700">${project.name}</a></h3>
+                                    <h3 class="font-semibold text-xl tracking-tight text-slate-900"><a href="${projectUrl(project)}" class="hover:text-violet-700 inline-flex min-h-12 items-center">${project.name}</a></h3>
                                     <div class="flex items-center text-xs text-slate-500 mt-0.5">
                                         <i class="fa-solid fa-map-marker-alt mr-1.5 text-violet-400"></i>
                                         <span>${project.location.split(',')[0]}</span>
@@ -261,13 +285,16 @@
 
                             </div>
                             
-                            <div class="flex flex-wrap items-center justify-between gap-2 mt-4 text-xs">
-                                <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">${dateChip}</div>
-                                <div class="flex flex-wrap items-center gap-2">
-                                    ${({31: ['https://the-one-chuan-grove.sg/', 'One Chuan Grove guide'], 37: ['https://chencharuyishun.sg/', 'Chencharu guide'], 39: ['https://hougangcentral.sg/', 'Hougang Central guide']})[project.id] ? `<a href="${({31: 'https://the-one-chuan-grove.sg/', 37: 'https://chencharuyishun.sg/', 39: 'https://hougangcentral.sg/'})[project.id]}" target="_blank" rel="noopener noreferrer" class="px-5 py-1.5 text-xs font-semibold bg-violet-700 text-white rounded-2xl">${({31: 'One Chuan Grove guide', 37: 'Chencharu guide', 39: 'Hougang Central guide'})[project.id]}</a>` : ''}
-                                    <a href="${projectUrl(project)}" class="px-5 py-1.5 text-xs font-semibold border border-violet-700 text-violet-700 hover:bg-violet-700 hover:text-white rounded-2xl transition whitespace-nowrap" aria-label="View details of ${project.name}">
-                                        View Details
-                                    </a>
+                            <div class="mt-4 flex flex-col gap-2">
+                                <a href="https://wa.me/6580621538?text=${encodeURIComponent(plansAskText(project))}" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-emerald-800 px-3 py-2 text-center text-sm font-semibold leading-snug text-white transition hover:bg-emerald-900" aria-label="${htmlEscape(plansCtaLabel(project) + ' for ' + project.name)}">${htmlEscape(plansCtaLabel(project))}</a>
+                                <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                                    <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">${dateChip}</div>
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        ${({31: ['https://the-one-chuan-grove.sg/', 'One Chuan Grove guide'], 37: ['https://chencharuyishun.sg/', 'Chencharu guide'], 39: ['https://hougangcentral.sg/', 'Hougang Central guide']})[project.id] ? `<a href="${({31: 'https://the-one-chuan-grove.sg/', 37: 'https://chencharuyishun.sg/', 39: 'https://hougangcentral.sg/'})[project.id]}" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 items-center rounded-2xl bg-violet-700 px-4 text-sm font-semibold text-white">${({31: 'One Chuan Grove guide', 37: 'Chencharu guide', 39: 'Hougang Central guide'})[project.id]}</a>` : ''}
+                                        <a href="${projectUrl(project)}" class="inline-flex min-h-12 items-center whitespace-nowrap rounded-2xl border border-violet-700 px-4 text-sm font-semibold text-violet-700 transition hover:bg-violet-700 hover:text-white" aria-label="View details of ${htmlEscape(project.name)}">
+                                            View Details
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -353,7 +380,7 @@
                             <div class="text-xs text-slate-600 mt-2">${g.areaHa} ha · plot ratio ${g.gpr} · ${g.unitsNote ? g.unitsNote + ' ' : '~'}${g.units.toLocaleString('en-US')} homes</div>
                             <div class="flex flex-wrap items-center justify-between gap-2 mt-4 text-xs">
                                 <div class="px-2.5 py-px bg-slate-100 text-slate-600 rounded text-[10px]">${g.use}</div>
-                                <a href="/land-sites/${g.slug}/" class="px-5 py-1.5 text-xs font-semibold border border-violet-700 text-violet-700 hover:bg-violet-700 hover:text-white rounded-2xl transition whitespace-nowrap" aria-label="Land site details: ${g.name}">Site details</a>
+                                <a href="/land-sites/${g.slug}/" class="inline-flex min-h-12 items-center whitespace-nowrap rounded-2xl border border-violet-700 px-4 text-sm font-semibold text-violet-700 transition hover:bg-violet-700 hover:text-white" aria-label="Land site details: ${g.name}">Site details</a>
                             </div>
                         </div>
                     </div>`).join('')
@@ -442,7 +469,7 @@
                 if (nav.id === `nav-${page}` || (page === 'contact' && nav.id === 'nav-situation') || (page === 'mortgage-calculator' && nav.id === 'nav-mortgage')) nav.classList.add('nav-active')
             })
             
-            window.scrollTo({ top: 0, behavior: 'smooth' })
+            pageScroller().scrollTo({ top: 0, behavior: 'smooth' })
 
             if (page === 'home') {
                 // no FAQPage schema for blog posts (or home, for consistency)
@@ -737,7 +764,7 @@
         
         function enquireNow() {
             hideProjectModal()
-            setTimeout(() => showContactModal(currentProject ? currentProject.name : null), 300)
+            setTimeout(() => showContactModal(currentProject ? currentProject.name : null, currentProject ? plansAskText(currentProject) : null), 300)
         }
         
         function arrangeViewing() {
@@ -750,11 +777,21 @@
             }, 300)
         }
         
-        function showContactModal(preSelectedProject = null) {
+        function showContactModal(preSelectedProject = null, suggestedMessage = null) {
             const modal = document.getElementById('contact-modal')
             modal.classList.remove('hidden')
             modal.classList.add('flex')
-            // preSelectedProject ignored in simplified 3-field form
+            const projectInput = document.getElementById('modal-project')
+            const message = document.getElementById('modal-message')
+            const name = preSelectedProject || ''
+            if (projectInput) projectInput.value = name
+            if (message && !message.value && (suggestedMessage || name)) {
+                message.value = suggestedMessage || `Please contact me about ${name}.`
+            }
+            const consent = modal.querySelector('input[name="consent"]')
+            if (consent) consent.checked = false
+            const first = document.getElementById('modal-name')
+            if (first) first.focus()
         }
         
         function hideContactModal() {
@@ -1005,7 +1042,7 @@
             .catch(() => {
                 btn.innerHTML = `Send Message`
                 btn.disabled = false
-                alert("Thanks! Please WhatsApp +65 8062 1538 with your details.")
+                alert("That did not send. WhatsApp Jack on 8062 1538, or check the consent box and try again.")
             })
         }
         
@@ -1068,7 +1105,7 @@
                 // Fallback if the Netlify Function failed (e.g. missing RESEND_API_KEY)
                 btn.innerHTML = `Send Message`
                 btn.disabled = false
-                alert("Thanks! Please WhatsApp +65 8062 1538 with your details.")
+                alert("That did not send. WhatsApp Jack on 8062 1538, or check the consent box and try again.")
             })
         }
         
@@ -1090,7 +1127,7 @@
                 const details = document.createElement('details')
                 details.className = `faq-item border border-slate-200 rounded-2xl mb-3 overflow-hidden ${index === 0 ? '' : ''}`
                 details.innerHTML = `
-                    <summary class="flex items-center justify-between p-4 font-semibold text-slate-800 hover:bg-slate-50 transition cursor-pointer">
+                    <summary class="flex min-h-12 items-center justify-between p-4 font-semibold text-slate-800 hover:bg-slate-50 transition cursor-pointer">
                         <span>${item.q}</span>
                         <i class="fa-solid fa-plus faq-icon text-violet-600 text-sm"></i>
                     </summary>
@@ -1222,6 +1259,15 @@
                 
                 console.log('%c[sellingsgproperty] Updated website with projects initialized.', 'color:#64748b')
 
+                // Analytics loads on the first window scroll. The page scrolls inside #page-scroll, so forward one scroll event.
+                const pageScroll = document.getElementById('page-scroll')
+                if (pageScroll) {
+                    pageScroll.addEventListener('scroll', function loadAnalyticsOnScroll() {
+                        window.dispatchEvent(new Event('scroll'))
+                        pageScroll.removeEventListener('scroll', loadAnalyticsOnScroll)
+                    }, { passive: true })
+                }
+
                 initBlogPagination();
 
                 // Handle deep links to articles (e.g. /insights/hdb-phantom-fear or #insights/...) 
@@ -1256,6 +1302,20 @@ const ARTICLES = {"post-hdb-phantom-fear":{"title":"HDB Upgraders: Are You Trapp
 
 // ===== ARTICLE PAGE (separate full page, not modal) =====
 let currentArticleId = null;
+
+function pageScroller() {
+  return document.getElementById('page-scroll') || document.scrollingElement || document.documentElement;
+}
+function bindArticleScroll() {
+  const el = document.getElementById('page-scroll');
+  if (el) el.addEventListener('scroll', updateArticleProgress, { passive: true });
+  else window.addEventListener('scroll', updateArticleProgress, { passive: true });
+}
+function unbindArticleScroll() {
+  const el = document.getElementById('page-scroll');
+  if (el) el.removeEventListener('scroll', updateArticleProgress);
+  window.removeEventListener('scroll', updateArticleProgress);
+}
 
 function showArticle(id, pushHistory = true) {
   // Every article is a real, crawlable page at /insights/<slug> (built by scripts/build-pages.cjs)
@@ -1329,10 +1389,10 @@ function showArticle(id, pushHistory = true) {
   if (prog) prog.style.width = '0%';
 
   // Scroll to top of page
-  window.scrollTo({ top: 0, behavior: 'instant' });
+  pageScroller().scrollTo({ top: 0, behavior: 'instant' });
 
-  // Attach window scroll listener for progress (only while article is visible)
-  window.addEventListener('scroll', updateArticleProgress, { passive: true });
+  // Progress follows the page scroller (only while the article is visible)
+  bindArticleScroll();
 
   if (pushHistory) {
     history.pushState({ type: 'article', id: id }, '', getCleanPath(id));
@@ -1344,11 +1404,9 @@ function updateArticleProgress() {
   const articlePage = document.getElementById('page-article');
   if (!prog || !articlePage || !articlePage.classList.contains('active')) return;
 
-  const scrollTop = window.scrollY || document.documentElement.scrollTop;
-  const docHeight = Math.max(
-    document.body.scrollHeight,
-    document.documentElement.scrollHeight
-  ) - window.innerHeight;
+  const scroller = pageScroller();
+  const scrollTop = scroller.scrollTop || 0;
+  const docHeight = scroller.scrollHeight - scroller.clientHeight;
 
   if (docHeight <= 0) return;
   const pct = Math.min(100, Math.max(0, (scrollTop / docHeight) * 100));
@@ -1359,7 +1417,7 @@ function cleanupArticleView() {
   const prog = document.getElementById('article-read-progress');
   if (prog) prog.style.width = '0%';
 
-  window.removeEventListener('scroll', updateArticleProgress);
+  unbindArticleScroll();
 
   // Restore base meta for listings / home (SEO consistency)
   setBaseMeta();
