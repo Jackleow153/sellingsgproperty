@@ -176,6 +176,7 @@ META3 = {'telok-blangah-road-site': ('telok-blangah-road-gls', 745), 'dorset-gar
 
 def _dorset_view(o):
     """Jack Leow's view from his Dorset Gardens video (9 Dec 2026). The buy-at and walk-away prices stay the standard's."""
+    o['asOf'] = '9 Dec 2026'   # content last changed 9 Dec 2026 (other analyses keep the global AS_OF)
     o['verdict']['line'] += (' Below about $2,700 psf for a 3-bed (about $2.57M for 950 sq ft) it is a strong buy. If the new lease matters little to you, '
                              'a Piccadilly Grand resale next door gives a bigger 3-bed linked to the MRT for about the same money (a 1,087 sq ft 3-bed sold '
                              'for about $2.74M in the last 6 months, URA).')

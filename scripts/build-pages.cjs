@@ -744,8 +744,9 @@ function caPage(id) {
   const bc = home ? [['/', 'Home'], ['/condo-analysis/', 'Condo Analysis']] : [['/', 'Home'], ['/condo-analysis/', 'Condo Analysis'], [caPath(id), name]];
   // Thin or duplicate files point search engines at the fuller page.
   const canonical = home || caIndexable(f) ? url : f.kind === 'study' ? SITE + '/insights/integrated-mall-condo-returns-2026/' : SITE + projectPath(f.p);
+  const caMod = !home && CA.std[id] && CA.std[id].asOf ? isoDate(CA.std[id].asOf) : AS_OF;   // same date as the sitemap lastmod
   const schema = [
-    { '@context': 'https://schema.org', '@type': 'WebPage', '@id': url + '#webpage', url, name: meta.title, description: meta.desc, dateModified: AS_OF, inLanguage: 'en-SG', isPartOf: { '@type': 'WebSite', name: 'SellingSgProperty', url: SITE + '/' }, author: PERSON },
+    { '@context': 'https://schema.org', '@type': 'WebPage', '@id': url + '#webpage', url, name: meta.title, description: meta.desc, dateModified: caMod > AS_OF ? caMod : AS_OF, inLanguage: 'en-SG', isPartOf: { '@type': 'WebSite', name: 'SellingSgProperty', url: SITE + '/' }, author: PERSON },
     crumbSchema(bc),
   ];
   const body = `<div class="wrap">${crumbs(bc)}</div>\n${markup}\n<script src="/assets/condo-analysis.js?v=${CA.jsV}"></script>`;
