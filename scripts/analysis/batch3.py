@@ -59,9 +59,9 @@ P['dorset-gardens'] = dict(
  expected=(2600, 2800), expected_note='EdgeProp reports prices from about $2,500 psf; CBRE expects an average of $2,700 to $2,800 psf (Oct 2025). We test $2,600 to $2,800.',
  exp_word='tested', sizes=SIZES_RCR, sizes_note=SIZES_NOTE, bull_add=0.0,
  bull_why='No new Confirmed catalyst near the site: Farrer Park MRT has been open since 2003, so the bull case equals the base case.',
- years=5, buy_year=2027, timeline="Buy at the launch, targeted for the first half of 2027 (99.co). No completion date is published; we assume TOP around 2030 or 2031. Seller's Stamp Duty applies for 4 years, so we look at a sale in 2032 (5 years).",
+ years=5, buy_year=2027, timeline="Buy at the launch, targeted for the first half of 2027 (UOL, 12 Aug 2026). No completion date is published; we assume TOP around 2030 or 2031. Seller's Stamp Duty applies for 4 years, so we look at a sale in 2032 (5 years).",
  towns=['Kallang/Whampoa', 'Toa Payoh'],
- who='Most buyers at resale will be HDB upgraders from Kallang/Whampoa and Toa Payoh, city workers who want a short commute, and families for Farrer Park Primary School about 100 m away.',
+ who='Most buyers at resale will be HDB upgraders from Kallang/Whampoa and Toa Payoh, city workers who want a short commute, and families for Farrer Park Primary School about 100 m away. The 1,843 Prime Location HDB flats next door (Farrer Park Fields and Farrer Park Arena) carry a 10-year minimum occupation period, so their owners are unlikely to be buyers by 2032.',
  district=[['10-year price trend', 'URA non-landed index about 4.7% a year islandwide. Older 99-year condos nearby with a 4-year record: Kentish Green 4.4% a year (URA caveats).', 'C', 'caveats'],
            ['New vs older resale gap', 'Tested $2,600 to $2,800 psf against Piccadilly Grand (completed 2025) at $2,386 and Uptown @ Farrer (2021) at $1,958 before the 5% area adjustment.', 'C', 'caveats'],
            ['Volume and liquidity', 'At least 25 resale condos within 1 km, mostly small freehold blocks; 152 resales in the past 12 months. How fast units sell: Not available yet.', 'C', 'caveats'],
@@ -69,25 +69,29 @@ P['dorset-gardens'] = dict(
            ['Supply risk', 'Several city-fringe launches within 1 to 3 km (Sophia Meadow, The Collective at One Sophia, the Newton and Peck Hay Road sites), but few large 99-year condos right next to it.', 'C', 'caveats']],
  district_summary='Farrer Park is a mature city-fringe area of small freehold blocks, with very few large new 99-year condos.',
  district_line='This district is mature: little large-condo supply right here, though several city-fringe launches within 3 km compete for the same buyers.',
- plan=[['Farrer Park MRT (North East Line)', 'About 300 m', 'Open since 2003', 'Direct line to the city and Punggol; already in prices', 'Confirmed', 'lta_nel'],
+ plan=[['Farrer Park MRT (North East Line)', 'About 450 m on foot (5 to 6 minutes); about 300 m in a straight line', 'Open since 2003', 'Direct line to the city and Punggol; already in prices', 'Confirmed', 'lta_nel'],
        ['Master Plan 2025 (gazetted 1 Dec 2025)', 'Islandwide', 'In force', 'Keeps the area residential and mixed-use', 'Confirmed', 'mp']],
  plan_line='No major transformation is planned near this site. Any growth has to come from the location itself and the wider market.',
  score=[['Location', 8, 'City fringe next to Farrer Park MRT, Little India and Farrer Park Primary School (about 94 m, OneMap).'],
         ['Entry price', None, 'entry'], ['Exit plan', None, 'exit'],
         ['Nearby food', 8, 'Little India and the Tekka area about 0.6 km away (Little India MRT 615 m, OneMap). Hawker centres within a 5-minute walk: Not checked yet.'],
-        ['MRT proximity', 9, 'Farrer Park MRT about 302 m in a straight line (OneMap): about a 4-minute walk.']],
- pros=['Farrer Park MRT about 300 m away', 'Farrer Park Primary School about 100 m away', 'Close to the city and Little India', 'Few large new 99-year condos nearby'],
- cons=['Several city-fringe launches compete for the same buyers', 'Small site; fewer facilities than larger condos', 'Busy, older surroundings', 'No published unit mix yet'],
- compare=[['Piccadilly Grand', '$2,386 resale', 'Launched 2022, completed 2025', 'About 340 m', 'URA median, past 12 months'], ['Sophia Meadow', '$2,802', 'Aug 2026', 'About 1.2 km', '103-year lease']],
+        ['MRT proximity', 9, 'Farrer Park MRT about 302 m in a straight line (OneMap) and about 450 m on foot: a 5- to 6-minute walk (walked by Jack Leow, 9 Dec 2026). No direct link, unlike Piccadilly Grand. Little India (Downtown Line) is one stop away and Dhoby Ghaut two.']],
+ pros=['Farrer Park MRT about 450 m on foot (5 to 6 minutes)', 'Farrer Park Primary School about 100 m away', 'Close to the city and Little India', 'Few large new 99-year condos nearby'],
+ cons=['Several city-fringe launches compete for the same buyers', 'Small site; fewer facilities than larger condos', 'Busy, older surroundings; Little India is crowded at weekends', 'No direct MRT link, unlike Piccadilly Grand next door; the North East Line is the only line until you change', 'No published unit mix yet'],
+ compare=[['Piccadilly Grand', '$2,386 resale', 'Launched 2022 at $2,150, completed 2025', 'About 340 m', 'URA median, past 12 months; linked to Farrer Park MRT'], ['Sophia Meadow', '$2,802', 'Aug 2026', 'About 1.2 km', '103-year lease']],
  facts=[['Land price', '$524.3M, about $1,338 psf ppr', 'C', 'ura_dg', 'Oct 2025'], ['Bids', '9; lowest about $1,123 psf ppr', 'C', 'edgeprop_dg', '9 Oct 2025'],
-        ['Developer', 'UOL 60%, Singapore Land 20%, Kheng Leong 20% (United Venture Development (2022) Pte Ltd)', 'C', 'ura_dg', 'Oct 2025'], ['Homes', 'About 425 to 428 (sources differ)', 'R', 'edgeprop_dg', 'Oct 2025'],
-        ['Tenure', '99 years', 'C', 'ura_dg', 'Oct 2025'], ['Launch', 'First half of 2027 (target)', 'R', '99_dg', '2026'],
+        ['Developer', 'UOL Group 80%, Kheng Leong 20% (UOL holds its 80% as UOL 60% and its subsidiary Singapore Land 20%; United Venture Development (2022) Pte Ltd)', 'C', 'uol_dg', '12 Aug 2026'], ['Homes', 'About 428, in two 28-storey towers', 'C', 'uol_dg', '12 Aug 2026'],
+        ['Tenure', '99 years', 'C', 'ura_dg', 'Oct 2025'], ['Launch', "First half of 2027 (developer's target)", 'C', 'uol_dg', '12 Aug 2026'],
+        ['Prime Location HDB flats next door', '1,843: Farrer Park Fields (1,274) and Farrer Park Arena (569, on Dorset Road), both launched in 2023; 10-year minimum occupation period', 'R', 'hdb_fpa', '9 Dec 2026'],
         ['Expected price', 'From about $2,500 psf (EdgeProp); average $2,700 to $2,800 (CBRE)', 'E', 'cbre_dg', 'Oct 2025'], ['Price list, unit mix', 'Not available yet', 'C', 'ura_dg', '25 Nov 2026']],
- faq_extra=[['Is Dorset Gardens a good investment?', None], ['When will the price list be out?', 'Not announced. A launch in the first half of 2027 is targeted (99.co). This analysis will be updated with the real prices and sizes.']],
+ faq_extra=[['Is Dorset Gardens a good investment?', None], ['When will the price list be out?', 'Not announced. UOL targets a launch in the first half of 2027 (results presentation, 12 Aug 2026). This analysis will be updated with the real prices and sizes.']],
  src_extra={'ura_dg': ['URA, tender award for the Dorset Road site', 'https://www.ura.gov.sg/corporate/media-room/media-releases/pr25-52'],
             'edgeprop_dg': ['EdgeProp, UOL, Singapore Land and Kheng Leong top nine bids for Dorset Road at $1,338 psf ppr, Oct 2025', 'https://www.edgeprop.sg/property-news/uol-group-and-singapore-land-group-top-nine-bids-dorsett-road-site-1338-psf-ppr-offer'],
             'cbre_dg': ['CBRE, commentary on the Dorset Road tender closing, Oct 2025', 'https://www.cbre.com.sg/press-releases/commentary-on-ura-tender-closing-at-dorset-road-residential-site'],
             '99_dg': ['99.co, Dorset Gardens project page', 'https://www.99.co/singapore/condos-apartments/dorset-gardens'],
+            'uol_dg': ['UOL Group, 1H2026 results presentation (SGX), 12 Aug 2026', 'https://www.uol.com.sg/wp-content/uploads/uol-financial-results/1H2026_Presentation.pdf'],
+            'hdb_fpa': ['HDB, Farrer Park Arena sales brochure (569 flats), May 2023; Farrer Park Fields 1,274 flats (99.co)', 'https://assets.hdb.gov.sg/residential/buying-a-flat/finding-a-flat/sales-brochure/23MAYBTO_pdf_selection/farrer_park_arena.pdf'],
+            'cdl_pg': ['CDL, 77% of units at Piccadilly Grand snapped up on launch weekend (315 of 407 at $2,150 psf), May 2022', 'https://cdl.com.sg/newsroom/77-of-units-at-piccadilly-grand-snapped-up-on-launch-weekend'],
             'lta_nel': ['LTA, North East Line', 'https://www.lta.gov.sg/content/ltagov/en/getting_around/public_transport/rail_network.html'],
             'mp': MP},
  confidence='Low')
@@ -168,3 +172,33 @@ P['impressions-at-dairy-farm'] = dict(
 
 META3 = {'telok-blangah-road-site': ('telok-blangah-road-gls', 745), 'dorset-gardens': ('dorset-gardens', 428),
          'dover-drive-site': ('dover-drive-gls', 625), 'impressions-at-dairy-farm': ('dairy-farm-walk-2026-gls-site', 480)}
+
+
+def _dorset_view(o):
+    """Jack Leow's view from his Dorset Gardens video (9 Dec 2026). The buy-at and walk-away prices stay the standard's."""
+    o['verdict']['line'] += (' Below about $2,700 psf for a 3-bed (about $2.57M for 950 sq ft) it is a strong buy. If the new lease matters little to you, '
+                             'a Piccadilly Grand resale next door gives a bigger 3-bed linked to the MRT for about the same money (a 1,087 sq ft 3-bed sold '
+                             'for about $2.74M in the last 6 months, URA).')
+    i = [r[0] for r in o['priceA']].index('Likely launch, from cost')
+    o['priceA'].insert(i, ['Lowest likely launch', 'about $2,610 to $2,720 psf', 'E', None,
+                           'Break-even plus a 15% to 20% margin, the low end of what developers aim for: roughly the lowest price they would want to launch at. '
+                           'Launches since 2023 averaged 27%, which points higher (next row).'])
+    o['priceDecide'] += (' Cross-checks (Jack Leow, 9 Dec 2026). Land anchor: The Orie in Toa Payoh paid $1,360 psf ppr for its land and launched at an average '
+                         '$2,704 psf in January 2025; this site cost $22 less, and two more years of costs and prices point to about $2,650 to $2,750. '
+                         'Age rule: Piccadilly Grand\'s 3-bed-size resales ($2,450, plus 5% for the old area rules, $2,573) plus $45 to $50 psf for each of '
+                         'the 5 to 6 years Dorset will be newer give about $2,800 to $2,870, a ceiling because Piccadilly is linked to the MRT and this site '
+                         'is not. Without Soleil @ Sinaran (completed 2011, in Novena, D11) the competitors\' average would be about $2,760.')
+    o['points'].insert(2, ['🔁', 'The resale next door', 'info',
+                           'Piccadilly Grand launched in May 2022 at an average $2,150 psf (CDL: 315 of 407 sold on the launch weekend) and obtained TOP in September 2025. '
+                           'Its resales over the last 6 months had a median of $2,386 psf (URA): about +11% in four and a half years, before costs. '
+                           'At $2,850 psf a Dorset 3-bed is about $2.71M for about 950 sq ft; a 1,087 sq ft Piccadilly 3-bed sold for about $2.74M. '
+                           'At $2,700 the Dorset 3-bed is about $2.57M, and the new lease is then clearly worth it.'])
+    i = [r[1] for r in o['rec']].index('Walk away')
+    o['rec'].insert(i, ['💡', 'Strong buy', 'A 3-bed at or below about $2,700 psf (about $2.57M): then Dorset beats the Piccadilly Grand resale next door on price as well as age.'])
+    o['rec'].append(['🔁', 'If you want space now', 'A Piccadilly Grand resale gets you a bigger 3-bed, linked to the MRT, for about the same money. If the new lease does not matter much to you, that is the better buy.'])
+    o['faq'].append(['Is Dorset Gardens better than a Piccadilly Grand resale?',
+                     'Only at the right price. At $2,850 psf a 3-bed is about $2.71M, about what a bigger 1,087 sq ft Piccadilly Grand 3-bed sold for (about $2.74M, URA), '
+                     'and Piccadilly is linked to Farrer Park MRT today. Below about $2,700 psf (about $2.57M) Dorset wins on price as well as a lease about 5 years newer.'])
+    return o
+
+POST3 = {'dorset-gardens': _dorset_view}
