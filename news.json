@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T19:52:21+08:00",
+  "updated": "2026-12-09T20:57:30+08:00",
   "sources": [
     "EdgeProp Singapore",
     "Stacked Homes",
@@ -289,18 +289,6 @@
       "sourceFeed": "google-news",
       "category": "Real estate",
       "path": "/news/n3a4efa83/",
-      "description": ""
-    },
-    {
-      "id": "nb18cf7d2",
-      "title": "Feb 2027 BTO launch to include second Mount Pleasant project, Bishan flats with shorter waiting times",
-      "date": "2026/11/05",
-      "image": "/news/images/placeholder.svg",
-      "sourceName": "The Straits Times",
-      "sourceNameZh": "海峡时报",
-      "sourceFeed": "google-news",
-      "category": "Real estate",
-      "path": "/news/nb18cf7d2/",
       "description": ""
     }
   ]
