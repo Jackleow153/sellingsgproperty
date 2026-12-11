@@ -8,7 +8,7 @@ from batch2 import P as P2, POST2
 from batch3 import P as P3, META3, HDB3, POST3
 from batch4_ec import P as P4, META4, HDB4
 from batch5_prime import P as P5, META5, HDB5
-from batch6_selling import P as P6, META6, HDB6
+from batch6_selling import P as P6, META6, HDB6, POST6
 from batch7_post import P as P7, META7
 from batch8_completed import P as P8, META8
 
@@ -96,7 +96,7 @@ if __name__ == '__main__':
     out = {pid: std_v2.build(pid, c) for pid, c in P.items()}
     for pid, c in P.items():   # link to Jack's single-project guide site, shown under the verdict
         if c.get('guide'): out[pid] = {'v': out[pid]['v'], 'guide': c['guide'], **{k: v for k, v in out[pid].items() if k != 'v'}}
-    for pid, fn in {**POST2, **POST3}.items(): out[pid] = fn(out[pid])   # Jack's own view on top of the standard (e.g. Dorset Gardens video, 9 Dec 2026)
+    for pid, fn in {**POST2, **POST3, **POST6}.items(): out[pid] = fn(out[pid])   # Jack's own view on top of the standard (e.g. Dorset Gardens video, 9 Dec 2026)
     for pid, c in P.items():   # sold-out post-launch condos (26 Nov 2026): the verdict is a check of the launch price, not advice to buy from the developer
         if not c.get('sold_out'): continue
         s = out[pid]; v = s['strip'][0][1]; walk = s['strip'][2][1]

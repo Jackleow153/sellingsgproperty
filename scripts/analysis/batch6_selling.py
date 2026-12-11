@@ -27,7 +27,7 @@ TOWNS = {'thomson-reserve': ['Bishan', 'Ang Mo Kio'], 'lucerne-grand': ['Jurong 
 HDB6 = {'Jurong East': {'4-room': (549444, 140), '5-room': (712500, 118)}, 'Jurong West': {'4-room': (534500, 592), '5-room': (635444, 460)},
         'Pasir Ris': {'4-room': (635000, 303), '5-room': (735000, 242)}}   # C: our medians, HDB resale records Nov 2025 to Oct 2026
 AS_OF_FILE = '10 Nov 2026'
-SALES_CHECKED = {'lucerne-grand': '2 Dec 2026'}   # sales re-checked after AS_OF_FILE (Stacked Homes / LiveFree caveat counts)
+SALES_CHECKED = {'lucerne-grand': '2 Dec 2026', 'amberwood-at-holland': '3 Dec 2026', 'one-marina-gardens': '3 Dec 2026'}   # sales re-checked after AS_OF_FILE (Stacked Homes / LiveFree caveat counts)
 
 
 def _num(t):
@@ -127,3 +127,71 @@ SELLING = list(NL['L'])   # 26 Nov 2026: every launched file, including those 95
 P, META6 = {}, {}
 for x in SELLING:
     P[x['id']], META6[x['id']] = make(x)
+
+
+def _gain_labels(o):
+    """Say which growth figure is before costs and which is after (11 Dec 2026)."""
+    for r in o['gain']['scen']: r[1] = r[1] + ' price growth, before costs'
+    o['strip'][3][2] = re.sub(r'\(([−-]?[\d.]+% a year)\)', r'(\1 after costs)', o['strip'][3][2])
+
+
+def _amberwood(o):
+    """Jack Leow's view from his Amberwood vs One Marina Gardens video (11 Dec 2026). Prices stay the standard's."""
+    o['asOf'] = '11 Dec 2026'
+    _gain_labels(o)
+    o['verdict']['line'] += (' Against One Marina Gardens at about the same $2.8M for a 3-bed, Amberwood is the buy: its 3-bed at about $2,996 psf is about '
+                             '$114 psf (about $105k on 925 sq ft) below the buy line.')
+    o['exit']['who'] = ("Amberwood has only 3- to 5-bedroom homes, so the buyer at resale is a family: HDB upgraders from Queenstown and Clementi, landed owners in "
+                        "District 10 who want to right-size, and parents who want Methodist Girls' School (primary, about 750 m). About 287 condo resales a year "
+                        "within 2 km give a real market to sell into.")
+    o['points'].insert(2, ['🏗️', 'The newest launches and land nearby', 'good',
+                           "Dunearn House, about 870 m away, launched in July 2026 at $3,140 psf, and Skye at Holland sold 99% on its launch day in October 2025 at "
+                           "$2,953. Amberwood at about $3,000 sits between the two, about $145 psf below Dunearn House. The next Holland Plain site cost Sim Lian "
+                           "$1,491 psf ppr in May 2026, 4% more than Amberwood's land, so the next launch here should cost more, not less."])
+    o['rec'].append(['🛏️', '4-bed', 'Buy at or below $3,200 psf (about $3.79M), walk away above $3,360. The current average is about $3,046.'])
+    o['rec'].append(['⚠️', 'Risks', "Slow sales (29% sold about two months after launch), more Holland Plain supply (about 280 homes next door, and a third site of "
+                                   "about 610 homes for tender in Dec 2026; Sim Lian controls the next one, so less risk of a price war but no rush to discount), and "
+                                   "about 1 km to King Albert Park until the Cross Island Line interchange around 2032. What would change my mind: 3-beds above $3,270."])
+    o['src']['skye'] = ['CapitaLand, UOL consortium and CapitaLand Development sold 99% of Skye at Holland on first day of launch (658 of 666, $2,953 psf), 11 Oct 2025',
+                        'https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2025/october/cld-skye-at-holland-sales.html']
+    o['src']['ura_gls26'] = ['URA, 2H2026 GLS Programme, Appendix 1 (Holland Plain, Confirmed List, about 610 homes, Dec 2026), 3 Jun 2026',
+                             'https://isomer-user-content.by.gov.sg/467/ec6c37cd-d7c9-4d44-8f8f-74bb9dd316c1/pr26-41a.pdf']
+    return o
+
+
+def _omg(o):
+    """Jack Leow's view from his Amberwood vs One Marina Gardens video (11 Dec 2026). Prices stay the standard's."""
+    o['asOf'] = '11 Dec 2026'
+    _gain_labels(o)
+    o['plan'] = [r for r in o['plan'] if not r[0].startswith('Marina South MRT')]
+    o['plan'][:0] = [['Marina South MRT (Thomson-East Coast Line)', 'Entrance on the ground floor', 'Built, not open; LTA will open it with the developments in the area, date to be advised',
+                      'Not counted: no opening date', 'Planned', 'lta_ms'],
+                     ['Marina South Pier MRT (North-South Line)', 'About 491 m', 'Open', 'Nearest open station; already in prices', 'Confirmed', 'onemap'],
+                     ['Gardens by the Bay MRT (Thomson-East Coast Line)', 'About 546 m', 'Open', 'Already in prices', 'Confirmed', 'onemap']]
+    o['verdict']['line'] += (' Same money as an Amberwood at Holland 3-bed (about $2.8M), opposite answer: here the 3-bed at about $2,935 psf is about $25 psf above '
+                             'the walk-away line. You are also paying for a doorstep MRT station that is built but has no opening date.')
+    o['points'].insert(2, ['🏗️', 'Cheaper land next door', 'bad',
+                           "In October 2026 the Marina Gardens Lane site next door sold for $1,243 psf ppr (URA), 11% below this site's $1,402, and can yield about "
+                           "390 homes. It breaks even at about $2,150 psf. If its developer keeps One Marina Gardens' margin, Jack Leow's estimate is a launch around "
+                           "$2,650 to $2,700 psf (the standard's estimate, at the average launch margin, is about $2,730): roughly $250k less for a 970 sq ft 3-bed, "
+                           "right next door. A bigger white site across the road, Marina Gardens Crescent (about 775 homes), drew a single bid in 2024 that was not "
+                           "awarded and is now on URA's Reserve List, so a tender can be triggered at any time."])
+    o['supply']['risk'] = 'High'
+    for r in o['district']['rows']:
+        if r[0] == 'Supply risk':
+            r[1] = ("Marina Gardens Lane next door (about 390 homes) sold for 11% less land cost in Oct 2026; Marina Gardens Crescent across the road (about 775 homes) "
+                    "is on URA's Reserve List; W Residences Marina View is about 1.5 km away.")
+    o['district']['line'] = 'Cheaper land next door and more Marina South sites to come: your resale will compete with newer, cheaper launches.'
+    o['rec'].append(['💼', 'Investors (2-bed)', 'The 2-bed at about $2,965 psf is above the $2,850 walk-away line. Wait to see the price of the launch next door.'])
+    o['rec'].append(['🔄', 'What would change my mind', 'A 3-bed at or below $2,770 psf (about $2.69M), or LTA giving Marina South station an opening date.'])
+    o['faq'].append(['Is Marina South MRT station open?',
+                     'No. The station is built, with an entrance on the ground floor of One Marina Gardens, but LTA will open it together with the developments in the area '
+                     'and has not given a date. The nearest open stations are Marina South Pier, about 491 m away, and Gardens by the Bay, about 546 m (straight line).'])
+    o['src']['lta_ms'] = ['LTA, Thomson-East Coast Line: Marina South and Mount Pleasant open in tandem with developments in the area, date to be advised',
+                          'https://lta.gov.sg/content/ltagov/en/upcoming_projects/rail_expansion/thomson_east_coast_line.html']
+    o['src']['ura_gls26'] = ['URA, 2H2026 GLS Programme, Appendix 1 (Marina Gardens Crescent, Reserve List, about 775 homes), 3 Jun 2026',
+                             'https://isomer-user-content.by.gov.sg/467/ec6c37cd-d7c9-4d44-8f8f-74bb9dd316c1/pr26-41a.pdf']
+    return o
+
+
+POST6 = {'amberwood-at-holland': _amberwood, 'one-marina-gardens': _omg}
