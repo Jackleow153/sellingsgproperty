@@ -653,7 +653,7 @@
                             <div class="flex items-end justify-between mb-4">
                                 <div>
                                     <div class="font-semibold">Unit Mix &amp; Pricing</div>
-                                    <div class="text-xs text-slate-500">${currentProject.mixNote ? currentProject.mixNote + ' ' : ''}${(currentProject.pricingNote || (currentProject.unitMix.length === 0 ? 'The developer has not released the unit mix or prices yet.' : 'All prices are indicative developer pricing (no commission added)'))}</div>
+                                    <div class="text-xs text-slate-500">${currentProject.mixNote ? currentProject.mixNote + ' ' : ''}${(currentProject.pricingNote || (currentProject.unitMix.length === 0 ? 'The developer has not released the unit mix or prices yet.' : 'All prices are indicative developer pricing'))}</div>
                                 </div>
                             </div>
                             
@@ -1111,14 +1111,14 @@
         
         function initializeFAQ() {
             const faqData = [
-                { q: "Do buyers pay any commission when purchasing new launch condos through SellingSgProperty?", a: "No. We charge zero commission to buyers. We are paid directly by the developer, so you get the same launch price with no extra cost." },
+                { q: "Do buyers pay any commission when purchasing new launch condos through SellingSgProperty?", a: "For new launch purchases, the agent's commission is paid by the developer under the developer's appointment; buyers should confirm any fees in writing before engaging." },
                 { q: "What is the indicative price range for Dunearn House in 2026?", a: "Indicative prices for Dunearn House range from approximately $1.9M to $3.3M, or roughly $2,800–$3,100 psf depending on unit type and floor." },
                 { q: "Is Dunearn House suitable for families with young children?", a: "Yes. It is one of the most family-friendly new launches in 2026 — just a 7-minute walk to Sixth Avenue MRT, close to top schools, with lush greenery and the major Turf City masterplan transformation coming." },
                 { q: "How does ABSD affect buying a new launch condo in Singapore?", a: "ABSD rates depend on your residency status (Singaporean, PR, or foreigner) and whether it is your first or subsequent property. We provide clear guidance tailored to your situation during the free situation check." },
                 { q: "Should I buy a new launch condo or a resale condo?", a: "It depends on your timeline, budget, and goals. New launches offer progressive payment schemes and developer incentives but require waiting for TOP. Resales allow immediate move-in but may have higher entry prices in prime locations." },
                 { q: "What should I check before booking a new launch unit?", a: "Pressure-test your budget, loan eligibility, TDSR, and Seller's Stamp Duty timeline. Map out your exit plan (resale or rental demand) and avoid rushing into a booking fee without proper analysis." },
                 { q: "Can foreigners or PRs buy new launch condos like Dunearn House?", a: "Yes, foreigners and PRs can purchase new launch condos, subject to ABSD and other rules. We give transparent advice based on your profile with no obligation." },
-                { q: "How do I get personalized advice for my property situation?", a: "Book a free 30-minute situation check with Jack Leow. It is completely obligation-free and developer-paid — you pay nothing extra." }
+                { q: "How do I get personalized advice for my property situation?", a: "Book a 30-minute situation check with Jack Leow. For new launch purchases, the agent's commission is paid by the developer under the developer's appointment; buyers should confirm any fees in writing before engaging." }
             ]
             
             const container = document.getElementById('faq-accordion')

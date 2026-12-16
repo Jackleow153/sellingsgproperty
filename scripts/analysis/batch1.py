@@ -130,7 +130,7 @@ P['one-chuan-grove'] = dict(
         ['Homes', '1,056 in five blocks', 'C', 'singholdings', 'Nov 2026'], ['Sizes', '474 to 1,561 sq ft', 'C', 'singholdings', 'Nov 2026'],
         ['Launch', 'Preview reported for 13 Feb 2027', 'R', 'guide', '14 Nov 2026'], ['Completion', '16 Jul 2030 (project signboard)', 'R', 'guide', '14 Nov 2026'],
         ['Price list', 'Not available yet', 'C', 'guide', '25 Nov 2026']],
- faq_extra=[['Is One Chuan Grove a good investment?', None], ['How does it compare with Chuan Park?', 'Chuan Park launched at $2,579 psf in November 2024 at Lorong Chuan MRT and is 99% sold (EdgeProp). One Chuan Grove is expected at $2,600 to $2,800 psf, two years later. Estimate. Lorong Chuan MRT (CC14), estimated walk about 250 m / within 5 minutes (Sing Holdings, Apr 2026).']],
+ faq_extra=[['Is One Chuan Grove a good investment?', None], ['How does it compare with Chuan Park?', 'Chuan Park launched at $2,579 psf in November 2024 at Lorong Chuan MRT and is 99% sold (EdgeProp). One Chuan Grove is expected at $2,600 to $2,800 psf, two years later; estimated walk to Lorong Chuan MRT (CC14) about 250 m / within 5 minutes (Sing Holdings, Apr 2026, estimate).']],
  src_extra={'chuanpark': ['EdgeProp, Chuan Park 76% sold at $2,579 psf; Chuan Grove context', 'https://www.edgeprop.sg/property-news/gls-plots-chuan-grove-and-former-raffles-town-club-site-released-can-yield-930-and-250-residential'],
             'caveats': ['URA private residential transactions (caveats), Nov 2025 to Oct 2026', '/condo-analysis/one-chuan-grove/#near'],
             'reserve': ['URA, Chuan Grove Reserve List site, released 27 Oct 2026', 'https://www.ura.gov.sg/news/media/pr26-75/'],

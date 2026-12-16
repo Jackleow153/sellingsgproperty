@@ -3014,7 +3014,7 @@ const ARTICLES = {
 
       <h3>Steps to Register</h3>
       <ol>
-        <li><strong>Register your interest</strong> via official developer channels or an accredited agent (no commission to you as buyer in Singapore — agent fees are paid by the developer).</li>
+        <li><strong>Register your interest</strong> via official developer channels or an accredited agent (for a new launch, the agent's commission is paid by the developer under the developer's appointment; buyers should confirm any fees in writing before engaging).</li>
         <li><strong>Get on the VVIP list</strong> — this gives you priority access before public launch.</li>
         <li><strong>Attend the VVIP preview</strong> at the showflat (location confirmed closer to date).</li>
         <li><strong>Make a Cheque Booking</strong> if you decide to proceed — this reserves your unit for a short window before OTP.</li>
@@ -5300,7 +5300,7 @@ const ARTICLES = {
       <div class="art-cta">
         <h3>Want your exact numbers modelled?</h3>
         <p>Every household's CPF balance, income mix, and existing commitments are different. A 30-minute session gives you a personalised affordability projection for both HDB and condo scenarios &mdash; using your real numbers.</p>
-        <a href="/contact/" onclick="showPage('contact'); return false;" class="cta-btn">Book a Free Consultation</a>
+        <a href="/contact/" onclick="showPage('contact'); return false;" class="cta-btn">Book a consultation</a>
       </div>
 
       <h2>Frequently asked questions</h2>
@@ -5598,7 +5598,7 @@ const ARTICLES = {
       <div class="art-cta">
         <h3>Want your specific numbers separated &mdash; prestige from fundamentals?</h3>
         <p>If you would like help separating the measurable fundamentals from the prestige premium on any specific project &mdash; including Thomson Reserve &mdash; a free 30-minute consultation is available. No sales pitch. Just an honest breakdown of what you would actually be paying for.</p>
-        <a href="/contact/" onclick="showPage('contact'); return false;" class="cta-btn">Book a Free Consultation</a>
+        <a href="/contact/" onclick="showPage('contact'); return false;" class="cta-btn">Book a consultation</a>
       </div>
 
       <h2>Related Reads</h2>
@@ -6085,7 +6085,7 @@ const ARTICLES = {
       <div class="art-cta">
         <h3>Weighing a mall condo against the condos around it?</h3>
         <p>A free 30-minute session compares the launch premium, MRT distance and supply for your shortlist, using sale records.</p>
-        <a href="/contact/" onclick="showPage('contact'); return false;" class="cta-btn">Book a Free Consultation</a>
+        <a href="/contact/" onclick="showPage('contact'); return false;" class="cta-btn">Book a consultation</a>
       </div>
 
       <h2>Frequently asked questions</h2>
@@ -6388,7 +6388,7 @@ const ARTICLES = {
       <div class="art-cta">
         <h3>Want a second pair of eyes on your numbers?</h3>
         <p>Your flat's realistic value, your CPF refund, sell-first versus buy-first timing. A free 30-minute session with the maths shown either way, even if the answer is "wait".</p>
-        <a href="/contact/" class="cta-btn">Book a Free Consultation</a>
+        <a href="/contact/" class="cta-btn">Book a consultation</a>
       </div>
 
       <h2>Frequently asked questions</h2>
@@ -6678,7 +6678,7 @@ const ARTICLES = {
       <div class="art-cta">
         <h3>Want someone to check your numbers?</h3>
         <p>Your grants, your loan, or whether a particular resale flat is fairly priced. A free, no-obligation session with the maths shown either way.</p>
-        <a href="/contact/" class="cta-btn">Book a Free Consultation</a>
+        <a href="/contact/" class="cta-btn">Book a consultation</a>
       </div>
 
       <h2>Frequently asked questions</h2>
@@ -6953,7 +6953,7 @@ const ARTICLES = {
       <div class="art-cta">
         <h3>Want a second pair of eyes on a project?</h3>
         <p>Its premium over nearby resale, its supply risk and its exit. A free, no-obligation session with the numbers shown either way.</p>
-        <a href="/contact/" class="cta-btn">Book a Free Consultation</a>
+        <a href="/contact/" class="cta-btn">Book a consultation</a>
       </div>
 
       <h2>Frequently asked questions</h2>

@@ -418,7 +418,7 @@ ${p.id === 31 ? CHUAN_CITE : ''}${GUIDE_SITES[p.id] || ''}
 <ul class="links">${rel.map(r => `<li><a href="${projectPath(r)}">${esc(r.name)}</a><span>${districtChip(r) ? esc(districtChip(r)) + ' · ' : ''}${esc(YEAR_TAB[r.year])}</span></li>`).join('')}</ul>
 <p><a href="/new-launch-condos/">See every new launch condo (2024–2027) →</a></p>
 </article>
-<aside class="side"><div class="card cta-card"><h3>Weighing up ${esc(n)}?</h3><p>Get an independent 30-minute review of price, alternatives and affordability before you commit. No obligation.</p><a class="btn" href="/contact/">Book a free consultation</a></div></aside>
+<aside class="side"><div class="card cta-card"><h3>Weighing up ${esc(n)}?</h3><p>Get an independent 30-minute review of price, alternatives and affordability before you commit. No obligation.</p><a class="btn" href="/contact/">Book a consultation</a></div></aside>
 </div></div>`;
   const offers = listingOffers(p, rows);
   const image = schemaImage(p.image);
@@ -491,7 +491,7 @@ ${faqHtml(faqForRows(rows, n).concat(faq))}
 <ul class="links">${others.map(r => `<li><a href="${landPath(r)}">${esc(r.name)}</a><span>D${districtOf(r)} · ${esc(r.status)}</span></li>`).join('')}</ul>
 <p><a href="/new-launch-condos/#gls">All government land sites still to be sold →</a></p>
 </article>
-<aside class="side"><div class="card cta-card"><h3>Planning a purchase around new supply?</h3><p>Get an independent 30-minute review of what upcoming land sales mean for prices and timing in your target area. No obligation.</p><a class="btn" href="/contact/">Book a free consultation</a></div></aside>
+<aside class="side"><div class="card cta-card"><h3>Planning a purchase around new supply?</h3><p>Get an independent 30-minute review of what upcoming land sales mean for prices and timing in your target area. No obligation.</p><a class="btn" href="/contact/">Book a consultation</a></div></aside>
 </div></div>`;
   const schema = [
     { '@type': 'WebPage', '@id': url + '#webpage', url, name: title, description: desc, dateModified: AS_OF, inLanguage: 'en-SG', isPartOf: { '@id': SITE + '/#website' }, ...credit(AGENCY_ID), about: { '@id': url + '#place' } },
@@ -534,7 +534,7 @@ ${crumbs([['/', 'Home'], ['/new-launch-condos/', 'New Launch Condos']])}
 <div class="tabs"><a href="#y2027">Upcoming</a><a href="#y2026">Launched in 2026</a><a href="#y2025">Launched in 2025</a><a href="#y2024">Launched in 2024</a><a href="#gls">Land sites (GLS)</a></div>
 ${['2027', '2026', '2025', '2024'].map(section).join('\n')}
 ${glsSection()}
-<div class="card cta-card" style="margin-top:30px"><h2>Not sure which launch fits your budget?</h2><p>A free 30-minute session covers affordability (TDSR, CPF, cash), timing your HDB sale, and how each shortlisted launch compares on price and location.</p><a class="btn" href="/contact/">Book a free consultation</a></div>
+<div class="card cta-card" style="margin-top:30px"><h2>Not sure which launch fits your budget?</h2><p>A 30-minute session covers affordability (TDSR, CPF, cash), timing your HDB sale, and how each shortlisted launch compares on price and location.</p><a class="btn" href="/contact/">Book a consultation</a></div>
 </div>`;
   const schema = [
     { '@type': 'CollectionPage', url, name: title, description: desc, dateModified: AS_OF, ...credit(SITE_ORG_ID) },
@@ -622,8 +622,8 @@ ${toc.length > 2 ? `<nav class="toc" aria-label="Contents" style="margin-top:20p
 <div class="article-body">
 ${html}
 </div>
-<div class="author"><div class="av" aria-hidden="true">JL</div><div><strong>Jack Leow</strong>, CEA Reg. No. R074023I, PropNex Realty Pte Ltd (CEA Licence L3008022J)<p>Property agent with an auditing background. Writes data-first guides for HDB upgraders, first-time buyers and investors, using URA, IRAS, CPF and developer data.</p></div></div>
-<div class="card cta-card"><h2>Want this applied to your numbers?</h2><p>A free 30-minute session works through your budget, CPF, timing and shortlist. No obligation.</p><a class="btn" href="/contact/">Book a free consultation</a></div>
+<div class="author"><div class="av" aria-hidden="true">JL</div><div><strong>Jack Leow</strong> · 8062 1538 · CEA Reg. No. R074023I, PropNex Realty Pte Ltd (CEA Licence L3008022J)<p>Property agent with an auditing background. Writes data-first guides for HDB upgraders, first-time buyers and investors, using URA, IRAS, CPF and developer data.</p></div></div>
+<div class="card cta-card"><h2>Want this applied to your numbers?</h2><p>A 30-minute session works through your budget, CPF, timing and shortlist. No obligation.</p><a class="btn" href="/contact/">Book a consultation</a></div>
 <h2>More insights</h2>
 <ul class="links">${rel.map(([k, a]) => `<li><a href="${articlePath(k)}">${esc(a.title)}</a><span>${esc(a.date)}</span></li>`).join('')}</ul>
 </article>
