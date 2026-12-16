@@ -608,13 +608,13 @@ const ARTICLES = {
 
       <h2>Top 5 Districts for Capital Growth in 2026</h2>
       <table>
-        <thead><tr><th>District</th><th>Key Catalyst</th><th>2026 PSF Range</th><th>Growth Outlook</th></tr></thead>
+        <thead><tr><th>District</th><th>Key Catalyst</th><th>2026 PSF Range</th></tr></thead>
         <tbody>
-          <tr><td><strong>D19 (Serangoon/Hougang)</strong></td><td>Circle Line + Cross-Island Line, strong HDB upgrader base</td><td>$1,600–$2,200</td><td>⭐⭐⭐⭐⭐</td></tr>
-          <tr><td><strong>D22 (Jurong/Jurong Lake District)</strong></td><td>Jurong Lake District masterplan, second CBD designation</td><td>$1,500–$2,000</td><td>⭐⭐⭐⭐⭐</td></tr>
-          <tr><td><strong>D23 (Bukit Timah/Hillview)</strong></td><td>Beauty World MRT, low supply, landed adjacency premium</td><td>$1,800–$2,400</td><td>⭐⭐⭐⭐</td></tr>
-          <tr><td><strong>D15 (Marine Parade/East Coast)</strong></td><td>TEL Phase 4 stations, lifestyle demand, new F&amp;B precinct</td><td>$2,000–$2,800</td><td>⭐⭐⭐⭐</td></tr>
-          <tr><td><strong>D5 (Queenstown/One-North)</strong></td><td>One-North tech hub, biomedical cluster, strong rental demand</td><td>$2,000–$2,600</td><td>⭐⭐⭐⭐</td></tr>
+          <tr><td><strong>D19 (Serangoon/Hougang)</strong></td><td>Circle Line + Cross-Island Line, strong HDB upgrader base</td><td>$1,600–$2,200</td></tr>
+          <tr><td><strong>D22 (Jurong/Jurong Lake District)</strong></td><td>Jurong Lake District masterplan, second CBD designation</td><td>$1,500–$2,000</td></tr>
+          <tr><td><strong>D23 (Bukit Timah/Hillview)</strong></td><td>Beauty World MRT, low supply, landed adjacency premium</td><td>$1,800–$2,400</td></tr>
+          <tr><td><strong>D15 (Marine Parade/East Coast)</strong></td><td>TEL Phase 4 stations, lifestyle demand, new F&amp;B precinct</td><td>$2,000–$2,800</td></tr>
+          <tr><td><strong>D5 (Queenstown/One-North)</strong></td><td>One-North tech hub, biomedical cluster, strong rental demand</td><td>$2,000–$2,600</td></tr>
         </tbody>
       </table>
 

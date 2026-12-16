@@ -1193,7 +1193,7 @@ def render_detail_page(item: dict, copy: dict) -> str:
             '    <section class="upgrader" aria-labelledby="upgrader-heading">\n'
             '      <h2 id="upgrader-heading">' + bi("What this means if you're upgrading", "如果你打算升级换房") + "</h2>\n"
             "      <p>" + bi(copy["upgrader"], zh.get("upgrader") or copy["upgrader"]) + "</p>\n"
-            '      <p class="upgrader-by">' + bi("View by Jack Leow, CEA R074023I, PropNex Realty", "观点：Jack Leow，CEA R074023I，PropNex Realty") + "</p>\n"
+            '      <p class="upgrader-by">' + bi("View by Jack Leow, CEA Reg. No. R074023I, PropNex Realty Pte Ltd (CEA Licence L3008022J)", "观点：Jack Leow，CEA Reg. No. R074023I，PropNex Realty Pte Ltd（CEA Licence L3008022J）") + "</p>\n"
             "    </section>\n"
         )
     bullets = "\n".join(

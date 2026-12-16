@@ -350,7 +350,7 @@ INTRO = f"""
     <h1>Find Undervalued Singapore Property</h1>
     <p class="lede">Condos priced below their closest like-for-like competitors, district by district.</p>
     <p class="intro">You cannot control the market, but you can control the price you pay, and that price decides much of what you make when you sell. Every purchase starts behind: stamp duty, legal fees and agent fees come off the top before any growth. Pay 10% too much for a $2 million condo and that is $200,000 to earn back before you make a cent. Yet similar homes a few streets apart can sell 10% to 20% apart, for reasons that often have little to do with the homes themselves: a quiet month, a seller who must move, a launch priced to sell fast. This page finds those gaps, so you can buy with room to spare instead of paying full price. Not every cheaper home is a bargain, so each one comes with the evidence to check before you commit.</p>
-    <p class="byline">By <a href="/about/">Jack Leow</a> (CEA R074023I, PropNex Realty) · Updated {CHECKED}</p>
+    <p class="byline">By <a href="/about/">Jack Leow</a>, CEA Reg. No. R074023I, PropNex Realty Pte Ltd (CEA Licence L3008022J) · Updated {CHECKED}</p>
 """
 
 CHECKS = """
