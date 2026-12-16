@@ -446,10 +446,10 @@ URL: https://www.sellingsgproperty.com/project/kallang-close-gls/
 Facts as of: 2026-12-16
 - Project: Kallang Close (GLS)
 - Developer: Frasers Property & Mitsubishi Estate (entities: Frasers Property Phoenix, MJR Investment)
-- Location: Kallang Close (Kallang River), District unconfirmed (Frasers states D12)
+- Location: Kallang Close (Kallang River), Kallang (district TBC; Frasers states D12)
 - Tenure: 99 LH
 - Total units: 470 (planned)
-- Nearest MRT: Close to Kallang (EW10, East-West Line) MRT
+- Nearest MRT: Near Kallang (EW10, East-West Line) MRT (walking time estimate)
 
 ## Holland Plain (Sim Lian, 2nd site)
 URL: https://www.sellingsgproperty.com/project/holland-plain-sim-lian-2nd-site/
@@ -556,7 +556,7 @@ Facts as of: 2026-12-16
 - Developer: City Developments Limited & Hong Leong Group (entities: CDL Constellation, Garden Estates)
 - Location: Peck Hay Road (Newton), District 09 (CCR)
 - Tenure: 99 LH
-- Total units: about 315 (URA est.); CDL ~380, subject to approval
+- Total units: about 315 (URA est.; CDL ~380, subject to approval)
 - Nearest MRT: Newton (NS21/DT11), about 3 min walk (CDL news release, 13 Aug 2026)
 
 ## River Valley Green (Parcel C)
