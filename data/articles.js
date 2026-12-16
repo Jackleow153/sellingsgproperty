@@ -1551,7 +1551,7 @@ const ARTICLES = {
       </ul>
 
       <h2>Step 2: Engage an Agent and Register Your Interest</h2>
-      <p>For new launches, the developer appoints marketing agencies, and <strong>the buyer typically doesn't pay the agent's commission</strong> — it's borne by the developer. This means you can engage a salesperson to represent your interest at no direct cost.</p>
+      <p>For new launch purchases, the agent's commission is paid by the developer under the developer's appointment; buyers should confirm any fees in writing before engaging.</p>
 
       <p>A good agent will:</p>
       <ul>
@@ -1695,7 +1695,7 @@ const ARTICLES = {
           Do I pay agent commission when buying a new launch?
           <i class="fa-solid fa-plus faq-icon text-violet-600 text-sm"></i>
         </summary>
-        <p class="px-4 pb-4 text-sm text-slate-600">Generally no. For new launches, the developer pays the marketing agency's commission, so you can engage a salesperson to represent you at no direct cost.</p>
+        <p class="px-4 pb-4 text-sm text-slate-600">For new launch purchases, the agent's commission is paid by the developer under the developer's appointment; buyers should confirm any fees in writing before engaging.</p>
       </details>
 
       <details class="faq-item border border-slate-200 rounded-2xl mb-3 overflow-hidden">
@@ -5300,7 +5300,7 @@ const ARTICLES = {
       <div class="art-cta">
         <h3>Want your exact numbers modelled?</h3>
         <p>Every household's CPF balance, income mix, and existing commitments are different. A 30-minute session gives you a personalised affordability projection for both HDB and condo scenarios &mdash; using your real numbers.</p>
-        <a href="/contact/" onclick="showPage('contact'); return false;" class="cta-btn">Book a consultation</a>
+        <a href="/contact/" onclick="showPage('contact'); return false;" class="cta-btn">Book a Free Consultation</a>
       </div>
 
       <h2>Frequently asked questions</h2>
@@ -5598,7 +5598,7 @@ const ARTICLES = {
       <div class="art-cta">
         <h3>Want your specific numbers separated &mdash; prestige from fundamentals?</h3>
         <p>If you would like help separating the measurable fundamentals from the prestige premium on any specific project &mdash; including Thomson Reserve &mdash; a free 30-minute consultation is available. No sales pitch. Just an honest breakdown of what you would actually be paying for.</p>
-        <a href="/contact/" onclick="showPage('contact'); return false;" class="cta-btn">Book a consultation</a>
+        <a href="/contact/" onclick="showPage('contact'); return false;" class="cta-btn">Book a Free Consultation</a>
       </div>
 
       <h2>Related Reads</h2>
@@ -6085,7 +6085,7 @@ const ARTICLES = {
       <div class="art-cta">
         <h3>Weighing a mall condo against the condos around it?</h3>
         <p>A free 30-minute session compares the launch premium, MRT distance and supply for your shortlist, using sale records.</p>
-        <a href="/contact/" onclick="showPage('contact'); return false;" class="cta-btn">Book a consultation</a>
+        <a href="/contact/" onclick="showPage('contact'); return false;" class="cta-btn">Book a Free Consultation</a>
       </div>
 
       <h2>Frequently asked questions</h2>
@@ -6388,7 +6388,7 @@ const ARTICLES = {
       <div class="art-cta">
         <h3>Want a second pair of eyes on your numbers?</h3>
         <p>Your flat's realistic value, your CPF refund, sell-first versus buy-first timing. A free 30-minute session with the maths shown either way, even if the answer is "wait".</p>
-        <a href="/contact/" class="cta-btn">Book a consultation</a>
+        <a href="/contact/" class="cta-btn">Book a Free Consultation</a>
       </div>
 
       <h2>Frequently asked questions</h2>
@@ -6678,7 +6678,7 @@ const ARTICLES = {
       <div class="art-cta">
         <h3>Want someone to check your numbers?</h3>
         <p>Your grants, your loan, or whether a particular resale flat is fairly priced. A free, no-obligation session with the maths shown either way.</p>
-        <a href="/contact/" class="cta-btn">Book a consultation</a>
+        <a href="/contact/" class="cta-btn">Book a Free Consultation</a>
       </div>
 
       <h2>Frequently asked questions</h2>
@@ -6953,7 +6953,7 @@ const ARTICLES = {
       <div class="art-cta">
         <h3>Want a second pair of eyes on a project?</h3>
         <p>Its premium over nearby resale, its supply risk and its exit. A free, no-obligation session with the numbers shown either way.</p>
-        <a href="/contact/" class="cta-btn">Book a consultation</a>
+        <a href="/contact/" class="cta-btn">Book a Free Consultation</a>
       </div>
 
       <h2>Frequently asked questions</h2>
