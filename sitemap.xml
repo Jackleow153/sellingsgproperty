@@ -502,7 +502,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.sellingsgproperty.com/project/dunearn-road-turf-city-2nd-site/</loc>
+    <loc>https://www.sellingsgproperty.com/project/vanda-green-dunearn-road/</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -646,10 +646,16 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.sellingsgproperty.com/land-sites/town-hall-link/</loc>
+    <loc>https://www.sellingsgproperty.com/project/town-hall-link-white-site/</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sellingsgproperty.com/project/east-coast-road-gls/</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.sellingsgproperty.com/land-sites/de-souza-avenue/</loc>
@@ -659,12 +665,6 @@
   </url>
   <url>
     <loc>https://www.sellingsgproperty.com/land-sites/tanjong-rhu-close/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.sellingsgproperty.com/land-sites/east-coast-road/</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1054,31 +1054,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.sellingsgproperty.com/condo-analysis/dover-drive-gls/</loc>
+    <loc>https://www.sellingsgproperty.com/condo-analysis/vanda-green-dunearn-road/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.sellingsgproperty.com/condo-analysis/holland-plain-sim-lian-2nd-site/</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.sellingsgproperty.com/condo-analysis/kallang-close-gls/</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.sellingsgproperty.com/condo-analysis/river-valley-green-parcel-c/</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.sellingsgproperty.com/condo-analysis/dunearn-road-turf-city-2nd-site/</loc>
+    <loc>https://www.sellingsgproperty.com/condo-analysis/peck-hay-road-gls/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1102,7 +1084,25 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.sellingsgproperty.com/condo-analysis/peck-hay-road-gls/</loc>
+    <loc>https://www.sellingsgproperty.com/condo-analysis/dover-drive-gls/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sellingsgproperty.com/condo-analysis/kallang-close-gls/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sellingsgproperty.com/condo-analysis/holland-plain-sim-lian-2nd-site/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sellingsgproperty.com/condo-analysis/river-valley-green-parcel-c/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

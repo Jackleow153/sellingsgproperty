@@ -56,6 +56,15 @@ http://marvelous-begonia-99ba7b.netlify.app/*   https://www.sellingsgproperty.co
 /project/senja-close-ec/                  /project/solano-grand-ec/                 301
 /project/woodlands-drive-17-ec            /project/wynwood-grand-ec/                301
 /project/woodlands-drive-17-ec/           /project/wynwood-grand-ec/                301
+# Awarded GLS sites, moved from land-sites to projects (16 Dec 2026), and the Dunearn Road rename
+/land-sites/town-hall-link                /project/town-hall-link-white-site/       301
+/land-sites/town-hall-link/               /project/town-hall-link-white-site/       301
+/land-sites/east-coast-road               /project/east-coast-road-gls/             301
+/land-sites/east-coast-road/              /project/east-coast-road-gls/             301
+/project/dunearn-road-turf-city-2nd-site  /project/vanda-green-dunearn-road/        301
+/project/dunearn-road-turf-city-2nd-site/ /project/vanda-green-dunearn-road/        301
+/condo-analysis/dunearn-road-turf-city-2nd-site  /condo-analysis/vanda-green-dunearn-road/  301
+/condo-analysis/dunearn-road-turf-city-2nd-site/ /condo-analysis/vanda-green-dunearn-road/  301
 /new-launches                             /new-launch-condos/                       301
 /new-launches/                            /new-launch-condos/                       301
 /home                                     /                                         301

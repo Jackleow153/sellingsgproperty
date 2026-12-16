@@ -29,6 +29,8 @@ const AS_OF_LABEL = new Date(AS_OF + 'T00:00:00Z').toLocaleDateString('en-SG', {
 
 // Hand-built project pages that the builder must not overwrite (id -> slug)
 const HANDBUILT = { 28: 'thomson-reserve-condo', 29: 'dunearn-house', 26: 'lentor-gardens-residences' };
+// Names include "name TBA", which must not change the public URL.
+const SLUG_OVERRIDE = { 71: 'town-hall-link-white-site', 72: 'east-coast-road-gls' };
 // Fact pages on the independent guide. The nav stays on the guide homepage.
 // Jack's independent single-project guide sites: one contextual link from each project page (CLAUDE.md of each guide, section 11).
 const GUIDE_SITES = {
@@ -108,7 +110,7 @@ const ARTICLES = require(path.join(ROOT, 'data/articles.js'));
 const cssFile = read('assets/site.css');
 const CSS_V = crypto.createHash('sha1').update(cssFile).digest('hex').slice(0, 8);
 
-const projectSlug = p => HANDBUILT[p.id] || slugify(p.name);
+const projectSlug = p => HANDBUILT[p.id] || SLUG_OVERRIDE[p.id] || slugify(p.name);
 const projectPath = p => `/project/${projectSlug(p)}/`;
 const articleSlug = id => id.replace(/^post-/, '');
 const articlePath = id => `/insights/${articleSlug(id)}/`;   // trailing slash: Netlify serves /insights/<slug>/index.html there without a redirect

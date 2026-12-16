@@ -370,7 +370,7 @@ Facts as of: 2026-11-13
 - Location: Chencharu Close (Khatib, Yishun), District 27 (OCR)
 - Tenure: 99 LH
 - Total units: 875 (planned)
-- Nearest MRT: ~8–10 min walk to Khatib (NS14) MRT
+- Nearest MRT: approx. 5 min walk to Khatib (NS14) MRT (per developer Gamuda)
 
 ## Dorset Gardens
 URL: https://www.sellingsgproperty.com/project/dorset-gardens/
@@ -439,6 +439,7 @@ Facts as of: 2026-11-13
 - Location: Dover Drive (Dover-Medway, one-north), District 05 (RCR)
 - Tenure: 99 LH
 - Total units: 625 (planned)
+- Nearest MRT: one-north (CC23), about 5 min walk (estimate)
 
 ## Kallang Close (GLS)
 URL: https://www.sellingsgproperty.com/project/kallang-close-gls/
@@ -458,17 +459,17 @@ Facts as of: 2026-11-13
 - Location: Holland Plain (off Old Holland Road), District 10 (CCR)
 - Tenure: 99 LH
 - Total units: 280 (planned)
-- Nearest MRT: ~15 min walk to King Albert Park (DT6) MRT
+- Nearest MRT: King Albert Park (DT6), walking time TBC
 
-## Dunearn Road (Turf City 2nd site)
-URL: https://www.sellingsgproperty.com/project/dunearn-road-turf-city-2nd-site/
+## Vanda Green (Dunearn Road)
+URL: https://www.sellingsgproperty.com/project/vanda-green-dunearn-road/
 Facts as of: 2026-11-13
-- Project: Dunearn Road (Turf City 2nd site)
+- Project: Vanda Green (Dunearn Road)
 - Developer: Wing Tai Holdings & Metro Holdings (entities: Winrich Investment, Metrobilt Construction)
 - Location: Dunearn Road (Bukit Timah Turf City), District 11 (CCR)
 - Tenure: 99 LH
 - Total units: 330 (planned)
-- Nearest MRT: Near Sixth Avenue (DT7) MRT; future Turf City (CRL) station in precinct
+- Nearest MRT: Sixth Avenue (DT7), about a 6 min sheltered walk (Wing Tai project page); future Turf City (CRL, targeted 2032)
 
 ## Lentor Central (GLS, 4th site)
 URL: https://www.sellingsgproperty.com/project/lentor-central-gls-4th-site/
@@ -527,7 +528,7 @@ Facts as of: 2026-11-13
 - Location: Lorong Puntong / Sin Ming Avenue (near Bright Hill MRT), District 20 (RCR)
 - Tenure: 99 LH
 - Total units: 140 (planned)
-- Nearest MRT: Bright Hill (TE7), nearby
+- Nearest MRT: Bright Hill (TE7), about 3 min walk (EcoWorld, 18 Sep 2026)
 
 ## Dairy Farm Walk (2026 GLS site)
 URL: https://www.sellingsgproperty.com/project/dairy-farm-walk-2026-gls-site/
@@ -546,6 +547,7 @@ Facts as of: 2026-11-13
 - Location: Berlayar Drive (former Keppel Club, Greater Southern Waterfront), District 04 (RCR)
 - Tenure: 99 LH
 - Total units: 415 (planned)
+- Nearest MRT: Telok Blangah (CC28), about 4-6 min walk (estimate)
 
 ## Peck Hay Road (GLS)
 URL: https://www.sellingsgproperty.com/project/peck-hay-road-gls/
@@ -555,6 +557,7 @@ Facts as of: 2026-11-13
 - Location: Peck Hay Road (Newton), District 09 (CCR)
 - Tenure: 99 LH
 - Total units: 315 (planned)
+- Nearest MRT: Newton (NS21/DT11), about 3 min walk (CDL news release, 13 Aug 2026)
 
 ## River Valley Green (Parcel C)
 URL: https://www.sellingsgproperty.com/project/river-valley-green-parcel-c/
@@ -574,7 +577,7 @@ Facts as of: 2026-11-13
 - Location: Bayshore Drive (Bedok South), District 16 (OCR)
 - Tenure: 99 LH
 - Total units: 1,280 (planned)
-- Nearest MRT: Bedok South (TE30), under construction
+- Nearest MRT: Bedok South (TE30), station opening status TBC
 
 ## New Upper Changi Road (GLS)
 URL: https://www.sellingsgproperty.com/project/new-upper-changi-road-gls/
@@ -594,6 +597,7 @@ Facts as of: 2026-11-13
 - Location: Marina Gardens Lane (Marina South), District 01 (RCR)
 - Tenure: 99 LH
 - Total units: 390 (planned)
+- Nearest MRT: Marina South (TE21), about 3 min walk (estimate); station opening status TBC
 
 ## Orchard Boulevard (2026 GLS site)
 URL: https://www.sellingsgproperty.com/project/orchard-boulevard-2026-gls-site/
@@ -603,6 +607,7 @@ Facts as of: 2026-11-13
 - Location: Orchard Boulevard / Tomlinson Road, District 10 (CCR)
 - Tenure: 99 LH
 - Total units: 110 (planned)
+- Nearest MRT: Orchard Boulevard (TE13), walking time TBC
 
 ## Canberra Drive EC
 URL: https://www.sellingsgproperty.com/project/canberra-drive-ec/
@@ -689,15 +694,24 @@ Facts as of: 2026-11-13
 - Est. TOP: Q1 2030 (est.)
 - Nearest MRT: HarbourFront (NE1/CC29) area
 
-## Town Hall Link (White site)
-URL: https://www.sellingsgproperty.com/land-sites/town-hall-link/
+## Town Hall Link (White site, name TBA)
+URL: https://www.sellingsgproperty.com/project/town-hall-link-white-site/
 Facts as of: 2026-11-13
-- Site: Town Hall Link (White site)
+- Project: Town Hall Link (White site, name TBA)
+- Developer: CapitaLand Development, Far East Organization, Sino Group and Sing Holdings (entities: Sunshine Avenue, Sunshine Tower 1, Sunshine Tower 2, Sunshine Mall)
 - Location: Town Hall Link (Jurong Lake District), District 22 (OCR)
-- Programme: 2H2026 Confirmed List
-- Status: Tender closes 17 Nov 2026
-- Estimated homes: up to 1,200
-- Allowed use: White site (office, residential, retail and other uses)
+- Tenure: 99 LH
+- Nearest MRT: Jurong East (NS1/EW24), about 5 min walk (estimate)
+
+## East Coast Road (GLS, name TBA)
+URL: https://www.sellingsgproperty.com/project/east-coast-road-gls/
+Facts as of: 2026-11-13
+- Project: East Coast Road (GLS, name TBA)
+- Developer: Teambuild Village Pte Ltd and Macritchie Developments Pte. Ltd.
+- Location: East Coast Road (Siglap), District 15 (RCR)
+- Tenure: 99 LH
+- Total units: about 85 (planned)
+- Nearest MRT: Siglap (TE28), walking time TBC
 
 ## De Souza Avenue (GLS site)
 URL: https://www.sellingsgproperty.com/land-sites/de-souza-avenue/
@@ -717,16 +731,6 @@ Facts as of: 2026-11-13
 - Programme: 2H2026 Confirmed List
 - Status: Tender launch planned Nov 2026
 - Estimated homes: about 505
-- Allowed use: Residential
-
-## East Coast Road (GLS site)
-URL: https://www.sellingsgproperty.com/land-sites/east-coast-road/
-Facts as of: 2026-11-13
-- Site: East Coast Road
-- Location: East Coast Road (Siglap), District 15 (RCR)
-- Programme: 2H2026 Confirmed List
-- Status: Tender closes 3 Dec 2026
-- Estimated homes: about 85
 - Allowed use: Residential
 
 ## Berlayar Close (GLS site)

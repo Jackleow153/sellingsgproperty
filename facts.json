@@ -1150,7 +1150,7 @@
         },
         {
           "name": "Nearest MRT",
-          "value": "~8–10 min walk to Khatib (NS14) MRT"
+          "value": "approx. 5 min walk to Khatib (NS14) MRT (per developer Gamuda)"
         }
       ]
     },
@@ -1360,6 +1360,10 @@
         {
           "name": "Total units",
           "value": "625 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "one-north (CC23), about 5 min walk (estimate)"
         }
       ]
     },
@@ -1421,18 +1425,18 @@
         },
         {
           "name": "Nearest MRT",
-          "value": "~15 min walk to King Albert Park (DT6) MRT"
+          "value": "King Albert Park (DT6), walking time TBC"
         }
       ]
     },
     {
-      "name": "Dunearn Road (Turf City 2nd site)",
-      "url": "https://www.sellingsgproperty.com/project/dunearn-road-turf-city-2nd-site/",
+      "name": "Vanda Green (Dunearn Road)",
+      "url": "https://www.sellingsgproperty.com/project/vanda-green-dunearn-road/",
       "date": "2026-11-13",
       "facts": [
         {
           "name": "Project",
-          "value": "Dunearn Road (Turf City 2nd site)"
+          "value": "Vanda Green (Dunearn Road)"
         },
         {
           "name": "Developer",
@@ -1452,7 +1456,7 @@
         },
         {
           "name": "Nearest MRT",
-          "value": "Near Sixth Avenue (DT7) MRT; future Turf City (CRL) station in precinct"
+          "value": "Sixth Avenue (DT7), about a 6 min sheltered walk (Wing Tai project page); future Turf City (CRL, targeted 2032)"
         }
       ]
     },
@@ -1634,7 +1638,7 @@
         },
         {
           "name": "Nearest MRT",
-          "value": "Bright Hill (TE7), nearby"
+          "value": "Bright Hill (TE7), about 3 min walk (EcoWorld, 18 Sep 2026)"
         }
       ]
     },
@@ -1689,6 +1693,10 @@
         {
           "name": "Total units",
           "value": "415 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Telok Blangah (CC28), about 4-6 min walk (estimate)"
         }
       ]
     },
@@ -1716,6 +1724,10 @@
         {
           "name": "Total units",
           "value": "315 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Newton (NS21/DT11), about 3 min walk (CDL news release, 13 Aug 2026)"
         }
       ]
     },
@@ -1777,7 +1789,7 @@
         },
         {
           "name": "Nearest MRT",
-          "value": "Bedok South (TE30), under construction"
+          "value": "Bedok South (TE30), station opening status TBC"
         }
       ]
     },
@@ -1836,6 +1848,10 @@
         {
           "name": "Total units",
           "value": "390 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Marina South (TE21), about 3 min walk (estimate); station opening status TBC"
         }
       ]
     },
@@ -1863,6 +1879,10 @@
         {
           "name": "Total units",
           "value": "110 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Orchard Boulevard (TE13), walking time TBC"
         }
       ]
     },
@@ -2126,33 +2146,60 @@
       ]
     },
     {
-      "name": "Town Hall Link (White site)",
-      "url": "https://www.sellingsgproperty.com/land-sites/town-hall-link/",
+      "name": "Town Hall Link (White site, name TBA)",
+      "url": "https://www.sellingsgproperty.com/project/town-hall-link-white-site/",
       "date": "2026-11-13",
       "facts": [
         {
-          "name": "Site",
-          "value": "Town Hall Link (White site)"
+          "name": "Project",
+          "value": "Town Hall Link (White site, name TBA)"
+        },
+        {
+          "name": "Developer",
+          "value": "CapitaLand Development, Far East Organization, Sino Group and Sing Holdings (entities: Sunshine Avenue, Sunshine Tower 1, Sunshine Tower 2, Sunshine Mall)"
         },
         {
           "name": "Location",
           "value": "Town Hall Link (Jurong Lake District), District 22 (OCR)"
         },
         {
-          "name": "Programme",
-          "value": "2H2026 Confirmed List"
+          "name": "Tenure",
+          "value": "99 LH"
         },
         {
-          "name": "Status",
-          "value": "Tender closes 17 Nov 2026"
+          "name": "Nearest MRT",
+          "value": "Jurong East (NS1/EW24), about 5 min walk (estimate)"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Road (GLS, name TBA)",
+      "url": "https://www.sellingsgproperty.com/project/east-coast-road-gls/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Project",
+          "value": "East Coast Road (GLS, name TBA)"
         },
         {
-          "name": "Estimated homes",
-          "value": "up to 1,200"
+          "name": "Developer",
+          "value": "Teambuild Village Pte Ltd and Macritchie Developments Pte. Ltd."
         },
         {
-          "name": "Allowed use",
-          "value": "White site (office, residential, retail and other uses)"
+          "name": "Location",
+          "value": "East Coast Road (Siglap), District 15 (RCR)"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 LH"
+        },
+        {
+          "name": "Total units",
+          "value": "about 85 (planned)"
+        },
+        {
+          "name": "Nearest MRT",
+          "value": "Siglap (TE28), walking time TBC"
         }
       ]
     },
@@ -2211,37 +2258,6 @@
         {
           "name": "Estimated homes",
           "value": "about 505"
-        },
-        {
-          "name": "Allowed use",
-          "value": "Residential"
-        }
-      ]
-    },
-    {
-      "name": "East Coast Road (GLS site)",
-      "url": "https://www.sellingsgproperty.com/land-sites/east-coast-road/",
-      "date": "2026-11-13",
-      "facts": [
-        {
-          "name": "Site",
-          "value": "East Coast Road"
-        },
-        {
-          "name": "Location",
-          "value": "East Coast Road (Siglap), District 15 (RCR)"
-        },
-        {
-          "name": "Programme",
-          "value": "2H2026 Confirmed List"
-        },
-        {
-          "name": "Status",
-          "value": "Tender closes 3 Dec 2026"
-        },
-        {
-          "name": "Estimated homes",
-          "value": "about 85"
         },
         {
           "name": "Allowed use",
