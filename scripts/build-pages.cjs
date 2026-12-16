@@ -139,6 +139,7 @@ const AGENT_ID = GRAPH.agentId;
 const AGENCY_ID = GRAPH.agencyId;
 const SITE_ORG_ID = GRAPH.siteOrgId;
 const BYLINE = GRAPH.byline;
+const CONTACT_LINE = 'Jack Leow · 8062 1538 · CEA Reg. No. R074023I · PropNex Realty Pte Ltd (L3008022J)';
 const AGENT_REF = { '@id': AGENT_ID };
 const credit = publisherId => ({ author: AGENT_REF, reviewedBy: AGENT_REF, publisher: { '@id': publisherId } });
 function layout({ title, description, canonical, body, schema = [], ogImage, nav = '', ogType = 'website', head = '' }) {
@@ -183,13 +184,13 @@ ${jsonLd({ '@context': 'https://schema.org', '@graph': [GRAPH.agency, GRAPH.agen
 <nav class="nav" aria-label="Main">${navLink('/new-launch-condos/', 'New Launches', 'launches')}${navLink('/condo-analysis/', 'Condo Analysis', 'analysis')}${navLink('/insights/', 'Insights', 'insights')}${navLink('/mortgage-calculator/', 'Mortgage Calculator', 'calc')}${navLink('/cov.html', 'COV Calculation', 'cov')}${navLink('/about/', 'About', 'about')}${navLink('/contact/', 'Contact', 'contact')}</nav>
 <a class="btn" href="/contact/">Free 30-min consultation</a>
 </div></header>
-<div class="trust"><div class="wrap"><span><b>Jack Leow</b> · CEA Reg. No. R074023I</span><span>PropNex Realty Pte Ltd (L3008022J)</span><span>Data from URA, developers and published launch reports</span></div></div>
+<div class="trust"><div class="wrap"><span>${CONTACT_LINE}</span><span>Data from URA, developers and published launch reports</span></div></div>
 <main>
 ${body}
 </main>
 <footer><div class="wrap">
 <div class="fl"><a href="/">Home</a><a href="/new-launch-condos/">New launch condos</a><a href="/condo-analysis/">Condo analysis</a><a href="/insights/">Insights</a><a href="/mortgage-calculator/">Mortgage calculator</a><a href="/cov.html">COV Calculation</a><a href="/about/">About</a><a href="/contact/">Contact</a></div>
-<p>sellingsgproperty.com is an educational and branding platform operated by CEA-licensed salespersons of PropNex Realty Pte Ltd. Jack Leow, CEA Reg. No. R074023I, PropNex Realty Pte Ltd (L3008022J).</p>
+<p>sellingsgproperty.com is an educational and branding platform operated by CEA-licensed salespersons of PropNex Realty Pte Ltd. ${CONTACT_LINE}.</p>
 <p>This site is not the official website of any property developer and does not represent itself as an exclusive sales portal.</p>
 <p>The information on this site is for general guidance only and does not constitute financial, legal or property investment advice. Figures are based on publicly available sources and may change; please verify with the developer's latest materials and seek professional advice before acting.</p>
 <p>© ${AS_OF.slice(0, 4)} sellingsgproperty.com · Singapore</p>
@@ -203,7 +204,28 @@ const crumbs = items => `<nav class="crumbs" aria-label="Breadcrumb"><ol>${items
 const crumbSchema = items => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([href, label], i) => ({ '@type': 'ListItem', position: i + 1, name: label, item: SITE + href })) });
 
 // ---------- project pages ----------
-const unitsText = p => p.totalUnits ? `${p.unitsEst ? 'about ' : ''}${p.totalUnits.toLocaleString('en-US')}` : null;
+const unitsText = p => p.unitsLabel || (p.totalUnits ? `${p.unitsEst ? 'about ' : ''}${p.totalUnits.toLocaleString('en-US')}` : null);
+const homesPhrase = p => p.unitsLabel ? `, with ${p.unitsLabel}` : (p.totalUnits ? `, with ${unitsText(p)} homes` : '');
+// Entries revised on 16 Dec 2026. Other pages keep the data-set date.
+const FACTS_ON = new Set([37, 44, 45, 46, 47, 48, 53, 55, 56, 57, 58, 59, 60, 61, 71, 72]);
+const projectDate = p => (p && FACTS_ON.has(p.id) ? '2026-12-16' : AS_OF);
+const dateLabelOf = iso => new Date(iso + 'T00:00:00Z').toLocaleDateString('en-SG', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+function districtPhrase(p) {
+  if (p.districtLabel) return p.districtLabel;
+  const n = districtOf(p), seg = segmentOf(p);
+  return n ? `District ${n}${seg ? ` (${seg})` : ''}` : (seg || '');
+}
+function districtChip(p) {
+  if (p.omitDistrictCode) return segmentOf(p) || '';
+  const n = districtOf(p);
+  return n ? `D${n}` : '';
+}
+function upcomingTitle(p) {
+  const n = shortName(p);
+  const tag = p.titleTag || (/2027/.test(p.launchShort || '') ? '2027 Launch' : 'Upcoming Launch');
+  const d = p.omitDistrictTitle || !districtOf(p) ? '' : ` | D${districtOf(p)}`;
+  return [`${n}: ${tag}, Units & Land Price${d}`, `${n}: ${tag} & Land Price${d}`, `${n}: ${tag}${d}`, `${n} | ${tag}`].find(t => t.length <= 65) || `${n} | ${tag}`;
+}
 const tenureKnown = p => !/^(Not stated|To be confirmed|TBC)/i.test(p.tenure || '');
 const topText = p => /^Expected completion /.test(p.top) ? p.top.replace(/^Expected completion /, 'Expected completion: ') : `Expected completion (TOP): ${p.top}`;
 const srcNote = x => x ? ` <small class="src">(${x.n ? esc(x.n) + ' ' : ''}Source: <a href="${esc(x.u)}" rel="noopener">${esc(x.t)}</a> · Last Verified: ${esc(x.v)})</small>` : '';
@@ -215,7 +237,8 @@ function launchedLine(p) {
 function summary(p) {
   const kind = isEC(p) ? 'executive condominium (EC)' : (/mixed-use/i.test(p.type) ? 'mixed-use condominium' : 'private condominium');
   const tenure = /freehold/i.test(p.tenure) ? 'freehold' : (p.tenure.match(/(\d+)[- ]?(?:year|yr|LH)/i) ? p.tenure.match(/(\d+)/)[1] + '-year leasehold' : p.tenure);
-  const parts = [`${shortName(p)} is a ${tenureKnown(p) ? tenure + ' ' : ''}${kind} at ${placeOf(p)} in District ${districtOf(p)} (${segmentOf(p)}), developed by ${p.developer.replace(/\s*\((?:entity|entities)[^)]*\)/i, '')}${unitsText(p) ? `, with ${unitsText(p)} homes` : ''}.`];
+  const where = districtPhrase(p) ? `${placeOf(p)} in ${districtPhrase(p)}` : placeOf(p);
+  const parts = [`${shortName(p)} is a ${tenureKnown(p) ? tenure + ' ' : ''}${kind} at ${where}, developed by ${p.developer.replace(/\s*\((?:entity|entities)[^)]*\)/i, '')}${homesPhrase(p)}.`];
   if (p.landCost && isUpcoming(p)) parts.push(`Land cost: ${p.landCost}.`);
   if (isUpcoming(p)) parts.push(launchKnown(p) ? `It is expected to launch in ${p.launchShort.replace(/\s*\((?:est\.|reported|target|expected|announced|flagged|developer target)\)/, '')}; prices have not been released.` : 'The developer has not announced a launch date or prices.');
   else {
@@ -258,10 +281,11 @@ function allFacts(p) {
   const rows = [
     ['Project', p.name],
     ['Developer', p.developer],
-    ['Location', districtOf(p) ? `${placeOf(p)}, District ${districtOf(p)} (${segmentOf(p)})` : placeOf(p)],
+    ['Location', districtPhrase(p) ? `${placeOf(p)}, ${districtPhrase(p)}` : placeOf(p)],
   ];
   if (tenureKnown(p)) rows.push(['Tenure', p.tenure]);
-  if (unitsText(p)) rows.push(['Total units', unitsText(p) + (isUpcoming(p) ? ' (planned)' : '')]);
+  if (p.unitsLabel) rows.push(['Total units', p.unitsLabel]);
+  else if (unitsText(p)) rows.push(['Total units', unitsText(p) + (isUpcoming(p) ? ' (planned)' : '')]);
   const price = priceText(p);
   if (price) rows.push(['Pricing', price]);
   if (p.top && !/^TBC/i.test(p.top)) rows.push(['Est. TOP', p.top]);
@@ -344,11 +368,9 @@ function related(p) {
 function projectPage(p) {
   const url = SITE + projectPath(p);
   const n = shortName(p);
-  const tag = /2027/.test(p.launchShort || '') ? '2027 Launch' : 'Upcoming Launch';
-  const upTitle = [`${n}: ${tag}, Units & Land Price | D${districtOf(p)}`, `${n}: ${tag} & Land Price | D${districtOf(p)}`, `${n} | ${tag}, D${districtOf(p)}`].find(t => t.length <= 65) || `${n} | ${tag}`;
   const title = isUpcoming(p)
-    ? upTitle
-    : `${n} ${isEC(p) ? 'EC' : 'Condo'}: Launch Price, Sales & Facts | D${districtOf(p)}`;
+    ? upcomingTitle(p)
+    : `${n} ${isEC(p) ? 'EC' : 'Condo'}: Launch Price, Sales & Facts${districtOf(p) ? ` | D${districtOf(p)}` : ''}`;
   const desc = clip(summary(p), 158);
   const bc = [['/', 'Home'], ['/new-launch-condos/', 'New Launch Condos'], [`/new-launch-condos/#y${p.year}`, YEAR_TAB[p.year]], [projectPath(p), n]];
   const img = p.image && p.image.startsWith('/') ? `<img class="hero-img" src="${p.image}" alt="Artist's impression of ${esc(n)}" width="1200" height="675" fetchpriority="high">` : '';
@@ -365,16 +387,19 @@ ${p.unitMix.map(u => `<tr><td>${esc(u.type)}</td><td>${esc(u.units)}</td><td>${e
   const faq = faqForRows(rows, n);
   const rel = related(p);
   const aid = CA.analysisOf.get(p.id);
-  const analysis = aid ? `<p class="note"><a href="/condo-analysis/${aid}/">Deep analysis of ${esc(n)}: affordability, break-even price and region comparison →</a></p>` : '';
+  const stdRec = aid && CA.files.get(aid) && CA.files.get(aid).x ? CA.std[CA.files.get(aid).x.id] : null;
+  const analysis = !aid ? '' : stdRec && stdRec.factsOnly
+    ? `<p class="note"><a href="/condo-analysis/${aid}/">${esc(n)}: Land Price &amp; Facts. No price list is out yet, so there is no price verdict.</a></p>`
+    : `<p class="note"><a href="/condo-analysis/${aid}/">Deep analysis of ${esc(n)}: affordability, break-even price and region comparison →</a></p>`;
   const factLine = rows.map(([k, v]) => `${k}: ${v}.`).join(' ');
   const body = `<div class="wrap">
 ${crumbs(bc)}
 <div class="grid"><article>
 <div class="kicker">${esc(YEAR_TAB[p.year])} · ${esc(p.type)}</div>
 <h1>${esc(p.name)}</h1>
-<p class="sub">${esc(placeOf(p))} · District ${districtOf(p)} (${segmentOf(p)})</p>
-<div class="badges"><span class="badge ${isUpcoming(p) ? 'up' : 'ok'}">${isUpcoming(p) ? 'Upcoming · ' + esc(p.launchShort || 'Not announced') : 'Launched · ' + esc(p.launchDate.replace(/\s*\(.*$/, ''))}</span><span class="badge">${/freehold/i.test(p.tenure) ? 'Freehold' : tenureKnown(p) ? esc(p.tenure.replace(/\s*\(.*$/, '')) : 'Tenure TBC'}</span><span class="badge">${unitsText(p) ? unitsText(p) + ' units' : 'Units TBC'}</span></div>
-${citeBlock(rows, AS_OF, AS_OF_LABEL)}
+<p class="sub">${esc(placeOf(p))}${districtPhrase(p) ? ` · ${esc(districtPhrase(p))}` : ''}</p>
+<div class="badges"><span class="badge ${isUpcoming(p) ? 'up' : 'ok'}">${isUpcoming(p) ? 'Upcoming · ' + esc(p.launchShort || 'Not announced') : 'Launched · ' + esc(p.launchDate.replace(/\s*\(.*$/, ''))}</span><span class="badge">${/freehold/i.test(p.tenure) ? 'Freehold' : tenureKnown(p) ? esc(p.tenure.replace(/\s*\(.*$/, '')) : 'Tenure TBC'}</span><span class="badge">${p.unitsLabel ? esc(p.unitsLabel) : unitsText(p) ? unitsText(p) + ' units' : 'Units TBC'}</span></div>
+${citeBlock(rows, projectDate(p), dateLabelOf(projectDate(p)))}
 ${img}
 <div class="answer"><p>${esc(summary(p))}</p></div>
 <p class="asof">Sources: URA, developer announcements and published launch reports (EdgeProp, Stacked, 99.co, The Business Times). ${p.lastVerified ? `Last verified: ${esc(p.lastVerified)}.` : 'Last verified: not recorded (unverified).'} ${esc(p.verifyNote || '')}</p>
@@ -385,7 +410,7 @@ ${analysis}
 ${faqHtml(faq)}
 ${p.id === 31 ? CHUAN_CITE : ''}${GUIDE_SITES[p.id] || ''}
 <h2>Related new launches</h2>
-<ul class="links">${rel.map(r => `<li><a href="${projectPath(r)}">${esc(r.name)}</a><span>D${districtOf(r)} · ${esc(YEAR_TAB[r.year])}</span></li>`).join('')}</ul>
+<ul class="links">${rel.map(r => `<li><a href="${projectPath(r)}">${esc(r.name)}</a><span>${districtChip(r) ? esc(districtChip(r)) + ' · ' : ''}${esc(YEAR_TAB[r.year])}</span></li>`).join('')}</ul>
 <p><a href="/new-launch-condos/">See every new launch condo (2024–2027) →</a></p>
 </article>
 <aside class="side"><div class="card cta-card"><h3>Weighing up ${esc(n)}?</h3><p>Get an independent 30-minute review of price, alternatives and affordability before you commit. No obligation.</p><a class="btn" href="/contact/">Book a free consultation</a></div></aside>
@@ -394,10 +419,10 @@ ${p.id === 31 ? CHUAN_CITE : ''}${GUIDE_SITES[p.id] || ''}
   const image = schemaImage(p.image);
   const place = { '@type': 'ApartmentComplex', '@id': url + '#place', name: p.name, description: factLine, url, address: { '@type': 'PostalAddress', streetAddress: placeOf(p), addressLocality: 'Singapore', ...(districtOf(p) ? { addressRegion: 'District ' + districtOf(p) } : {}), addressCountry: 'SG' }, additionalProperty: factSchema(rows) };
   if (p.totalUnits && !p.unitsEst) place.numberOfAccommodationUnits = p.totalUnits;
-  const listing = { '@type': 'RealEstateListing', '@id': url + '#listing', name: p.name, url, description: factLine, dateModified: AS_OF, inLanguage: 'en-SG', about: { '@id': url + '#place' }, ...credit(AGENCY_ID), ...(image ? { image } : {}) };
+  const listing = { '@type': 'RealEstateListing', '@id': url + '#listing', name: p.name, url, description: factLine, dateModified: projectDate(p), inLanguage: 'en-SG', about: { '@id': url + '#place' }, ...credit(AGENCY_ID), ...(image ? { image } : {}) };
   if (offers) listing.offers = offers;
   const schema = [
-    { '@type': 'WebPage', '@id': url + '#webpage', url, name: title, description: desc, dateModified: AS_OF, inLanguage: 'en-SG', isPartOf: { '@id': SITE + '/#website' }, ...credit(AGENCY_ID), mainEntity: { '@id': url + '#listing' }, about: { '@id': url + '#place' } },
+    { '@type': 'WebPage', '@id': url + '#webpage', url, name: title, description: desc, dateModified: projectDate(p), inLanguage: 'en-SG', isPartOf: { '@id': SITE + '/#website' }, ...credit(AGENCY_ID), mainEntity: { '@id': url + '#listing' }, about: { '@id': url + '#place' } },
     place,
     listing,
     { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
@@ -488,8 +513,8 @@ function hubPage() {
       ? '<tr><th>Project</th><th>District</th><th>Developer</th><th>Units</th><th>Expected launch</th></tr>'
       : '<tr><th>Project</th><th>District</th><th>Launched</th><th>Units</th><th>Avg psf</th></tr>';
     const rows = list.map(p => y === '2027'
-      ? `<tr><td><a href="${projectPath(p)}">${esc(p.name)}</a></td><td>D${districtOf(p)} ${segmentOf(p)}</td><td>${esc(p.developer.split(/\s*\(/)[0])}</td><td>${unitsText(p) || 'TBC'}</td><td>${esc(p.launchShort || p.launchDate)}</td></tr>`
-      : `<tr><td><a href="${projectPath(p)}">${esc(p.name)}</a></td><td>D${districtOf(p)} ${segmentOf(p)}</td><td>${esc(p.launchDate.replace(/\s*\(.*$/, ''))}</td><td>${p.totalUnits.toLocaleString('en-US')}</td><td>${p.avgPSF ? '$' + p.avgPSF.toLocaleString('en-US') : '—'}</td></tr>`).join('\n');
+      ? `<tr><td><a href="${projectPath(p)}">${esc(p.name)}</a></td><td>${districtChip(p) ? esc(districtChip(p)) + ' ' : ''}${esc(segmentOf(p))}</td><td>${esc(p.developer.split(/\s*\(/)[0])}</td><td>${unitsText(p) || 'TBC'}</td><td>${esc(p.launchShort || p.launchDate)}</td></tr>`
+      : `<tr><td><a href="${projectPath(p)}">${esc(p.name)}</a></td><td>${districtChip(p) ? esc(districtChip(p)) + ' ' : ''}${esc(segmentOf(p))}</td><td>${esc(p.launchDate.replace(/\s*\(.*$/, ''))}</td><td>${p.totalUnits.toLocaleString('en-US')}</td><td>${p.avgPSF ? '$' + p.avgPSF.toLocaleString('en-US') : '—'}</td></tr>`).join('\n');
     return `<h2 id="y${y}">${YEAR_TAB[y]} (${list.length})</h2>
 <div class="tbl"><table><thead>${head}</thead><tbody>
 ${rows}
@@ -776,7 +801,7 @@ function caNextText(x) {
   const rows = (x && x.nxt || []).filter(n => n[2] != null);
   if (!rows.length || x.fair) return '';
   const away = n => n[2] === 0 ? 'next door' : `${n[3] ? 'about ' : ''}${n[2] < 1 ? Math.round(n[2] * 10) * 100 + ' m' : n[2].toFixed(1) + ' km'} away in a straight line`;
-  return `<h2>Next plot nearby</h2><ul>${rows.map(n => `<li><strong>${esc(n[0])}:</strong> ${n[1] ? `land cost $${n[1].toLocaleString('en-US')} psf ppr, ` : 'not yet tendered, '}${away(n)}${n[3] ? ' (approximate site location)' : ''}.</li>`).join('')}</ul>`;
+  return `<h2>Next plot nearby</h2><ul>${rows.map(n => `<li><strong>${esc(n[0])}:</strong> ${n[1] ? `land cost $${n[1].toLocaleString('en-US')} psf ppr (conversion of official URA S$ psm; not a selling price), ` : 'not yet tendered, '}${away(n)}${n[3] ? ' (approximate site location)' : ''}.</li>`).join('')}</ul>`;
 }
 function caUpcomingExtra(x) {
   if (!x || !x.fair) return caNextText(x);
@@ -788,6 +813,11 @@ function caUpcomingExtra(x) {
 function caStdText(f) {
   const s = f.x && CA.std[f.x.id]; if (!s) return '';
   const p = f.p, strip = v => String(v).replace(/<[^>]+>/g, '');
+  if (s.factsOnly) {
+    const nm0 = p ? p.name : f.x.name;
+    const link = p ? `<p><a href="${projectPath(p)}">Project page with FAQs</a></p>` : '';
+    return `<p class="small"><a href="/condo-analysis/">← All condos</a></p><h1>${esc(nm0)}: Land Price & Facts</h1><p><strong>No price list is out yet, so there is no price verdict.</strong></p>${p && p.description ? `<p>${esc(p.description)}</p>` : ''}${link}`;
+  }
   const where = p ? placeOf(p) : `${f.x.area}, ${f.x.district}`, nm0 = p ? p.name : f.x.name, link = p ? `<p><a href="${projectPath(p)}">Project page with FAQs</a></p>` : '';
   return `<p class="small"><a href="/condo-analysis/">← All condos</a></p><h1>${esc(nm0)}: analysis and verdict</h1><p>${esc(where)} · checked ${esc(s.asOf)} · confidence ${esc(s.confidence)}</p>
 <p><strong>Verdict: ${esc(s.verdict.line)}</strong></p>${s.guide ? `<p>${esc(s.guide[2])} <a href="${s.guide[0]}">${esc(s.guide[1])}</a>.</p>` : ''}${s.rec ? `<h2>Jack's recommendation</h2><ul>${s.rec.map(r => `<li><strong>${esc(r[1])}:</strong> ${esc(r[2])}</li>`).join('')}</ul>` : ''}<h2>Key points</h2><ul>${(s.points || s.verdict.reasons.map(r => ['', '', '', r])).map(r => `<li>${r[1] ? `<strong>${esc(r[1])}:</strong> ` : ''}${esc(r[3])}</li>`).join('')}</ul>
@@ -839,7 +869,9 @@ ${x.notes ? `<ul>${x.notes.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}$
 function caMeta(id, f) {
   const nm = f.p ? f.p.name : f.x ? f.x.name : 'Mall condo study';
   const fit = list => list.find(t => t.length <= 65) || list[list.length - 1];
-  if ((f.kind === 'upcoming' || f.kind === 'selling') && f.x && CA.std[f.x.id]) { const s = CA.std[f.x.id], v = s.strip[0][1], wa = s.strip[2][1];
+  if ((f.kind === 'upcoming' || f.kind === 'selling') && f.x && CA.std[f.x.id]) { const s = CA.std[f.x.id];
+    if (s.factsOnly) return { title: fit([`${nm}: Land Price & Facts`, `${nm} | Land Price & Facts`]), desc: clip(`${nm}. No price list is out yet, so there is no price verdict.`, 158) };
+    const v = s.strip[0][1], wa = s.strip[2][1];
     return { title: fit([`${nm} Analysis: ${v}, Walk Away Above ${wa}`, `${nm} Analysis: ${v}`, `${nm}: ${v}`, `${nm} | Condo Analysis`]), desc: clip(`${nm} verdict: ${v}. Buy at or below ${s.strip[1][1]}, with the closest competitors, potential gain by unit type, exit buyers and sources.`, 158) }; }
   if (f.kind === 'selling') { const x = f.x, ov = (Object.values(x.scores).reduce((a, v) => a + v[0], 0) / 5).toFixed(1);
     return { title: fit([`${x.name} Analysis: Score ${ov}/10, Prices & Break-even`, `${x.name} Analysis: Score ${ov}/10 & Prices`, `${x.name} Analysis | Condo Analysis`]), desc: clip(`${x.name}: ${x.verdict}. Scored ${ov}/10; ${x.sold}. Units left by type, an HDB upgrader affordability check and the resale price you need to break even.`, 158) }; }
@@ -890,7 +922,9 @@ function analysisDate(id, f) {
   if (f && f.p && HANDBUILT[f.p.id]) return projectLastmod(f.p);
   const s = (f && f.x && CA.std[f.x.id]) || CA.std[id];
   const d = s && s.asOf ? isoDate(s.asOf) : AS_OF;
-  return d > AS_OF ? d : AS_OF;
+  const base = d > AS_OF ? d : AS_OF;
+  if (f && f.p && FACTS_ON.has(f.p.id) && base === AS_OF) return '2026-12-16';
+  return base;
 }
 function caPage(id) {
   const home = id === 'home', f = home ? null : CA.files.get(id);

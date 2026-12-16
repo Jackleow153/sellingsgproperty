@@ -645,7 +645,8 @@ def build(pid, c):
     rents = [x['rent'] for x in res if x['rent'] and x['rent'][1] >= 5]
     if rents:
         rp = sum(r[0] for r in rents) / len(rents); r3 = [r[2] for r in rents if r[2] and r[3] >= 3]
-        checks.append(['Rental yield at this price', f"{rp * 12 / mid * 100:.1f}% gross", f"Competitors' median rent about ${rp:.2f} psf a month (URA rental contracts, {COMP['rentQ']})" + (f"; a 3-bed rents for about {fmt_money(round(sum(r3) / len(r3), -1))} a month." if r3 else '.')])
+        checks.append(['Rental yield at this price', f"{rp * 12 / mid * 100:.1f}% gross", f"Competitors' median rent about ${rp:.2f} psf a month (URA rental contracts, {COMP['rentQ']})" + f"; a {sizes[tm]:,} sq ft {tm} here would rent for about {fmt_money(round(rp * sizes[tm], -1))} a month at that rate"
+                      + (f" (the competitors' own 3-beds, often larger, rent for a median of about {fmt_money(round(sum(r3) / len(r3), -1))})." if r3 else '.')])
     sup = [p for p in ALLP if p['launchSort'] >= 202401 and _nm(p['name']) != _nm(c['name']) and _slug(p['name']) not in (c['geo_key'], *c.get('self_slugs', ())) and GEO.get(_slug(p['name'])) and _km(me, GEO[_slug(p['name'])]) <= 2]
     checks.append(['New supply within 2 km', f"{len(sup)} project{'s' if len(sup) != 1 else ''}", (f"About {sum(p['units'] or 0 for p in sup):,} homes launched since 2024 or coming: " + ', '.join(p['name'] for p in sup[:5]) + ('…' if len(sup) > 5 else '') + '.') if sup else 'No other project launched since 2024 or coming within 2 km.'])
     if c.get('absorb'):

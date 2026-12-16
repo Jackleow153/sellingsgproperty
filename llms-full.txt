@@ -364,13 +364,13 @@ Facts as of: 2026-11-13
 
 ## Chencharu Central Residences
 URL: https://www.sellingsgproperty.com/project/chencharu-central-residences/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-16
 - Project: Chencharu Central Residences
 - Developer: Evia Real Estate, Gamuda Land & Ho Lee Group (entities: Evia MCS, Gamuda (Singapore), H108)
 - Location: Chencharu Close (Khatib, Yishun), District 27 (OCR)
 - Tenure: 99 LH
 - Total units: 875 (planned)
-- Nearest MRT: approx. 5 min walk to Khatib (NS14) MRT (per developer Gamuda)
+- Nearest MRT: approx. 5 min to Khatib (Gamuda; walking not stated)
 
 ## Dorset Gardens
 URL: https://www.sellingsgproperty.com/project/dorset-gardens/
@@ -433,7 +433,7 @@ Facts as of: 2026-11-13
 
 ## Dover Drive (GLS)
 URL: https://www.sellingsgproperty.com/project/dover-drive-gls/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-16
 - Project: Dover Drive (GLS)
 - Developer: Qingjian Realty, Forsea Holdings & Jianan Capital (JV)
 - Location: Dover Drive (Dover-Medway, one-north), District 05 (RCR)
@@ -443,17 +443,17 @@ Facts as of: 2026-11-13
 
 ## Kallang Close (GLS)
 URL: https://www.sellingsgproperty.com/project/kallang-close-gls/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-16
 - Project: Kallang Close (GLS)
 - Developer: Frasers Property & Mitsubishi Estate (entities: Frasers Property Phoenix, MJR Investment)
-- Location: Kallang Close (Kallang River), District 14 (RCR)
+- Location: Kallang Close (Kallang River), District unconfirmed (Frasers states D12)
 - Tenure: 99 LH
 - Total units: 470 (planned)
-- Nearest MRT: Close to Kallang (EW10) MRT
+- Nearest MRT: Close to Kallang (EW10, East-West Line) MRT
 
 ## Holland Plain (Sim Lian, 2nd site)
 URL: https://www.sellingsgproperty.com/project/holland-plain-sim-lian-2nd-site/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-16
 - Project: Holland Plain (Sim Lian, 2nd site)
 - Developer: Sim Lian Group (Sim Lian Land & Sim Lian Development)
 - Location: Holland Plain (off Old Holland Road), District 10 (CCR)
@@ -463,17 +463,17 @@ Facts as of: 2026-11-13
 
 ## Vanda Green (Dunearn Road)
 URL: https://www.sellingsgproperty.com/project/vanda-green-dunearn-road/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-16
 - Project: Vanda Green (Dunearn Road)
 - Developer: Wing Tai Holdings & Metro Holdings (entities: Winrich Investment, Metrobilt Construction)
-- Location: Dunearn Road (Bukit Timah Turf City), District 11 (CCR)
+- Location: Dunearn Road (Bukit Timah Turf City), District 10 (per Wing Tai)
 - Tenure: 99 LH
-- Total units: 330 (planned)
+- Total units: 331 (Wing Tai project page)
 - Nearest MRT: Sixth Avenue (DT7), about a 6 min sheltered walk (Wing Tai project page); future Turf City (CRL, targeted 2032)
 
 ## Lentor Central (GLS, 4th site)
 URL: https://www.sellingsgproperty.com/project/lentor-central-gls-4th-site/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-16
 - Project: Lentor Central (GLS, 4th site)
 - Developer: GuocoLand, Intrepid Investments & TID Residential (Hong Leong Group JV)
 - Location: Lentor Central (Lentor Hills), District 26 (OCR)
@@ -522,7 +522,7 @@ Facts as of: 2026-11-13
 
 ## Lorong Puntong (Sin Ming Avenue GLS)
 URL: https://www.sellingsgproperty.com/project/lorong-puntong-sin-ming-avenue-gls/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-16
 - Project: Lorong Puntong (Sin Ming Avenue GLS)
 - Developer: Eco World Development (S) Pte Ltd
 - Location: Lorong Puntong / Sin Ming Avenue (near Bright Hill MRT), District 20 (RCR)
@@ -541,7 +541,7 @@ Facts as of: 2026-11-13
 
 ## Berlayar Drive (GLS)
 URL: https://www.sellingsgproperty.com/project/berlayar-drive-gls/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-16
 - Project: Berlayar Drive (GLS)
 - Developer: Intrepid Investments & GuocoLand (Singapore) (Hong Leong Group)
 - Location: Berlayar Drive (former Keppel Club, Greater Southern Waterfront), District 04 (RCR)
@@ -551,17 +551,17 @@ Facts as of: 2026-11-13
 
 ## Peck Hay Road (GLS)
 URL: https://www.sellingsgproperty.com/project/peck-hay-road-gls/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-16
 - Project: Peck Hay Road (GLS)
 - Developer: City Developments Limited & Hong Leong Group (entities: CDL Constellation, Garden Estates)
 - Location: Peck Hay Road (Newton), District 09 (CCR)
 - Tenure: 99 LH
-- Total units: 315 (planned)
+- Total units: about 315 (URA est.); CDL ~380, subject to approval
 - Nearest MRT: Newton (NS21/DT11), about 3 min walk (CDL news release, 13 Aug 2026)
 
 ## River Valley Green (Parcel C)
 URL: https://www.sellingsgproperty.com/project/river-valley-green-parcel-c/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-16
 - Project: River Valley Green (Parcel C)
 - Developer: Sunway MCL & CSC Land Group (entities: SMCL Haven 3, CSC Land Group (Singapore))
 - Location: River Valley Green (Great World), District 09 (CCR)
@@ -571,7 +571,7 @@ Facts as of: 2026-11-13
 
 ## Bayshore Drive (mixed-use GLS)
 URL: https://www.sellingsgproperty.com/project/bayshore-drive-mixed-use-gls/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-16
 - Project: Bayshore Drive (mixed-use GLS)
 - Developer: Frasers Property-led consortium with Sunway MCL, Sekisui House & Lum Chang (entities: Gemini Residential, Gemini Trustee)
 - Location: Bayshore Drive (Bedok South), District 16 (OCR)
@@ -581,7 +581,7 @@ Facts as of: 2026-11-13
 
 ## New Upper Changi Road (GLS)
 URL: https://www.sellingsgproperty.com/project/new-upper-changi-road-gls/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-16
 - Project: New Upper Changi Road (GLS)
 - Developer: UOL Group, Singapore Land Group & CapitaLand Development (entities: United Venture Development (Daisy), CL Sapphire)
 - Location: New Upper Changi Road (Bedok), District 16 (OCR)
@@ -591,7 +591,7 @@ Facts as of: 2026-11-13
 
 ## Marina Gardens Lane (2026 GLS site)
 URL: https://www.sellingsgproperty.com/project/marina-gardens-lane-2026-gls-site/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-16
 - Project: Marina Gardens Lane (2026 GLS site)
 - Developer: EL Development Pte Ltd
 - Location: Marina Gardens Lane (Marina South), District 01 (RCR)
@@ -601,7 +601,7 @@ Facts as of: 2026-11-13
 
 ## Orchard Boulevard (2026 GLS site)
 URL: https://www.sellingsgproperty.com/project/orchard-boulevard-2026-gls-site/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-16
 - Project: Orchard Boulevard (2026 GLS site)
 - Developer: Intrepid Investments & TID Residential (Hong Leong Group)
 - Location: Orchard Boulevard / Tomlinson Road, District 10 (CCR)
@@ -696,7 +696,7 @@ Facts as of: 2026-11-13
 
 ## Town Hall Link (White site, name TBA)
 URL: https://www.sellingsgproperty.com/project/town-hall-link-white-site/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-16
 - Project: Town Hall Link (White site, name TBA)
 - Developer: CapitaLand Development, Far East Organization, Sino Group and Sing Holdings (entities: Sunshine Avenue, Sunshine Tower 1, Sunshine Tower 2, Sunshine Mall)
 - Location: Town Hall Link (Jurong Lake District), District 22 (OCR)
@@ -705,7 +705,7 @@ Facts as of: 2026-11-13
 
 ## East Coast Road (GLS, name TBA)
 URL: https://www.sellingsgproperty.com/project/east-coast-road-gls/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-16
 - Project: East Coast Road (GLS, name TBA)
 - Developer: Teambuild Village Pte Ltd and Macritchie Developments Pte. Ltd.
 - Location: East Coast Road (Siglap), District 15 (RCR)
@@ -882,7 +882,7 @@ Facts as of: 2026-11-25
 
 ## One Marina Gardens
 URL: https://www.sellingsgproperty.com/condo-analysis/one-marina-gardens/
-Facts as of: 2026-11-25
+Facts as of: 2026-12-11
 - Project: One Marina Gardens
 - Location: Marina South, D01
 - Tenure: 99 years from 9 Oct 2023

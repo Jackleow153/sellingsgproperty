@@ -24,34 +24,49 @@ P['upper-thomson-road-parcel-a'] = dict(
  expected=(2200, 2400), expected_note='Knight Frank, SRI, ERA and PropNex expected about $2,200 to $2,400 psf or more at the tender (EdgeProp, Oct 2025).',
  sizes={'2-bed': 700, '3-bed': 950, '4-bed': 1250}, sizes_src='sizes_lcr', sizes_note='No unit mix released. Sizes follow Lentor Central Residences nearby (3-bed from 915 sq ft, 4-bed from 1,184 sq ft; Stacked Homes).',
  comps=['Jadescape', 'AMO Residence', 'Lentor Modern'], bull_add=0.0,
- bull_why='No new Confirmed catalyst near the site: Springleaf MRT on the Thomson-East Coast Line has been open since 2020, so the bull case equals the base case.',
- years=5, top_month=48, buy_year=2027, timeline="Buy at the guided first-half 2027 launch. No completion date is published; Springleaf Residence next door launched in August 2025 with keys expected about four years later, so we assume TOP around 2031. Seller's Stamp Duty applies for 4 years, so we test a sale about a year after TOP, in 2032 (5 years), and also 6 years.",
+ bull_why='No new Confirmed catalyst near the site: Springleaf MRT on the Thomson-East Coast Line has been open since 28 Aug 2021, so the bull case equals the base case.',
+ years=5, top_month=48, buy_year=2027, timeline="Buy at the launch Wee Hur targets for the first half of 2027. Wee Hur expects completion in the first half of 2031, subject to execution (1H2026 results, 14 Aug 2026). Seller's Stamp Duty applies for 4 years, so we test a sale about a year after TOP, in 2032 (5 years), and also 6 years.",
  towns=['Ang Mo Kio', 'Bishan', 'Yishun'],
- who='Most buyers at resale will be HDB upgraders from Ang Mo Kio, Bishan and Yishun, and families who want the Thomson-East Coast Line one stop from Lentor and three from Caldecott.',
+ who='Most buyers at resale will be landed owners on Upper Thomson, Mandai and Sembawang Road who want to right-size, their grown-up children, and HDB upgraders from Ang Mo Kio, Bishan, Woodlands and Yishun who want the Thomson-East Coast Line: Lentor is one stop away and Caldecott five.',
  district=[['10-year price trend', 'URA non-landed index about 4.7% a year islandwide. Nearby completed launches grew 3.1% to 5.2% a year from launch to a year after completion (Lentor Modern, AMO Residence, Jadescape).', 'C', 'ppi'],
            ['New vs older resale gap', 'Expected $2,200 to $2,400 psf against The Essence (completed 2023, 84 homes) at $1,477 and Meadows @ Peirce (2012) at $1,704. Few comparable resale condos sit within walking distance.', 'C', 'caveats'],
-           ['Volume and liquidity', 'Only 12 resale condos within 3 km and 3 within 1 km: a thin private resale market near Springleaf. How fast units sell: Not available yet.', 'C', 'caveats'],
+           ['Volume and liquidity', 'Only 14 resale condos within 3 km and 5 within 1 km, with 16 resales in the past 12 months within 2 km (all of them within 1 km): a thin private resale market near Springleaf. How fast units sell: Not available yet.', 'C', 'caveats'],
            ['Rents', 'Gross yields of nearby comparables: Not available yet. URA: suburban (OCR) rents rose 3.1% in Q3 2026.', 'C', 'ura'],
-           ['Supply risk', 'Springleaf Residence (941 homes) next door completes around the same time, Lentor estate projects are about 2 km away, and Thomson Reserve (1,268 homes) launched in Oct 2026.', 'C', 'springleaf']],
+           ['Supply risk', 'Springleaf Residence (941 homes) next door completes around the same time, Lentor estate projects are about 2 km away, and Thomson Reserve (1,268 homes) launched in Oct 2026. The next Lentor site drew a record $1,278 psf ppr in Mar 2026 (Lentor Signature).', 'C', 'springleaf']],
  district_summary='Springleaf is a quiet, green corner of Upper Thomson with a thin resale market, where two new projects next to each other will finish at about the same time.',
  district_line='This district is in a supply-heavy phase: Springleaf Residence (941 homes) and this site (about 595) complete side by side, with few older condos nearby to set resale prices.',
- plan=[['Springleaf MRT (Thomson-East Coast Line)', 'About 130 m', 'Open since 2020', 'Direct line to Orchard and the city; already in prices', 'Confirmed', 'lta_tel'],
+ plan=[['Springleaf MRT (Thomson-East Coast Line)', 'About 130 m in a straight line (about a 2-minute walk)', 'Open since 28 Aug 2021', 'Woodlands 2 stops, Caldecott (Circle Line) 5, Orchard 9; already in prices', 'Confirmed', 'lta_tel'],
+       ['RTS Link to Johor Bahru at Woodlands North', 'Three stops on the Thomson-East Coast Line', 'Targeted for Feb 2027, subject to safety certification and final approvals', 'Easier trips to Johor Bahru; small effect on prices here', 'Planned', 'lta_rts'],
        ['Master Plan 2025 (gazetted 1 Dec 2025)', 'Islandwide', 'In force', 'Keeps the area low-rise residential beside the nature parks', 'Confirmed', 'mp']],
  plan_line='No major transformation is planned near this site. Any growth has to come from the project itself and the wider market.',
- score=[['Location', 6, 'Upper Thomson beside the Central Catchment nature parks; quiet, but few shops and a thin private resale market.'], ['Entry price', None, 'entry'], ['Exit plan', None, 'exit'],
-        ['Nearby food', 4, 'Little within a short walk; the Upper Thomson Road eateries are a bus ride away. Hawker centres within a 10-minute walk: Not checked yet.'],
-        ['MRT proximity', 9, 'Springleaf MRT about 130 m away (straight line): about a 2-minute walk.']],
- pros=['Springleaf MRT about 130 m away', 'Lowest land rate of this batch ($1,062 psf ppr)', 'Green, quiet setting by the nature parks', 'Comparables nearby grew well from launch to completion'],
- cons=['Springleaf Residence (941 homes) next door competes at the exit', 'Thin private resale market nearby', 'Little food within a short walk', 'No new transport catalyst left'],
+ score=[['Location', 6, 'Upper Thomson beside Springleaf Nature Park and Upper Seletar Reservoir Park; quiet, but few shops, no primary school within 1 km and a thin private resale market. Thomson Plaza and Junction 8 are about 15 minutes by car.'], ['Entry price', None, 'entry'], ['Exit plan', None, 'exit'],
+        ['Nearby food', 4, 'A few shophouses along Upper Thomson Road; little else within a short walk. Hawker centres within a 10-minute walk: Not checked yet.'],
+        ['MRT proximity', 9, 'Springleaf MRT about 130 m away (straight line): about a 2-minute walk. Woodlands 2 stops, Woodlands North and the RTS Link 3, Caldecott 5, Orchard 9 (Mount Pleasant station on the way is not open yet).']],
+ pros=['Springleaf MRT about 130 m away (about a 2-minute walk)', 'Shops and a childcare centre (at least 1,000 m²) on the ground floor, required by URA', 'Green, quiet setting by Springleaf Nature Park', 'Comparables nearby grew well from launch to completion'],
+ cons=['Springleaf Residence (941 homes) next door completes about 2 years earlier, with a lower cost base, and competes at the exit', 'No primary school within 1 km', 'Thin private resale market nearby', 'Little food within a short walk', 'Some stacks may face the expressway or Upper Thomson Road: check before booking'],
  compare=[['Springleaf Residence', '$2,175', 'Aug 2025', 'Next door, Springleaf MRT', 'Not tested'], ['Lentor Gardens Residences', '$2,350', 'Jul 2026', 'Lentor MRT', 'Not tested']],
- facts=[['Land price', '$613.9M, about $1,062 psf ppr', 'C', 'edgeprop_ut', '23 Oct 2025'], ['Bids', '5', 'C', 'edgeprop_ut', '23 Oct 2025'], ['Homes', 'About 595 (estimate)', 'R', 'edgeprop_ut', 'Oct 2025'],
-        ['Tenure', '99 years', 'C', 'edgeprop_ut', 'Oct 2025'], ['Launch', 'First half of 2027 (developer guidance)', 'R', 'edgeprop_ut', '2026'], ['Price list, unit mix, name', 'Not available yet', 'C', 'edgeprop_ut', '25 Nov 2026']],
+ facts=[['Land price', '$613.9M, about $1,062 psf ppr', 'C', 'ura_ut', '31 Oct 2025'], ['Bids', '5: $1,062 (Wee Hur, GSC) · $1,040 (Frasers, Soilbuild) · $945 · $940 · $934 psf ppr', 'C', 'ura_ut_bids', '23 Oct 2025'],
+        ['Developer', 'Wee Hur Property and GSC Holdings (URA); reported: Wee Hur holds 50%, and GSC is its largest shareholder', 'C', 'ura_ut', '31 Oct 2025'],
+        ['Earlier tender', 'Closed 19 Jun 2024 with no bids, when long-stay serviced apartments were required; relaunched 24 Jun 2025 without that requirement', 'C', 'ura_ut24', 'Jun 2025'],
+        ['Use', 'Homes with shops on the 1st storey; a childcare centre of at least 1,000 m² GFA', 'C', 'ura_ut_site', 'Jun 2025'],
+        ['Homes', '596 (Wee Hur); URA estimated about 595', 'R', 'weehur_ut', '14 Aug 2026'],
+        ['Tenure', '99 years', 'C', 'ura_ut', 'Oct 2025'], ['Launch', 'First half of 2027 (Wee Hur)', 'R', 'weehur_ut', '14 Aug 2026'],
+        ['Completion', 'First half of 2031 (Wee Hur, subject to execution)', 'R', 'weehur_ut', '14 Aug 2026'],
+        ['Price list, unit mix, name', 'Not available yet', 'C', 'ura_ut', '10 Dec 2026']],
  faq_extra=[['Is the Upper Thomson Road Parcel A condo a good investment?', None], ['How does it compare with Springleaf Residence?', 'Springleaf Residence, next door, launched at $2,175 psf in August 2025 and sold 870 of 941 homes that weekend (GuocoLand). This site paid more for its land ($1,062 against $905 psf ppr), so expect it to launch higher.']],
  src_extra={'springleaf': ['GuocoLand, Springleaf Residence 870 of 941 sold at $2,175 psf, Aug 2025 (as set out in our Springleaf Residence file)', '/condo-analysis/springleaf-residence/'],
             'lentorgardens': ['Lentor Gardens Residences launch at $2,350 psf, Jul 2026 (our Lentor Gardens Residences file)', '/condo-analysis/lentor-gardens-residences/'],
             'caveats': ['URA private residential transactions (caveats), Nov 2025 to Oct 2026', '/condo-analysis/upper-thomson-road-parcel-a/#near'],
             'lta_tel': ['LTA, Thomson-East Coast Line', 'https://www.lta.gov.sg/content/ltagov/en/upcoming_projects/rail_expansion/thomson_east_coast_line.html'],
             'mp': ['URA, Master Plan 2025 gazetted, 1 Dec 2025', 'https://www.ura.gov.sg/Corporate/Media-Room/Media-Releases/pr25-64'],
+            'ura_ut': ['URA, tender award for Upper Thomson Road (Parcel A), 31 Oct 2025', 'https://www.ura.gov.sg/corporate/media-room/media-releases/pr25-56'],
+            'ura_ut_bids': ['URA, tender closing for Upper Thomson Road (Parcel A), Annex A with all bids, 23 Oct 2025', 'https://www.ura.gov.sg/news/media/pr25-54/'],
+            'ura_ut24': ['URA, tender closing for Upper Thomson Road (Parcel A) and River Valley Green (Parcel A), Jun 2024', 'https://www.ura.gov.sg/Corporate/Media-Room/Media-Releases/pr24-30'],
+            'ura_ut_site': ['URA, release of the Upper Thomson Road (Parcel A) site, Annex A (childcare centre, serviced apartments not mandated), Jun 2025', 'https://www.ura.gov.sg/Corporate/Media-Room/Media-Releases/pr25-31'],
+            'weehur_ut': ['Wee Hur 1H2026 results (SGX, 14 Aug 2026), as summarised by Growbeansprout and Quartr: 596 units, launch 1H 2027, completion 1H 2031', 'https://growbeansprout.com/wee-hur-1h26-dividend'],
+            'lta_rts': ['LTA, RTS Link passenger service targeted for Feb 2027, Oct 2026', 'https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/10/news-releases/grantors-informed-rts-link-service-targeted-feb-2027.html'],
+            'springleaf_ura': ['URA caveats, Springleaf Residence developer sales by size (2-bed 527-646 sq ft, 3-bed 786-1,259, 4-bed 1,227), to Nov 2026', 'https://eservice.ura.gov.sg/property-market-information/pmiResidentialTransactionSearch'],
+            'thomsonreserve': ['Our Thomson Reserve file (1,143 of 1,268 sold at $2,900 psf, developers, Oct 2026)', '/condo-analysis/thomson-reserve/'],
             'edgeprop_ut': ['EdgeProp, Wee Hur leads five-way tussle for Upper Thomson site at $1,062 psf ppr, Oct 2025', 'https://www.edgeprop.sg/property-news/wee-hur-holdings-leads-five-way-tussle-upper-thomson-gls-site-bid-1062-psf-ppr'],
             'sizes_lcr': SIZES_LCR, **COMPLETED},
  chart_comps=['Jadescape', 'AMO Residence', 'Lentor Modern'], confidence='Low',
@@ -144,3 +159,54 @@ P['bedok-rise-site'] = dict(
 if __name__ == '__main__':
     out = {pid: build(pid, c) for pid, c in P.items()}
     print(json.dumps(out, ensure_ascii=False, separators=(',', ':')))
+
+
+def _ut_view(o):
+    """Jack Leow's view from his Upper Thomson Parcel A video (10 Dec 2026). The buy-at and walk-away prices stay the standard's."""
+    o['asOf'] = '10 Dec 2026'   # content last changed 10 Dec 2026 (other analyses keep the global AS_OF)
+    o['strip'][0][1] = 'Wait for the price list'
+    o['verdict']['line'] = ('Wait for the price list. The land price points to a launch around $2,300 psf or more, above the walk-away line, so at launch the most likely answer is walk away. '
+                            + o['verdict']['line'] + ' If you missed Springleaf Residence, do not chase the next launch at $100k or more extra.')
+    for r in o['comps']:   # launch competitors are priced from the developer's average for its main 3-bed layout (like for like by size)
+        if r[13] == 'launch average': r[13] = '3-bed layout launch average'
+    i = [r[0] for r in o['priceA']].index('Likely launch, from cost')
+    o['priceA'].insert(i, ['Lowest likely launch', 'about $2,185 to $2,280 psf', 'E', None,
+                           'Break-even plus a 15% to 20% margin, the low end of what developers aim for: roughly the lowest price they would want to launch at. '
+                           'Launches since 2023 averaged 27%, which points higher (next row).'])
+    o['priceDecide'] += (' Launch competitors are priced from the developer\'s average for their main 3-bed layout, so Springleaf Residence shows $2,195 '
+                         '(its launch average across all units was $2,175) and Lentor Gardens Residences $2,317 ($2,350 across all units). Lentor Gardens is '
+                         '2,105 m away, just outside the 2 km limit for launches, so it is shown but not counted. '
+                         'Cross-checks (Jack Leow, 10 Dec 2026). Land anchor next door: Springleaf Residence paid $905 psf ppr for its land and launched at '
+                         '$2,175 psf; this site paid $157 more, which with prices moving on since 2025 points to about $2,330 to $2,400. Lentor anchor: '
+                         'Lentor Gardens Residences paid $920 and launched at $2,350 in July 2026; $142 more points to about $2,450 to $2,500, a ceiling '
+                         'because a land-cost gap never carries over one for one between two estates. The land maths says the developer will want '
+                         'about $2,300 or more; what it is worth to a buyer is $2,130 to $2,240. That gap is the whole story.')
+    o['points'].insert(2, ['🏢', 'Springleaf Residence next door, like for like', 'bad',
+                           'Springleaf buyers paid an average of $2,176 psf for a 2-bed, $2,178 for a 3-bed and $2,163 for a 4-bed (URA caveats, 340, 379 and 138 '
+                           'sales); typical cheques were about $1.37M, $1.93M and $2.64M. At the expected $2,299 psf a 950 sq ft 3-bed here is about $2.18M: '
+                           'about $115k more than the same size at Springleaf, and about $250k more than the typical Springleaf 3-bed. At the $2,240 walk-away '
+                           'price the like-for-like gap drops to about $60k, but the cheque is still about $200k more. Springleaf has no 2-bed this big '
+                           '(its largest is 646 sq ft), so the 2-bed comparison is hypothetical.'])
+    yl = 'about 1.9% to 2.4% gross'
+    rent_txt = ("A 950 sq ft 3-bed here should rent for roughly $3,500 to $4,450 a month: about $3,500 at the competitors' median $3.68 psf a month "
+                "(URA rental contracts), up to $4,450, the median 3-bed rent at The Estuary, whose 3-beds are larger. At $2.18M that is about 1.9% to 2.4% gross, "
+                "below the 2.5% the CPF Ordinary Account pays.")
+    for r in o['checks']:
+        if r[0] == 'Rental yield at this price': r[1], r[2] = yl, rent_txt
+    for r in o['district']['rows']:
+        if r[0] == 'Rents': r[1] = yl[0].upper() + yl[1:] + ' at this price. ' + rent_txt
+    i = [r[1] for r in o['rec']].index('Walk away')
+    o['rec'].insert(i + 1, ['⏸️', 'Wait', 'Wait for the price list. If the 3-bed is above $2,240 psf, walk away: there will be other launches. '
+                                          'At or below $2,240 the like-for-like gap to Springleaf is about $60k, and it becomes a buy for own stay.'])
+    o['rec'].append(['🛏️', '4-bed', 'Buy at or below $2,080 psf (about $2.60M), walk away above $2,180 (about $2.73M). At the expected price, skip the 4-beds.'])
+    o['rec'].append(['⚖️', 'Compare like with like', 'Thomson Reserve sold 90% at $2,900 psf in October, but it is in the city fringe (RCR), a different market. '
+                                                     'Compare this site with Springleaf and Lentor, not with Bright Hill.'])
+    o['faq'].append(['Does Thomson Reserve at $2,900 psf make this site look cheap?',
+                     'No. Thomson Reserve sold 1,143 of 1,268 homes at an average of $2,900 psf in October 2026 (developers), but it is in the city fringe (RCR, D20), '
+                     'a different market. The right comparisons are Springleaf Residence next door ($2,175 psf at launch) and Lentor Gardens Residences ($2,350).'])
+    o['faq'].append(['Who is the developer and when will it be completed?',
+                     'Wee Hur Property and GSC Holdings won the site at $1,062 psf ppr in October 2025 (URA). Wee Hur plans 596 homes with shops and a childcare centre on the '
+                     'ground floor, a sales launch in the first half of 2027 and completion in the first half of 2031 (1H2026 results, 14 Aug 2026).'])
+    return o
+
+POST2 = {'upper-thomson-road-parcel-a': _ut_view}

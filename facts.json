@@ -1126,7 +1126,7 @@
     {
       "name": "Chencharu Central Residences",
       "url": "https://www.sellingsgproperty.com/project/chencharu-central-residences/",
-      "date": "2026-11-13",
+      "date": "2026-12-16",
       "facts": [
         {
           "name": "Project",
@@ -1150,7 +1150,7 @@
         },
         {
           "name": "Nearest MRT",
-          "value": "approx. 5 min walk to Khatib (NS14) MRT (per developer Gamuda)"
+          "value": "approx. 5 min to Khatib (Gamuda; walking not stated)"
         }
       ]
     },
@@ -1339,7 +1339,7 @@
     {
       "name": "Dover Drive (GLS)",
       "url": "https://www.sellingsgproperty.com/project/dover-drive-gls/",
-      "date": "2026-11-13",
+      "date": "2026-12-16",
       "facts": [
         {
           "name": "Project",
@@ -1370,7 +1370,7 @@
     {
       "name": "Kallang Close (GLS)",
       "url": "https://www.sellingsgproperty.com/project/kallang-close-gls/",
-      "date": "2026-11-13",
+      "date": "2026-12-16",
       "facts": [
         {
           "name": "Project",
@@ -1382,7 +1382,7 @@
         },
         {
           "name": "Location",
-          "value": "Kallang Close (Kallang River), District 14 (RCR)"
+          "value": "Kallang Close (Kallang River), District unconfirmed (Frasers states D12)"
         },
         {
           "name": "Tenure",
@@ -1394,14 +1394,14 @@
         },
         {
           "name": "Nearest MRT",
-          "value": "Close to Kallang (EW10) MRT"
+          "value": "Close to Kallang (EW10, East-West Line) MRT"
         }
       ]
     },
     {
       "name": "Holland Plain (Sim Lian, 2nd site)",
       "url": "https://www.sellingsgproperty.com/project/holland-plain-sim-lian-2nd-site/",
-      "date": "2026-11-13",
+      "date": "2026-12-16",
       "facts": [
         {
           "name": "Project",
@@ -1432,7 +1432,7 @@
     {
       "name": "Vanda Green (Dunearn Road)",
       "url": "https://www.sellingsgproperty.com/project/vanda-green-dunearn-road/",
-      "date": "2026-11-13",
+      "date": "2026-12-16",
       "facts": [
         {
           "name": "Project",
@@ -1444,7 +1444,7 @@
         },
         {
           "name": "Location",
-          "value": "Dunearn Road (Bukit Timah Turf City), District 11 (CCR)"
+          "value": "Dunearn Road (Bukit Timah Turf City), District 10 (per Wing Tai)"
         },
         {
           "name": "Tenure",
@@ -1452,7 +1452,7 @@
         },
         {
           "name": "Total units",
-          "value": "330 (planned)"
+          "value": "331 (Wing Tai project page)"
         },
         {
           "name": "Nearest MRT",
@@ -1463,7 +1463,7 @@
     {
       "name": "Lentor Central (GLS, 4th site)",
       "url": "https://www.sellingsgproperty.com/project/lentor-central-gls-4th-site/",
-      "date": "2026-11-13",
+      "date": "2026-12-16",
       "facts": [
         {
           "name": "Project",
@@ -1614,7 +1614,7 @@
     {
       "name": "Lorong Puntong (Sin Ming Avenue GLS)",
       "url": "https://www.sellingsgproperty.com/project/lorong-puntong-sin-ming-avenue-gls/",
-      "date": "2026-11-13",
+      "date": "2026-12-16",
       "facts": [
         {
           "name": "Project",
@@ -1672,7 +1672,7 @@
     {
       "name": "Berlayar Drive (GLS)",
       "url": "https://www.sellingsgproperty.com/project/berlayar-drive-gls/",
-      "date": "2026-11-13",
+      "date": "2026-12-16",
       "facts": [
         {
           "name": "Project",
@@ -1703,7 +1703,7 @@
     {
       "name": "Peck Hay Road (GLS)",
       "url": "https://www.sellingsgproperty.com/project/peck-hay-road-gls/",
-      "date": "2026-11-13",
+      "date": "2026-12-16",
       "facts": [
         {
           "name": "Project",
@@ -1723,7 +1723,7 @@
         },
         {
           "name": "Total units",
-          "value": "315 (planned)"
+          "value": "about 315 (URA est.); CDL ~380, subject to approval"
         },
         {
           "name": "Nearest MRT",
@@ -1734,7 +1734,7 @@
     {
       "name": "River Valley Green (Parcel C)",
       "url": "https://www.sellingsgproperty.com/project/river-valley-green-parcel-c/",
-      "date": "2026-11-13",
+      "date": "2026-12-16",
       "facts": [
         {
           "name": "Project",
@@ -1765,7 +1765,7 @@
     {
       "name": "Bayshore Drive (mixed-use GLS)",
       "url": "https://www.sellingsgproperty.com/project/bayshore-drive-mixed-use-gls/",
-      "date": "2026-11-13",
+      "date": "2026-12-16",
       "facts": [
         {
           "name": "Project",
@@ -1796,7 +1796,7 @@
     {
       "name": "New Upper Changi Road (GLS)",
       "url": "https://www.sellingsgproperty.com/project/new-upper-changi-road-gls/",
-      "date": "2026-11-13",
+      "date": "2026-12-16",
       "facts": [
         {
           "name": "Project",
@@ -1827,7 +1827,7 @@
     {
       "name": "Marina Gardens Lane (2026 GLS site)",
       "url": "https://www.sellingsgproperty.com/project/marina-gardens-lane-2026-gls-site/",
-      "date": "2026-11-13",
+      "date": "2026-12-16",
       "facts": [
         {
           "name": "Project",
@@ -1858,7 +1858,7 @@
     {
       "name": "Orchard Boulevard (2026 GLS site)",
       "url": "https://www.sellingsgproperty.com/project/orchard-boulevard-2026-gls-site/",
-      "date": "2026-11-13",
+      "date": "2026-12-16",
       "facts": [
         {
           "name": "Project",
@@ -2148,7 +2148,7 @@
     {
       "name": "Town Hall Link (White site, name TBA)",
       "url": "https://www.sellingsgproperty.com/project/town-hall-link-white-site/",
-      "date": "2026-11-13",
+      "date": "2026-12-16",
       "facts": [
         {
           "name": "Project",
@@ -2175,7 +2175,7 @@
     {
       "name": "East Coast Road (GLS, name TBA)",
       "url": "https://www.sellingsgproperty.com/project/east-coast-road-gls/",
-      "date": "2026-11-13",
+      "date": "2026-12-16",
       "facts": [
         {
           "name": "Project",
@@ -2721,7 +2721,7 @@
     {
       "name": "One Marina Gardens",
       "url": "https://www.sellingsgproperty.com/condo-analysis/one-marina-gardens/",
-      "date": "2026-11-25",
+      "date": "2026-12-11",
       "facts": [
         {
           "name": "Project",
