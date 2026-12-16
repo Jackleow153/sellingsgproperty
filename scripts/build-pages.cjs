@@ -205,7 +205,12 @@ const crumbSchema = items => ({ '@context': 'https://schema.org', '@type': 'Brea
 
 // ---------- project pages ----------
 const unitsText = p => p.unitsLabel || (p.totalUnits ? `${p.unitsEst ? 'about ' : ''}${p.totalUnits.toLocaleString('en-US')}` : null);
-const homesPhrase = p => p.unitsLabel ? `, with ${p.unitsLabel}` : (p.totalUnits ? `, with ${unitsText(p)} homes` : '');
+// A units label is a count plus a citation ("331 (Wing Tai project page)"). The lede needs "homes" after the count.
+const homesPhrase = p => {
+  if (!p.unitsLabel) return p.totalUnits ? `, with ${unitsText(p)} homes` : '';
+  const label = /\b(?:homes|units)\b/i.test(p.unitsLabel) ? p.unitsLabel : p.unitsLabel.replace(/^((?:about\s+)?[\d,]+)/i, '$1 homes');
+  return `, with ${label}`;
+};
 // Entries revised on 16 Dec 2026. Other pages keep the data-set date.
 const FACTS_ON = new Set([37, 44, 45, 46, 47, 48, 53, 55, 56, 57, 58, 59, 60, 61, 71, 72]);
 const projectDate = p => (p && FACTS_ON.has(p.id) ? '2026-12-16' : AS_OF);

@@ -1382,7 +1382,7 @@
         },
         {
           "name": "Location",
-          "value": "Kallang Close (Kallang River), District unconfirmed (Frasers states D12)"
+          "value": "Kallang Close (Kallang River), Kallang (district TBC; Frasers states D12)"
         },
         {
           "name": "Tenure",
@@ -1394,7 +1394,7 @@
         },
         {
           "name": "Nearest MRT",
-          "value": "Close to Kallang (EW10, East-West Line) MRT"
+          "value": "Near Kallang (EW10, East-West Line) MRT (walking time estimate)"
         }
       ]
     },
@@ -1723,7 +1723,7 @@
         },
         {
           "name": "Total units",
-          "value": "about 315 (URA est.); CDL ~380, subject to approval"
+          "value": "about 315 (URA est.; CDL ~380, subject to approval)"
         },
         {
           "name": "Nearest MRT",
