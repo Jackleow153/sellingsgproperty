@@ -1,0 +1,49 @@
+{
+  "agentId": "https://www.sellingsgproperty.com/#jackleow",
+  "agencyId": "https://sg.propnex.com/#organization",
+  "siteOrgId": "https://www.sellingsgproperty.com/#organization",
+  "byline": "Written and reviewed by Jack Leow (CEA R074023I), PropNex Realty Pte Ltd (CEA Licence L3008022J).",
+  "agency": {
+    "@type": "RealEstateAgent",
+    "@id": "https://sg.propnex.com/#organization",
+    "name": "PropNex Realty Pte. Ltd.",
+    "legalName": "PropNex Realty Pte. Ltd.",
+    "url": "https://sg.propnex.com/",
+    "telephone": "+65 6820 8000",
+    "identifier": [
+      {"@type": "PropertyValue", "propertyID": "CEA Estate Agent Licence", "value": "L3008022J"},
+      {"@type": "PropertyValue", "propertyID": "UEN", "value": "199903004H"}
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "480 Lorong 6 Toa Payoh, #10-01 HDB Hub East Wing",
+      "addressLocality": "Singapore",
+      "postalCode": "310480",
+      "addressCountry": "SG"
+    }
+  },
+  "agent": {
+    "@type": ["RealEstateAgent", "Person"],
+    "@id": "https://www.sellingsgproperty.com/#jackleow",
+    "name": "Jack Leow",
+    "alternateName": "Leow Thai Chee",
+    "jobTitle": "Property Agent",
+    "email": "sellingsgproperty@gmail.com",
+    "identifier": {"@type": "PropertyValue", "propertyID": "CEA Registration Number", "value": "R074023I"},
+    "parentOrganization": {"@id": "https://sg.propnex.com/#organization"},
+    "worksFor": {"@id": "https://sg.propnex.com/#organization"},
+    "url": "https://www.sellingsgproperty.com/about/",
+    "sameAs": [
+      "https://www.propertyguru.com.sg/agent/jack-leow-14745618",
+      "https://sg.linkedin.com/in/jack-leow"
+    ],
+    "areaServed": {"@type": "Country", "name": "Singapore"}
+  },
+  "siteOrg": {
+    "@type": "Organization",
+    "@id": "https://www.sellingsgproperty.com/#organization",
+    "name": "SellingSgProperty",
+    "url": "https://www.sellingsgproperty.com/",
+    "logo": "https://www.sellingsgproperty.com/assets/icon-512.png"
+  }
+}
