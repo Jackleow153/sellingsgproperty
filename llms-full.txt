@@ -733,26 +733,6 @@ Facts as of: 2026-11-13
 - Estimated homes: about 505
 - Allowed use: Residential
 
-## Berlayar Close (GLS site)
-URL: https://www.sellingsgproperty.com/land-sites/berlayar-close/
-Facts as of: 2026-11-13
-- Site: Berlayar Close
-- Location: Berlayar Close (former Keppel Club, Greater Southern Waterfront), District 04 (RCR)
-- Programme: 2H2026 Confirmed List
-- Status: Tender launch planned Dec 2026
-- Estimated homes: about 695
-- Allowed use: Residential
-
-## Holland Plain (2H2026 GLS site)
-URL: https://www.sellingsgproperty.com/land-sites/holland-plain-2h2026/
-Facts as of: 2026-11-13
-- Site: Holland Plain (2H2026 GLS site)
-- Location: Holland Plain (off Holland Road), District 10 (CCR)
-- Programme: 2H2026 Confirmed List
-- Status: Tender launch planned Dec 2026
-- Estimated homes: capped at 610
-- Allowed use: Residential
-
 ## Jurong East Avenue 1 (EC site)
 URL: https://www.sellingsgproperty.com/land-sites/jurong-east-avenue-1-ec/
 Facts as of: 2026-11-13
@@ -852,6 +832,26 @@ Facts as of: 2026-11-13
 - Status: Open for application
 - Estimated homes: about 440
 - Allowed use: White site
+
+## Holland Plain (2H2026 GLS site)
+URL: https://www.sellingsgproperty.com/land-sites/holland-plain-2h2026/
+Facts as of: 2026-11-13
+- Site: Holland Plain (2H2026 GLS site)
+- Location: Holland Plain (off Holland Road), District 10 (CCR)
+- Programme: 2H2026 Confirmed List
+- Status: Tender launched 10 Dec 2026; closes 12 noon, 4 Mar 2027
+- Estimated homes: capped at 610
+- Tenure: 99 years
+
+## Berlayar Close (GLS site)
+URL: https://www.sellingsgproperty.com/land-sites/berlayar-close/
+Facts as of: 2026-11-13
+- Site: Berlayar Close
+- Location: Berlayar Close (former Keppel Club, Greater Southern Waterfront), District 04 (RCR)
+- Programme: 2H2026 Confirmed List
+- Status: Tender launched 10 Dec 2026; closes 12 noon, 18 Mar 2027
+- Estimated homes: about 695
+- Tenure: 99 years
 
 ## Promenade Peak
 URL: https://www.sellingsgproperty.com/condo-analysis/promenade-peak/

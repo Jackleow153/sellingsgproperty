@@ -2266,68 +2266,6 @@
       ]
     },
     {
-      "name": "Berlayar Close (GLS site)",
-      "url": "https://www.sellingsgproperty.com/land-sites/berlayar-close/",
-      "date": "2026-11-13",
-      "facts": [
-        {
-          "name": "Site",
-          "value": "Berlayar Close"
-        },
-        {
-          "name": "Location",
-          "value": "Berlayar Close (former Keppel Club, Greater Southern Waterfront), District 04 (RCR)"
-        },
-        {
-          "name": "Programme",
-          "value": "2H2026 Confirmed List"
-        },
-        {
-          "name": "Status",
-          "value": "Tender launch planned Dec 2026"
-        },
-        {
-          "name": "Estimated homes",
-          "value": "about 695"
-        },
-        {
-          "name": "Allowed use",
-          "value": "Residential"
-        }
-      ]
-    },
-    {
-      "name": "Holland Plain (2H2026 GLS site)",
-      "url": "https://www.sellingsgproperty.com/land-sites/holland-plain-2h2026/",
-      "date": "2026-11-13",
-      "facts": [
-        {
-          "name": "Site",
-          "value": "Holland Plain (2H2026 GLS site)"
-        },
-        {
-          "name": "Location",
-          "value": "Holland Plain (off Holland Road), District 10 (CCR)"
-        },
-        {
-          "name": "Programme",
-          "value": "2H2026 Confirmed List"
-        },
-        {
-          "name": "Status",
-          "value": "Tender launch planned Dec 2026"
-        },
-        {
-          "name": "Estimated homes",
-          "value": "capped at 610"
-        },
-        {
-          "name": "Allowed use",
-          "value": "Residential"
-        }
-      ]
-    },
-    {
       "name": "Jurong East Avenue 1 (EC site)",
       "url": "https://www.sellingsgproperty.com/land-sites/jurong-east-avenue-1-ec/",
       "date": "2026-11-13",
@@ -2634,6 +2572,68 @@
         {
           "name": "Allowed use",
           "value": "White site"
+        }
+      ]
+    },
+    {
+      "name": "Holland Plain (2H2026 GLS site)",
+      "url": "https://www.sellingsgproperty.com/land-sites/holland-plain-2h2026/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "Holland Plain (2H2026 GLS site)"
+        },
+        {
+          "name": "Location",
+          "value": "Holland Plain (off Holland Road), District 10 (CCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "2H2026 Confirmed List"
+        },
+        {
+          "name": "Status",
+          "value": "Tender launched 10 Dec 2026; closes 12 noon, 4 Mar 2027"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "capped at 610"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years"
+        }
+      ]
+    },
+    {
+      "name": "Berlayar Close (GLS site)",
+      "url": "https://www.sellingsgproperty.com/land-sites/berlayar-close/",
+      "date": "2026-11-13",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "Berlayar Close"
+        },
+        {
+          "name": "Location",
+          "value": "Berlayar Close (former Keppel Club, Greater Southern Waterfront), District 04 (RCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "2H2026 Confirmed List"
+        },
+        {
+          "name": "Status",
+          "value": "Tender launched 10 Dec 2026; closes 12 noon, 18 Mar 2027"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "about 695"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years"
         }
       ]
     },
