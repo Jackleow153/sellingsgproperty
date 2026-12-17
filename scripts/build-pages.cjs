@@ -445,6 +445,21 @@ function glsSection() {
 ${rows}
 </tbody></table></div>`;
 }
+// Optional asOf or lastVerified (YYYY-MM-DD, or any date isoDate can parse) overrides the shared AS_OF date for that land site only.
+function landFreshness(g) {
+  const raw = g && (g.asOf || g.lastVerified);
+  if (raw == null || String(raw).trim() === '') return { iso: AS_OF, label: AS_OF_LABEL };
+  const text = String(raw).trim();
+  const iso = /^\d{4}-\d{2}-\d{2}$/.test(text) ? text : isoDate(text);
+  const label = new Date(iso + 'T00:00:00Z').toLocaleDateString('en-SG', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+  return { iso, label };
+}
+// areaLabel is the full area phrase. areaNote is only the parenthetical, appended to "N ha".
+function landAreaPhrase(g) {
+  if (g.areaLabel) return String(g.areaLabel);
+  if (g.areaNote) return `${g.areaHa} ha (${g.areaNote})`;
+  return '';
+}
 function landSitePage(g) {
   const url = SITE + landPath(g);
   const n = g.name.replace(/\s*\((?:GLS site|Reserve List|White site, Reserve List|EC site)\)\s*$/, '');
@@ -454,9 +469,14 @@ function landSitePage(g) {
   const reserve = /Reserve/.test(g.list);
   const when = reserve ? 'Open for Application' : g.status.replace(/\s*\(.*\)$/, '').replace(/^Tender launch planned/, 'Tender').replace(/ 2026$/, '');
   const title = [`${base} ${reserve ? 'Reserve List' : 'GLS'} Site (D${districtOf(g)}): ${g.units.toLocaleString('en-US')} Homes, ${when}`, `${base} ${reserve ? 'Reserve List' : 'GLS'} Site (D${districtOf(g)}): ${g.units.toLocaleString('en-US')} Homes`, `${base} GLS Site | D${districtOf(g)}`].find(t => t.length <= 66);
-  const lead = `${n} is a ${g.areaHa} ha government land site at ${placeOf(g)} in District ${districtOf(g)} (${g.district.toUpperCase()}), on the ${g.list}. URA estimates ${units} homes at a plot ratio of ${g.gpr}. Status: ${g.status}.`;
+  const fresh = landFreshness(g);
+  const areaPhrase = landAreaPhrase(g);
+  const areaShown = areaPhrase || `${g.areaHa} ha`;
+  const lead = `${n} is a ${areaShown} government land site at ${placeOf(g)} in District ${districtOf(g)} (${g.district.toUpperCase()}), on the ${g.list}. URA estimates ${units} homes at a plot ratio of ${g.gpr}. Status: ${g.status}.`;
   const desc = clip(lead, 158);
   const bc = [['/', 'Home'], ['/new-launch-condos/', 'New Launch Condos'], ['/new-launch-condos/#gls', 'Land sites (GLS)'], [landPath(g), n]];
+  const areaFact = areaPhrase || `${g.areaHa} ha (about ${Math.round(g.areaHa * 107639).toLocaleString('en-US')} sq ft)`;
+  // A custom area phrase is kept with the usual six facts (one extra row). Without one, Site area stays past the cap, as before.
   const rows = [
     ['Site', n],
     ['Location', `${placeOf(g)}, District ${districtOf(g)} (${g.district.toUpperCase()})`],
@@ -464,9 +484,10 @@ function landSitePage(g) {
     ['Status', g.status],
     ['Estimated homes', units],
     ...(g.tenure ? [['Tenure', g.tenure]] : []),
+    ...(areaPhrase ? [['Site area', areaFact]] : []),
     ['Allowed use', g.use],
-    ['Site area', `${g.areaHa} ha (about ${Math.round(g.areaHa * 107639).toLocaleString('en-US')} sq ft)`],
-  ].filter(([, v]) => known(v)).slice(0, 6);
+    ...(areaPhrase ? [] : [['Site area', areaFact]]),
+  ].filter(([, v]) => known(v)).slice(0, areaPhrase ? 7 : 6);
   const faq = [
     [`What is the ${n} land site?`, lead],
     [`When will the ${n} site be sold?`, /Reserve/.test(g.list) ? `It is on the Reserve List, so it is only put up for tender if a developer offers a minimum price the Government accepts. Status: ${g.status}.` : `${g.status}. The site is awarded after URA${g.agent === 'HDB' ? ' and HDB' : ''} evaluate the bids, usually within a few weeks of the tender closing.`],
@@ -480,9 +501,9 @@ ${crumbs(bc)}
 <div class="kicker">Government land site · ${esc(g.list)}</div>
 <h1>${esc(g.name)}</h1>
 <p class="sub">${esc(placeOf(g))} · District ${districtOf(g)} (${g.district.toUpperCase()})</p>
-<div class="badges"><span class="badge up">${esc(g.status)}</span><span class="badge">${esc(units)} homes</span><span class="badge">${g.areaHa} ha</span></div>
+<div class="badges"><span class="badge up">${esc(g.status)}</span><span class="badge">${esc(units)} homes</span><span class="badge">${esc(areaShown)}</span></div>
 <div class="answer"><p>${esc(lead)}</p></div>
-${citeBlock(rows, AS_OF, AS_OF_LABEL)}
+${citeBlock(rows, fresh.iso, fresh.label)}
 <p class="asof">Sources: URA and HDB.</p>
 ${g.notes ? `<h2>What to know</h2><p>${esc(g.notes)}</p>` : ''}
 <h2>Sources</h2><ul class="links">${g.sources.map(x => `<li><a href="${esc(x.u)}" rel="noopener">${esc(x.t)}</a></li>`).join('')}</ul>
@@ -494,7 +515,7 @@ ${faqHtml(faqForRows(rows, n).concat(faq))}
 <aside class="side"><div class="card cta-card"><h3>Planning a purchase around new supply?</h3><p>Get an independent 30-minute review of what upcoming land sales mean for prices and timing in your target area. No obligation.</p><a class="btn" href="/contact/">Book a free consultation</a></div></aside>
 </div></div>`;
   const schema = [
-    { '@type': 'WebPage', '@id': url + '#webpage', url, name: title, description: desc, dateModified: AS_OF, inLanguage: 'en-SG', isPartOf: { '@id': SITE + '/#website' }, ...credit(AGENCY_ID), about: { '@id': url + '#place' } },
+    { '@type': 'WebPage', '@id': url + '#webpage', url, name: title, description: desc, dateModified: fresh.iso, inLanguage: 'en-SG', isPartOf: { '@id': SITE + '/#website' }, ...credit(AGENCY_ID), about: { '@id': url + '#place' } },
     { '@type': 'Place', '@id': url + '#place', name: g.name, description: rows.map(([k, v]) => `${k}: ${v}.`).join(' '), additionalProperty: factSchema(rows), address: { '@type': 'PostalAddress', streetAddress: placeOf(g), addressLocality: 'Singapore', addressRegion: 'District ' + districtOf(g), addressCountry: 'SG' } },
     { '@type': 'FAQPage', mainEntity: faqForRows(rows, n).concat(faq).map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
     crumbSchema(bc),
@@ -898,7 +919,8 @@ function publishedFactRows(file) {
   if (!m) return null;
   const decode = s => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/\s+/g, ' ').trim();
   const rows = [...m[1].matchAll(/<th[^>]*>([\s\S]*?)<\/th>\s*<td>([\s\S]*?)<\/td>/gi)].map(x => [decode(x[1]), decode(x[2])]).filter(([, v]) => v);
-  return rows.length ? rows.slice(0, 6) : null;
+  // Land pages may keep one extra row when a site sets areaLabel or areaNote. Other pages stay at six.
+  return rows.length ? rows.slice(0, String(file).startsWith('land-sites/') ? 7 : 6) : null;
 }
 function resaleFacts(id, f) {
   const c = f.x || {};

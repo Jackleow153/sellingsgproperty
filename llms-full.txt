@@ -835,7 +835,7 @@ Facts as of: 2026-11-13
 
 ## Holland Plain (2H2026 GLS site)
 URL: https://www.sellingsgproperty.com/land-sites/holland-plain-2h2026/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-17
 - Site: Holland Plain (2H2026 GLS site)
 - Location: Holland Plain (off Holland Road), District 10 (CCR)
 - Programme: 2H2026 Confirmed List
@@ -845,13 +845,14 @@ Facts as of: 2026-11-13
 
 ## Berlayar Close (GLS site)
 URL: https://www.sellingsgproperty.com/land-sites/berlayar-close/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-17
 - Site: Berlayar Close
 - Location: Berlayar Close (former Keppel Club, Greater Southern Waterfront), District 04 (RCR)
 - Programme: 2H2026 Confirmed List
 - Status: Tender launched 10 Dec 2026; closes 12 noon, 18 Mar 2027
 - Estimated homes: about 695
 - Tenure: 99 years
+- Site area: 2.83 ha (28,330.8 m², URA tender details, subject to survey)
 
 ## Promenade Peak
 URL: https://www.sellingsgproperty.com/condo-analysis/promenade-peak/

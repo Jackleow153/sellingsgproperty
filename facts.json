@@ -2578,7 +2578,7 @@
     {
       "name": "Holland Plain (2H2026 GLS site)",
       "url": "https://www.sellingsgproperty.com/land-sites/holland-plain-2h2026/",
-      "date": "2026-11-13",
+      "date": "2026-12-17",
       "facts": [
         {
           "name": "Site",
@@ -2609,7 +2609,7 @@
     {
       "name": "Berlayar Close (GLS site)",
       "url": "https://www.sellingsgproperty.com/land-sites/berlayar-close/",
-      "date": "2026-11-13",
+      "date": "2026-12-17",
       "facts": [
         {
           "name": "Site",
@@ -2634,6 +2634,10 @@
         {
           "name": "Tenure",
           "value": "99 years"
+        },
+        {
+          "name": "Site area",
+          "value": "2.83 ha (28,330.8 m², URA tender details, subject to survey)"
         }
       ]
     },
