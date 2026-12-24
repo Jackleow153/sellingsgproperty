@@ -664,14 +664,8 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.sellingsgproperty.com/land-sites/jurong-east-avenue-1-ec/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.sellingsgproperty.com/land-sites/admiralty-walk-ec/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -732,6 +726,12 @@
   <url>
     <loc>https://www.sellingsgproperty.com/land-sites/berlayar-close/</loc>
     <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sellingsgproperty.com/land-sites/jurong-east-avenue-1-ec/</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

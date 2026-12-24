@@ -2266,40 +2266,9 @@
       ]
     },
     {
-      "name": "Jurong East Avenue 1 (EC site)",
-      "url": "https://www.sellingsgproperty.com/land-sites/jurong-east-avenue-1-ec/",
-      "date": "2026-11-13",
-      "facts": [
-        {
-          "name": "Site",
-          "value": "Jurong East Avenue 1"
-        },
-        {
-          "name": "Location",
-          "value": "Jurong East Avenue 1, District 22 (OCR)"
-        },
-        {
-          "name": "Programme",
-          "value": "2H2026 Confirmed List"
-        },
-        {
-          "name": "Status",
-          "value": "Tender launch planned Dec 2026 (HDB)"
-        },
-        {
-          "name": "Estimated homes",
-          "value": "about 735"
-        },
-        {
-          "name": "Allowed use",
-          "value": "Executive condominium"
-        }
-      ]
-    },
-    {
       "name": "Admiralty Walk (EC site)",
       "url": "https://www.sellingsgproperty.com/land-sites/admiralty-walk-ec/",
-      "date": "2026-11-13",
+      "date": "2026-12-24",
       "facts": [
         {
           "name": "Site",
@@ -2315,7 +2284,7 @@
         },
         {
           "name": "Status",
-          "value": "Tender closes 17 Dec 2026 (HDB)"
+          "value": "Tender closed 17 Dec 2026; sole bid S$208 million (S$428.21 psf ppr) from Sim Lian Land and Sim Lian Development; award pending"
         },
         {
           "name": "Estimated homes",
@@ -2324,6 +2293,10 @@
         {
           "name": "Tenure",
           "value": "99 years"
+        },
+        {
+          "name": "Site area",
+          "value": "1.29 ha (12,893.3 sqm)"
         }
       ]
     },
@@ -2638,6 +2611,41 @@
         {
           "name": "Site area",
           "value": "2.83 ha (28,330.8 m², URA tender details, subject to survey)"
+        }
+      ]
+    },
+    {
+      "name": "Jurong East Avenue 1 (EC site)",
+      "url": "https://www.sellingsgproperty.com/land-sites/jurong-east-avenue-1-ec/",
+      "date": "2026-12-24",
+      "facts": [
+        {
+          "name": "Site",
+          "value": "Jurong East Avenue 1"
+        },
+        {
+          "name": "Location",
+          "value": "Jurong East Avenue 1, District 22 (OCR)"
+        },
+        {
+          "name": "Programme",
+          "value": "2H2026 Confirmed List"
+        },
+        {
+          "name": "Status",
+          "value": "Tender launched 22 Dec 2026 (HDB); closes 12 noon, 6 Apr 2027"
+        },
+        {
+          "name": "Estimated homes",
+          "value": "about 735"
+        },
+        {
+          "name": "Tenure",
+          "value": "99 years"
+        },
+        {
+          "name": "Site area",
+          "value": "1.49 ha (14,931 sqm)"
         }
       ]
     },

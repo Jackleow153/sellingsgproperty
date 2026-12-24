@@ -733,25 +733,16 @@ Facts as of: 2026-11-13
 - Estimated homes: about 505
 - Allowed use: Residential
 
-## Jurong East Avenue 1 (EC site)
-URL: https://www.sellingsgproperty.com/land-sites/jurong-east-avenue-1-ec/
-Facts as of: 2026-11-13
-- Site: Jurong East Avenue 1
-- Location: Jurong East Avenue 1, District 22 (OCR)
-- Programme: 2H2026 Confirmed List
-- Status: Tender launch planned Dec 2026 (HDB)
-- Estimated homes: about 735
-- Allowed use: Executive condominium
-
 ## Admiralty Walk (EC site)
 URL: https://www.sellingsgproperty.com/land-sites/admiralty-walk-ec/
-Facts as of: 2026-11-13
+Facts as of: 2026-12-24
 - Site: Admiralty Walk
 - Location: Admiralty Walk (Sembawang), District 27 (OCR)
 - Programme: 1H2026 Confirmed List
-- Status: Tender closes 17 Dec 2026 (HDB)
+- Status: Tender closed 17 Dec 2026; sole bid S$208 million (S$428.21 psf ppr) from Sim Lian Land and Sim Lian Development; award pending
 - Estimated homes: about 450
 - Tenure: 99 years
+- Site area: 1.29 ha (12,893.3 sqm)
 
 ## Chuan Grove (third site, Reserve List)
 URL: https://www.sellingsgproperty.com/land-sites/chuan-grove-reserve/
@@ -853,6 +844,17 @@ Facts as of: 2026-12-17
 - Estimated homes: about 695
 - Tenure: 99 years
 - Site area: 2.83 ha (28,330.8 m², URA tender details, subject to survey)
+
+## Jurong East Avenue 1 (EC site)
+URL: https://www.sellingsgproperty.com/land-sites/jurong-east-avenue-1-ec/
+Facts as of: 2026-12-24
+- Site: Jurong East Avenue 1
+- Location: Jurong East Avenue 1, District 22 (OCR)
+- Programme: 2H2026 Confirmed List
+- Status: Tender launched 22 Dec 2026 (HDB); closes 12 noon, 6 Apr 2027
+- Estimated homes: about 735
+- Tenure: 99 years
+- Site area: 1.49 ha (14,931 sqm)
 
 ## Promenade Peak
 URL: https://www.sellingsgproperty.com/condo-analysis/promenade-peak/
