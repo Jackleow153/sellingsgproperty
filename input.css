@@ -29,3 +29,50 @@
 .fa-arrow-trend-up{--fa:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 576 512'%3E%3Cpath d='M384 160c-17.7 0-32-14.3-32-32s14.3-32 32-32H544c17.7 0 32 14.3 32 32V288c0 17.7-14.3 32-32 32s-32-14.3-32-32V205.3L342.6 374.6c-12.5 12.5-32.8 12.5-45.3 0L192 269.3 54.6 406.6c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3l160-160c12.5-12.5 32.8-12.5 45.3 0L320 306.7 466.7 160H384z'/%3E%3C/svg%3E");width:1.125em}
 @tailwind components;
 @tailwind utilities;
+
+/* Mobile tap targets: 48×48px (house rule). Chips, buttons and the menu grow to 48px.
+   Inline text links keep their line box: padding and an equal negative margin expand the
+   hit area without pushing the lines apart. Tables stay in their overflow wrappers. */
+@media (max-width: 1279px) {
+  #mobile-menu-btn {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    min-height: 48px;
+  }
+}
+@media (max-width: 767px) {
+  button,
+  select,
+  summary {
+    min-height: 48px;
+    box-sizing: border-box;
+  }
+  button { min-width: 48px; }
+  #quick-filters .quick-filter,
+  .filter-btn,
+  .condo-card a.rounded-2xl {
+    min-height: 48px;
+    display: inline-flex;
+    align-items: center;
+    box-sizing: border-box;
+  }
+  footer a,
+  footer span.underline,
+  a.underline,
+  h3 a,
+  .text-xs a:not(.rounded-2xl) {
+    display: inline-block;
+    box-sizing: border-box;
+    max-width: 100%;
+    vertical-align: baseline;
+    padding-block: max(0px, calc((48px - 1lh) / 2));
+    margin-block: min(0px, calc((1lh - 48px) / 2));
+    min-height: 48px;
+    min-width: 48px;
+  }
+  footer span.underline { text-align: center; }
+  .z-\[200\] a { min-height: 48px; display: flex; align-items: center; }
+  .z-\[200\] button { min-width: 48px; min-height: 48px; }
+  #article-hero-img { aspect-ratio: 1200 / 675; }
+}

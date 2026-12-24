@@ -13,6 +13,8 @@ export default async (req, context) => {
     const name = formData.get('name') || '';
     const mobile = formData.get('mobile') || '';
     const message = formData.get('message') || '';
+    const project = formData.get('project') || '';
+    const consent = formData.get('consent') || '';
     const botField = formData.get('bot-field') || '';
 
     // Honeypot check - if filled, treat as spam (don't send email)
@@ -25,13 +27,24 @@ export default async (req, context) => {
       });
     }
 
+    if (consent !== 'yes') {
+      return new Response(JSON.stringify({ error: 'Consent required' }), {
+        headers: { 'Content-Type': 'application/json' },
+        status: 400,
+      });
+    }
+
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
     // Send instant email via Resend (best effort - don't block the user if it fails)
     const emailHtml = `
       <h2>New Enquiry from sellingsgproperty.com</h2>
-      <p><strong>Name:</strong> ${name}</p>
-      <p><strong>Mobile:</strong> ${mobile}</p>
+      <p><strong>Name:</strong> ${esc(name)}</p>
+      <p><strong>Mobile:</strong> ${esc(mobile)}</p>
+      <p><strong>Project:</strong> ${esc(project) || '(none)'}</p>
+      <p><strong>Consent:</strong> yes</p>
       <p><strong>Message:</strong></p>
-      <p>${message.replace(/\n/g, '<br>')}</p>
+      <p>${esc(message).replace(/\n/g, '<br>') || '(none)'}</p>
       <hr>
       <p><small>Submitted via contact form on www.sellingsgproperty.com</small></p>
     `;
@@ -57,6 +70,8 @@ export default async (req, context) => {
     forwardData.append('name', name);
     forwardData.append('mobile', mobile);
     forwardData.append('message', message);
+    forwardData.append('project', project);
+    forwardData.append('consent', consent);
 
     // Fire and forget the forward (don't await if not critical)
     fetch(`${siteUrl}/`, {

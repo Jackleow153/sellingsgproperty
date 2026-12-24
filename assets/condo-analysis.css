@@ -205,13 +205,13 @@
 #ca .search{margin-top:10px}
 #ca .search input{font-size:16px;padding:12px 14px 12px 42px}
 #ca .quick{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}
-#ca .quick button{flex:none;min-height:40px;padding:6px 14px;font-size:.9rem}
-#ca .menu button{min-height:40px;padding:8px 14px}
+#ca .quick button{flex:none;min-height:48px;padding:6px 14px;font-size:.9rem}
+#ca .menu button{min-height:48px;padding:8px 14px}
 #ca .menu{min-height:60px}
 #ca .menu .xall{margin-left:0}
-#ca .chip,#ca .toggles button,#ca .seg button{min-height:40px;padding:8px 14px;font-size:.92rem}
+#ca .chip,#ca .toggles button,#ca .seg button{min-height:48px;padding:8px 14px;font-size:.92rem}
 #ca .filters{padding:12px}
-#ca .filters select,#ca .fld input,#ca .fld select,#ca #fText,#ca #fSort,#ca #metric{font-size:16px!important;min-height:42px}
+#ca .filters select,#ca .fld input,#ca .fld select,#ca #fText,#ca #fSort,#ca #metric{font-size:16px!important;min-height:48px}
 #ca .frow{gap:8px}
 #ca .frow .flab{min-width:100%;margin-left:0!important}
 #ca .resbar{align-items:stretch}
@@ -225,7 +225,7 @@
 #ca .inshort{padding:12px 14px}
 #ca .card{padding:14px}
 #ca details{padding:0 12px}
-#ca details summary{padding:12px 0;min-height:44px;display:flex;align-items:center}
+#ca details summary{padding:12px 0;min-height:48px;display:flex;align-items:center}
 #ca details[open]{padding-bottom:12px}
 #ca details[open] summary{margin-bottom:4px}
 #ca th,#ca td{padding:9px 10px}
@@ -243,11 +243,12 @@
 #ca .swipe{display:block;font-size:.78rem;color:var(--muted);margin:0 0 6px}
 #ca .tray{border-radius:14px;padding:10px 12px;bottom:calc(8px + env(safe-area-inset-bottom,0px))}
 #ca .tray>span:last-child{display:flex;gap:6px;width:100%}
-#ca .tray button{min-height:42px;flex:1}
+#ca .tray button{min-height:48px;flex:1}
 #ca .tray button.ghost{flex:none}
-#ca .pcard .cmp{min-height:40px;padding:0 4px}
-#ca .pcard .cmp input{width:20px;height:20px}
-#ca .pcard a.small{display:inline-flex;align-items:center;min-height:40px}
+#ca .pcard .cmp{min-height:48px;padding:0 4px}
+#ca .pcard .cmp input{width:48px;height:48px}
+#ca .pcard a.small{display:inline-flex;align-items:center;min-height:48px}
+#ca .pfoot>a{min-height:48px;display:inline-flex;align-items:center}
 #ca .two{grid-template-columns:1fr 1fr}
 #ca .answer .big{font-size:1.5rem}
 #ca .ledger{font-size:.88rem}

@@ -608,13 +608,13 @@ const ARTICLES = {
 
       <h2>Top 5 Districts for Capital Growth in 2026</h2>
       <table>
-        <thead><tr><th>District</th><th>Key Catalyst</th><th>2026 PSF Range</th><th>Growth Outlook</th></tr></thead>
+        <thead><tr><th>District</th><th>Key Catalyst</th><th>2026 PSF Range</th></tr></thead>
         <tbody>
-          <tr><td><strong>D19 (Serangoon/Hougang)</strong></td><td>Circle Line + Cross-Island Line, strong HDB upgrader base</td><td>$1,600–$2,200</td><td>⭐⭐⭐⭐⭐</td></tr>
-          <tr><td><strong>D22 (Jurong/Jurong Lake District)</strong></td><td>Jurong Lake District masterplan, second CBD designation</td><td>$1,500–$2,000</td><td>⭐⭐⭐⭐⭐</td></tr>
-          <tr><td><strong>D23 (Bukit Timah/Hillview)</strong></td><td>Beauty World MRT, low supply, landed adjacency premium</td><td>$1,800–$2,400</td><td>⭐⭐⭐⭐</td></tr>
-          <tr><td><strong>D15 (Marine Parade/East Coast)</strong></td><td>TEL Phase 4 stations, lifestyle demand, new F&amp;B precinct</td><td>$2,000–$2,800</td><td>⭐⭐⭐⭐</td></tr>
-          <tr><td><strong>D5 (Queenstown/One-North)</strong></td><td>One-North tech hub, biomedical cluster, strong rental demand</td><td>$2,000–$2,600</td><td>⭐⭐⭐⭐</td></tr>
+          <tr><td><strong>D19 (Serangoon/Hougang)</strong></td><td>Circle Line + Cross-Island Line, strong HDB upgrader base</td><td>$1,600–$2,200</td></tr>
+          <tr><td><strong>D22 (Jurong/Jurong Lake District)</strong></td><td>Jurong Lake District masterplan, second CBD designation</td><td>$1,500–$2,000</td></tr>
+          <tr><td><strong>D23 (Bukit Timah/Hillview)</strong></td><td>Beauty World MRT, low supply, landed adjacency premium</td><td>$1,800–$2,400</td></tr>
+          <tr><td><strong>D15 (Marine Parade/East Coast)</strong></td><td>TEL Phase 4 stations, lifestyle demand, new F&amp;B precinct</td><td>$2,000–$2,800</td></tr>
+          <tr><td><strong>D5 (Queenstown/One-North)</strong></td><td>One-North tech hub, biomedical cluster, strong rental demand</td><td>$2,000–$2,600</td></tr>
         </tbody>
       </table>
 
@@ -1551,7 +1551,7 @@ const ARTICLES = {
       </ul>
 
       <h2>Step 2: Engage an Agent and Register Your Interest</h2>
-      <p>For new launches, the developer appoints marketing agencies, and <strong>the buyer typically doesn't pay the agent's commission</strong> — it's borne by the developer. This means you can engage a salesperson to represent your interest at no direct cost.</p>
+      <p>For new launch purchases, the agent's commission is paid by the developer under the developer's appointment; buyers should confirm any fees in writing before engaging.</p>
 
       <p>A good agent will:</p>
       <ul>
@@ -1695,7 +1695,7 @@ const ARTICLES = {
           Do I pay agent commission when buying a new launch?
           <i class="fa-solid fa-plus faq-icon text-violet-600 text-sm"></i>
         </summary>
-        <p class="px-4 pb-4 text-sm text-slate-600">Generally no. For new launches, the developer pays the marketing agency's commission, so you can engage a salesperson to represent you at no direct cost.</p>
+        <p class="px-4 pb-4 text-sm text-slate-600">For new launch purchases, the agent's commission is paid by the developer under the developer's appointment; buyers should confirm any fees in writing before engaging.</p>
       </details>
 
       <details class="faq-item border border-slate-200 rounded-2xl mb-3 overflow-hidden">
@@ -3014,7 +3014,7 @@ const ARTICLES = {
 
       <h3>Steps to Register</h3>
       <ol>
-        <li><strong>Register your interest</strong> via official developer channels or an accredited agent (no commission to you as buyer in Singapore — agent fees are paid by the developer).</li>
+        <li><strong>Register your interest</strong> via official developer channels or an accredited agent (for a new launch, the agent's commission is paid by the developer under the developer's appointment; buyers should confirm any fees in writing before engaging).</li>
         <li><strong>Get on the VVIP list</strong> — this gives you priority access before public launch.</li>
         <li><strong>Attend the VVIP preview</strong> at the showflat (location confirmed closer to date).</li>
         <li><strong>Make a Cheque Booking</strong> if you decide to proceed — this reserves your unit for a short window before OTP.</li>
